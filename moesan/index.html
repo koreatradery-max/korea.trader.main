@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>뫼산(山) 차트 분석기 · STOCK PICK!</title>
+<meta name="description" content="차트 이미지를 올리면 뫼산(山) 매매법(산박·돌산)과의 유사도를 계산하고 추세선·박스권·예상 경로를 자동으로 작도합니다.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Crect width=%22100%22 height=%22100%22 rx=%2224%22 fill=%22%23facc15%22/%3E%3Ctext x=%2250%22 y=%2272%22 font-size=%2262%22 text-anchor=%22middle%22 font-weight=%22900%22%3E%E5%B1%B1%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <div class="mark">山</div>
+    <div>
+      <h1>뫼산 차트 분석기</h1>
+      <p>차트 이미지를 올리면 뫼산(山) 매매법과의 유사도와 작도를 자동으로 보여줘요</p>
+    </div>
+  </div>
+  <div class="badges"><span>산박</span><span>돌산</span><a class="home-link" href="../#moesan">← STOCK PICK!</a></div>
+</header>
+
+<main>
+  <!-- 업로드 -->
+  <section class="card upload" id="uploadCard">
+    <label class="drop" id="drop">
+      <input type="file" id="file" accept="image/*" hidden>
+      <div class="drop-inner">
+        <div class="drop-icon">⬆</div>
+        <div class="drop-title">차트 이미지를 끌어다 놓거나 클릭해서 선택</div>
+        <div class="drop-sub">Ctrl+V로 붙여넣기도 돼요 · 트레이딩뷰·증권사 앱 캡처 모두 가능 · 1분봉~월봉</div>
+      </div>
+    </label>
+    <div class="opts">
+      <label>시간봉
+        <select id="optTf">
+          <option value="">자동 인식</option>
+          <option>1분봉</option><option>5분봉</option><option>15분봉</option><option>30분봉</option>
+          <option>1시간봉</option><option>4시간봉</option><option>일봉</option><option>주봉</option><option>월봉</option>
+        </select>
+      </label>
+      <label>캔들 색상
+        <select id="optScheme">
+          <option value="auto">자동 인식</option>
+          <option value="green-up">초록 상승 / 빨강 하락 (해외·트레이딩뷰)</option>
+          <option value="red-up">빨강 상승 / 파랑 하락 (국내 증권사)</option>
+        </select>
+      </label>
+      <label>종목명 <input id="optTicker" placeholder="자동 인식" maxlength="30"></label>
+      <div class="toggles">
+        <label class="chk"><input type="checkbox" id="showProj" checked> 예상 경로</label>
+        <label class="chk"><input type="checkbox" id="showStop" checked> 손절 라인</label>
+        <label class="chk"><input type="checkbox" id="showSell" checked> 분할 매도</label>
+      </div>
+    </div>
+    <p class="tip">팁: 고점이 2개 이상 보이도록 기간을 넉넉하게 캡처하면 정확도가 올라가요. 보조지표·그림은 없는 깨끗한 차트가 가장 좋아요.</p>
+  </section>
+
+  <div class="status" id="status" hidden></div>
+
+  <!-- 결과 -->
+  <section class="result" id="result" hidden>
+    <div class="card chart-card">
+      <div class="chart-head">
+        <div class="tabs">
+          <button class="tab on" data-view="unified">통일 디자인</button>
+          <button class="tab" data-view="overlay">원본 위 작도</button>
+        </div>
+        <div class="tools">
+          <select id="trendPick" title="추세선 후보"></select>
+          <button id="btnRegion" class="ghost" title="원본에서 캔들 영역을 직접 드래그">영역 지정</button>
+          <button id="btnPrice" class="ghost" title="가격축 숫자 2곳을 클릭해 가격 보정">가격 보정</button>
+          <button id="btnSave" class="primary">PNG 저장</button>
+        </div>
+      </div>
+      <div class="canvas-wrap" id="canvasWrap">
+        <canvas id="cv"></canvas>
+        <div class="mode-hint" id="modeHint" hidden></div>
+      </div>
+      <div class="legend">
+        <span><i style="background:#fff"></i>하락 추세선</span>
+        <span><i class="dot" style="background:#ff9800"></i>고점</span>
+        <span><i style="background:#facc15"></i>박스권(매물대)</span>
+        <span><i style="background:#22c55e"></i>산박 매수</span>
+        <span><i style="background:#c084fc"></i>돌산 매수</span>
+        <span><i style="background:#ef4444"></i>손절</span>
+        <span><i style="background:#38bdf8"></i>예상 경로</span>
+      </div>
+    </div>
+
+    <aside class="side">
+      <div class="card score-card">
+        <div class="ring" id="ring"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="52" class="ring-bg"/><circle cx="60" cy="60" r="52" class="ring-fg" id="ringFg"/></svg><div class="ring-txt"><b id="simVal">0</b><span>%</span></div></div>
+        <div class="score-info">
+          <div class="label">뫼산 매매법 유사도</div>
+          <div class="grade" id="grade">-</div>
+          <div class="best" id="bestTxt">-</div>
+        </div>
+      </div>
+
+      <div class="card method" id="cardSanbak">
+        <div class="m-head"><span class="m-name">산박 매매법</span><span class="m-score" id="sbScore">-</span></div>
+        <div class="bar"><div id="sbBar"></div></div>
+        <p class="m-stage" id="sbStage">-</p>
+      </div>
+      <div class="card method" id="cardDolsan">
+        <div class="m-head"><span class="m-name">돌산 매매법</span><span class="m-score" id="dsScore">-</span></div>
+        <div class="bar"><div id="dsBar"></div></div>
+        <p class="m-stage" id="dsStage">-</p>
+      </div>
+
+      <div class="card">
+        <h3>핵심 가격</h3>
+        <table class="prices" id="prices"></table>
+        <p class="note" id="calNote"></p>
+      </div>
+
+      <div class="card">
+        <h3>점수 상세</h3>
+        <div id="items"></div>
+      </div>
+
+      <div class="card">
+        <h3>공통 체크리스트</h3>
+        <ul class="checks" id="checks"></ul>
+      </div>
+    </aside>
+  </section>
+</main>
+
+<footer>
+  <p>본 분석은 차트 이미지 인식에 기반한 교육용 참고 자료이며 투자 권유가 아닙니다. 투자 판단과 그 결과에 대한 책임은 투자자 본인에게 있습니다.</p>
+  <p>© STOCK PICK! · 뫼산(山) 매매법</p>
+</footer>
+
+<script src="lib/tesseract/tesseract.min.js"></script>
+<script src="js/extract.js"></script>
+<script src="js/analyze.js"></script>
+<script src="js/render.js"></script>
+<script src="js/ocr.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
