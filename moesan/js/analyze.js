@@ -144,7 +144,7 @@
         let tried = 0;
         for (const L1 of PLb) {
           if (L1 <= p) continue;
-          if (++tried > 8) break;
+          if (++tried > 20) break;
           if (H[p] - L[L1] < 0.08 * R) continue;
           const bottom = L[L1];
           // 상단 = 첫 저점 이후 반등 고점(하단을 다시 찾아오기 전까지의 몸통 최고점)
@@ -158,13 +158,21 @@
           const bh = top - bottom;
           if (H[p] - top < 0.5 * bh) continue;
           const tol = Math.max(0.2 * bh, 0.006 * R);
+          const tolDown = Math.max(0.35 * bh, 0.015 * R);   // 밑꼬리·소폭 이탈은 박스 하단 터치로 인정
           let E = n - 1, brk = null;
           for (let j = L1 + 1; j < n; j++) {
-            if (C[j] < bottom - tol) { E = j - 1; brk = 'down'; break; }
+            if (C[j] < bottom - tolDown) { E = j - 1; brk = 'down'; break; }
             if (C[j] > top + tol) { E = j - 1; brk = 'up'; break; }
           }
           const bars = E - L1 + 1;
           if (bars < minBars) continue;
+          // 박스권은 반드시 하락 추세선 "아래"에 있어야 함
+          //  - 박스 시작 지점에서 상단이 추세선 아래
+          //  - 추세선이 박스 상단을 지나는 지점은 박스 구간의 60% 이후(돌파 직전)여야 함
+          if (top > lineJ(L1) - tolB) continue;
+          let cross = E;
+          for (let j = L1; j <= E; j++) if (lineJ(j) < top - tolB) { cross = j; break; }
+          if (cross - L1 < 0.6 * (E - L1)) continue;
           boxes.push({ peak: p, L1, R1, E, bottom, top, bh, tol, brk, bars });
         }
       }
@@ -281,8 +289,10 @@
       note: tr ? `고점 ${tr.T}개를 잇는 하락 추세선${tr.viol ? ` (꼬리 이탈 ${tr.viol}회)` : ''}` : '하락 추세선 없음' });
     // 2) 선행 하락
     const baseU = box ? box.bottom : (() => { let m = Infinity; for (let j = g; j < n; j++) m = Math.min(m, L[j]); return m; })();
-    const drop = clamp(1 - P(baseU) / P(hi), 0, 0.99);
-    const recentTop = g > n * 0.78;
+    // 추세선 돌파 이후의 급등은 뫼산 패턴의 "결과"이므로 하락 판단은 추세선 시작 고점 기준
+    const hiRef = tr ? H[tr.s] : hi;
+    const drop = clamp(1 - P(baseU) / P(hiRef), 0, 0.99);
+    const recentTop = g > n * 0.78 && !(tr && tr.b >= 0 && g > tr.b);
     let s2 = recentTop ? 0 : clamp(Math.round(15 * drop / 0.5), 0, 15);
     items.push({ key: 'drop', name: '고점 대비 하락 후 횡보', max: 15, score: s2,
       note: recentTop ? '최고점이 최근이라 상승 중인 차트예요' : `최고점 대비 약 ${(drop * 100).toFixed(0)}% 하락${calibrated ? '' : ' (가격 미보정 추정치)'}` });

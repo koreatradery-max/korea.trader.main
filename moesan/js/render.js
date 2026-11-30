@@ -30,9 +30,25 @@
     if (opt.align === 'right') bx = x - w;
     if (opt.valign === 'bottom') by = y - H;
     if (opt.valign === 'middle') by = y - H / 2;
+    const clampY = v => opt.bounds ? Math.max(opt.bounds.y0 + 2, Math.min(opt.bounds.y1 - H - 2, v)) : v;
     if (opt.bounds) {
       bx = Math.max(opt.bounds.x0 + 2, Math.min(opt.bounds.x1 - w - 2, bx));
-      by = Math.max(opt.bounds.y0 + 2, Math.min(opt.bounds.y1 - H - 2, by));
+      by = clampY(by);
+    }
+    // 글자 겹침 방지: 이미 그린 라벨과 겹치면 위·아래로 조금씩 옮겨서 빈자리에 배치
+    if (opt.avoid) {
+      const gap = 4 * s, step = H + gap;
+      const hit = y => opt.avoid.some(r => bx < r.x + r.w + gap && bx + w + gap > r.x && y < r.y + r.h + gap && y + H + gap > r.y);
+      let best = by;
+      if (hit(by)) {
+        for (let k = 1; k <= 12; k++) {
+          const up = clampY(by - k * step), dn = clampY(by + k * step);
+          if (!hit(up)) { best = up; break; }
+          if (!hit(dn)) { best = dn; break; }
+        }
+      }
+      by = best;
+      opt.avoid.push({ x: bx, y: by, w, h: H });
     }
     ctx.fillStyle = opt.bg || 'rgba(42,46,57,0.92)';
     roundRect(ctx, bx, by, w, H, 5 * s); ctx.fill();
@@ -60,8 +76,9 @@
   }
 
   /* 공통 작도. X(i): 슬롯 인덱스 → px, Y(u): 내부 좌표 → px, area: 그리기 영역 */
-  function drawAnnotations(ctx, A, X, Y, area, s, show) {
+  function drawAnnotations(ctx, A, X, Y, area, s, show, placed) {
     show = show || {};
+    placed = placed || [];
     const { bars } = A;
     const I = bars.I;
     const P = A.price;
@@ -77,7 +94,7 @@
         ctx.strokeStyle = COL.sell; ctx.lineWidth = 1.3 * s; ctx.setLineDash([7 * s, 5 * s]);
         ctx.beginPath(); ctx.moveTo(X(t.i), y); ctx.lineTo(area.x1, y); ctx.stroke();
         ctx.setLineDash([]);
-        tag(ctx, `${t.label} ${fmtP(A, P(t.u))}`, area.x1 - 6 * s, y - 4 * s, { scale: s, size: 12, align: 'right', valign: 'bottom', bg: 'rgba(30,34,45,0.9)', color: '#d6dae3', bounds });
+        tag(ctx, `${t.label} ${fmtP(A, P(t.u))}`, area.x1 - 6 * s, y - 4 * s, { avoid: placed, scale: s, size: 12, align: 'right', valign: 'bottom', bg: 'rgba(30,34,45,0.9)', color: '#d6dae3', bounds });
       });
     }
 
@@ -92,7 +109,7 @@
         const r = 26 * s;
         ctx.fillStyle = 'rgba(255,152,0,0.22)'; ctx.strokeStyle = COL.peak; ctx.lineWidth = 2.2 * s;
         ctx.beginPath(); ctx.arc(cx, cy, r, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
-        tag(ctx, `고점 ${k + 1}`, cx + r * 0.6, cy - r - 6 * s, { scale: s, size: 16, valign: 'bottom', bounds });
+        tag(ctx, `고점 ${k + 1}`, cx + r * 0.6, cy - r - 6 * s, { avoid: placed, scale: s, size: 16, valign: 'bottom', bounds });
       });
     }
 
@@ -104,7 +121,7 @@
       const y0 = Y(B.top), y1 = Y(B.bottom);
       ctx.fillStyle = 'rgba(250,204,21,0.07)'; ctx.fillRect(x0, y0, x1 - x0, y1 - y0);
       ctx.strokeStyle = COL.box; ctx.lineWidth = 2.4 * s; ctx.strokeRect(x0, y0, x1 - x0, y1 - y0);
-      tag(ctx, `박스권 · 매물대 ${B.bars}봉`, x0, y1 + 8 * s, { scale: s, size: 14, bounds });
+      tag(ctx, `박스권 · 매물대 ${B.bars}봉`, x0, y0 - 8 * s, { avoid: placed, scale: s, size: 14, valign: 'bottom', bounds });
 
       // 산박 손절 구간 (하단 -1% ~ -3%)
       if (show.stop !== false && A.sanbak.stopPrice && A.calibrated) {
@@ -114,12 +131,12 @@
         ctx.fillRect(x0, Y(u1), (area.x1 - x0), Y(u3) - Y(u1));
         ctx.strokeStyle = COL.stop; ctx.lineWidth = 1.6 * s; ctx.setLineDash([6 * s, 4 * s]);
         ctx.beginPath(); ctx.moveTo(x0, Y(u2)); ctx.lineTo(area.x1, Y(u2)); ctx.stroke(); ctx.setLineDash([]);
-        tag(ctx, `산박 손절 ${fmtP(A, pb * 0.98)} (하단 -2%, 범위 -1~3%)`, area.x1 - 6 * s, Y(u3) + 4 * s, { scale: s, size: 12, align: 'right', bg: 'rgba(127,29,29,0.92)', bounds });
+        tag(ctx, `산박 손절 ${fmtP(A, pb * 0.98)} (하단 -2%, 범위 -1~3%)`, area.x1 - 6 * s, Y(u3) + 4 * s, { avoid: placed, scale: s, size: 12, align: 'right', bg: 'rgba(127,29,29,0.92)', bounds });
       } else if (show.stop !== false && A.sanbak.stopPrice) {
         ctx.strokeStyle = COL.stop; ctx.lineWidth = 1.6 * s; ctx.setLineDash([6 * s, 4 * s]);
         const uS = B.bottom - 0.06 * B.bh - 0.004 * A.R;
         ctx.beginPath(); ctx.moveTo(x0, Y(uS)); ctx.lineTo(area.x1, Y(uS)); ctx.stroke(); ctx.setLineDash([]);
-        tag(ctx, '산박 손절: 박스 하단 -1~3%', area.x1 - 6 * s, Y(uS) + 4 * s, { scale: s, size: 12, align: 'right', bg: 'rgba(127,29,29,0.92)', bounds });
+        tag(ctx, '산박 손절: 박스 하단 -1~3%', area.x1 - 6 * s, Y(uS) + 4 * s, { avoid: placed, scale: s, size: 12, align: 'right', bg: 'rgba(127,29,29,0.92)', bounds });
       }
 
       // 하단 터치 표시
@@ -134,12 +151,12 @@
         ctx.strokeStyle = COL.buy; ctx.fillStyle = COL.buy; ctx.lineWidth = 3 * s;
         ctx.beginPath(); ctx.moveTo(cx, cy + 46 * s); ctx.lineTo(cx, cy + 4 * s); ctx.stroke();
         arrowHead(ctx, cx, cy + 46 * s, cx, cy, 12 * s);
-        tag(ctx, `산박 매수 (하단 2번째 터치)\n≈ ${fmtP(A, e.price)}`, cx, cy + 52 * s, { scale: s, size: 14, align: 'center', bg: 'rgba(20,83,45,0.95)', border: COL.buy, bounds });
+        tag(ctx, `산박 매수 (하단 2번째 터치)\n≈ ${fmtP(A, e.price)}`, cx, cy + 52 * s, { avoid: placed, scale: s, size: 14, align: 'center', bg: 'rgba(20,83,45,0.95)', border: COL.buy, bounds });
       } else if (A.sanbak.stage === 'wait') {
         const x1b = X(lastI) + 10 * s;
         ctx.fillStyle = 'rgba(34,197,94,0.14)';
         ctx.fillRect(x0, Y(B.bottom + 0.18 * B.bh), x1b - x0, Y(B.bottom) - Y(B.bottom + 0.18 * B.bh));
-        tag(ctx, `산박 매수 대기 구간 ≈ ${fmtP(A, P(B.bottom))}`, x1b, Y(B.bottom) + 8 * s, { scale: s, size: 13, align: 'right', bg: 'rgba(20,83,45,0.95)', border: COL.buy, bounds });
+        tag(ctx, `산박 매수 대기 구간 ≈ ${fmtP(A, P(B.bottom))}`, x1b, Y(B.bottom) + 8 * s, { avoid: placed, scale: s, size: 13, align: 'right', bg: 'rgba(20,83,45,0.95)', border: COL.buy, bounds });
       }
     }
 
@@ -148,14 +165,14 @@
     if (D.breakout) {
       const b = D.breakout;
       const cx = X(b.i), cy = Y(bars.H[b.idx]);
-      tag(ctx, D.breakout.strong ? '강한 돌파' : '돌파', cx, cy - 16 * s, { scale: s, size: 13, align: 'center', valign: 'bottom', bg: 'rgba(88,28,135,0.95)', border: COL.dol, bounds });
+      tag(ctx, D.breakout.strong ? '강한 돌파' : '돌파', cx, cy - 16 * s, { avoid: placed, scale: s, size: 13, align: 'center', valign: 'bottom', bg: 'rgba(88,28,135,0.95)', border: COL.dol, bounds });
     }
     if (D.retest) {
       const r = D.retest;
       const cx = X(r.i), cy = Y(r.u);
       ctx.strokeStyle = COL.dol; ctx.lineWidth = 3 * s;
       ctx.beginPath(); ctx.arc(cx, cy, 11 * s, 0, Math.PI * 2); ctx.stroke();
-      tag(ctx, `돌산 매수 (추세선 리테스트)\n≈ ${fmtP(A, r.price)}`, cx + 16 * s, cy + 14 * s, { scale: s, size: 13, bg: 'rgba(88,28,135,0.95)', border: COL.dol, bounds });
+      tag(ctx, `돌산 매수 (추세선 리테스트)\n≈ ${fmtP(A, r.price)}`, cx + 16 * s, cy + 14 * s, { avoid: placed, scale: s, size: 13, bg: 'rgba(88,28,135,0.95)', border: COL.dol, bounds });
     }
 
     // ⑤ 예상 작도
@@ -168,7 +185,7 @@
       const L = pts.length;
       if (L >= 2) arrowHead(ctx, pts[L - 2][0], pts[L - 2][1], pts[L - 1][0], pts[L - 1][1], 14 * s);
       const last = pts[L - 1];
-      tag(ctx, '예상 경로', last[0] - 6 * s, last[1] - 10 * s, { scale: s, size: 13, align: 'right', valign: 'bottom', bg: 'rgba(12,74,110,0.95)', border: COL.proj, bounds });
+      tag(ctx, '예상 경로', last[0] - 6 * s, last[1] - 10 * s, { avoid: placed, scale: s, size: 13, align: 'right', valign: 'bottom', bg: 'rgba(12,74,110,0.95)', border: COL.proj, bounds });
     }
     ctx.restore();
   }
@@ -270,9 +287,12 @@
     const Y = u => -u;
     const s = Math.max(1, canvas.width / 1600);
     const area = { x0: plot.x0, y0: plot.y0, x1: plot.x1, y1: plot.y1 };
-    drawAnnotations(ctx, A, X, Y, area, s, meta.show);
+    const placed = [];
     const best = A.best === 'sanbak' ? '산박' : '돌산';
-    tag(ctx, `뫼산 유사도 ${A.similarity}% · ${best}`, plot.x1 - 10 * s, plot.y0 + 10 * s, { scale: s, size: 18, align: 'right', bg: 'rgba(20,83,45,0.95)', border: COL.buy });
+    const badgeArgs = [`뫼산 유사도 ${A.similarity}% · ${best}`, plot.x1 - 10 * s, plot.y0 + 10 * s, { scale: s, size: 18, align: 'right', bg: 'rgba(20,83,45,0.95)', border: COL.buy }];
+    const r = tag(ctx, ...badgeArgs); placed.push(r);
+    drawAnnotations(ctx, A, X, Y, area, s, meta.show, placed);
+    tag(ctx, ...badgeArgs);   // 배지는 맨 위에 다시 그림
     return canvas;
   }
 

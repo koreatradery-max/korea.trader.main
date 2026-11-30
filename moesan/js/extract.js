@@ -111,7 +111,14 @@
 
     const plotRight = axisX != null ? axisX : x1;
     // 하단(거래량/시간축) 경계
-    const hlinesB = lineCandidates(false, Math.floor(y0 + h * 0.35), y1 - 3, x0, plotRight - 1).filter(o => o.k < y1 - 4);
+    // 패널 구분선은 가격축 영역까지 이어짐 / 사용자가 그린 수평선(피보나치 등)은 차트 안에서 끝남
+    const spansAxis = k => {
+      if (axisX == null || x1 - axisX < 6) return true;
+      let c = 0, t = 0;
+      for (let x = axisX + 2; x <= x1 - 2; x++) { t++; if (diff(x, k) > 22) c++; }
+      return t === 0 || c / t > 0.7;
+    };
+    const hlinesB = lineCandidates(false, Math.floor(y0 + h * 0.35), y1 - 3, x0, plotRight - 1).filter(o => o.k < y1 - 4 && spansAxis(o.k));
     let plotBottom = hlinesB.length ? hlinesB[0].k : null;
     const plotTop = y0;
 
@@ -173,7 +180,7 @@
       const bw = maxx - minx + 1, bh = maxy - miny + 1;
       let kill = false;
       if (area < 3) kill = true;
-      else if (maxy < ph * 0.07 && bh < ph * 0.035) kill = true;                 // 상단 범례 글자
+      else if (maxy < ph * 0.1 && bh < ph * 0.03) kill = true;                 // 상단 범례 글자
       else if (bh <= 3 && bw > pw * 0.08) kill = true;                            // 현재가 수평선 등
       else if (miny > ph * 0.92 && bh < ph * 0.06 && bw >= 6 && area / (bw * bh) < 0.6) kill = true; // 실적(E) 아이콘
       else if (bw > pw * 0.12 && bh > ph * 0.04 && area / bw < 3.2) kill = true;   // 사선(그려둔 추세선)
