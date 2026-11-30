@@ -1,0 +1,98 @@
+{
+ "date": "2026-11-30",
+ "weekday": "월",
+ "generatedAt": "2026-11-30T21:25+09:00",
+ "headline": "S&P 500이 작년 4월 이후 최고의 한 주를 보낸 뒤, 기술주 중심으로 지수 선물이 오르고 있습니다",
+ "us": [
+  {
+   "name": "S&P 500 선물",
+   "value": "7,325.50",
+   "chg": "+0.24%"
+  },
+  {
+   "name": "나스닥100 선물",
+   "value": "26,923.25",
+   "chg": "+0.59%"
+  },
+  {
+   "name": "다우 선물",
+   "value": "50,840.00",
+   "chg": "+0.04%"
+  },
+  {
+   "name": "VIX(전일)",
+   "value": "23.85",
+   "chg": "+0.17%"
+  }
+ ],
+ "macro": [
+  {
+   "name": "원/달러",
+   "value": "1,329.80원",
+   "chg": "-0.58%"
+  },
+  {
+   "name": "미 10년물",
+   "value": "4.92%",
+   "chg": "-1.8bp"
+  },
+  {
+   "name": "WTI",
+   "value": "$83.43",
+   "chg": "+0.42%"
+  },
+  {
+   "name": "금",
+   "value": "$3,645.00",
+   "chg": "+0.15%"
+  },
+  {
+   "name": "비트코인",
+   "value": "$59,100",
+   "chg": "-1.47%"
+  }
+ ],
+ "news": [
+  {
+   "title": "지난주 강세 이어 미국 지수 선물 상승, 기술주 반등",
+   "summary": "S&P 500이 2025년 4월 이후 가장 좋은 한 주를 보낸 뒤 투자 심리가 나아지면서 지수 선물이 장 전 상승하고 있습니다. AI 관련 우려가 다소 누그러지며 기술주가 반등했지만, 우려가 완전히 해소되지는 않았다고 전해졌습니다.",
+   "source": "야후 파이낸스",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-090524515.html"
+  },
+  {
+   "title": "젠슨 황 엔비디아 CEO, 의회 청문회 출석 앞둬",
+   "summary": "젠슨 황 CEO가 중국 스파이로 의심받는 인물과의 관계를 둘러싸고 여러 차례 의회 청문회에 나설 예정입니다. 시장은 이번 주 이 청문회와 금요일 고용지표를 주요 변수로 보고 있습니다.",
+   "source": "팁랭크스",
+   "url": "https://www.tipranks.com/news/stock-market-today-nov-30-markets-brace-for-huangs-testimony-and-jobs-report"
+  },
+  {
+   "title": "12월 9일 FOMC 앞두고 금리 인상 가능성 반영, 이번 주 고용지표 주목",
+   "summary": "시장은 12월 9일 회의에서 연준이 기준금리를 0.25%p 올릴 가능성을 반영하고 있다고 전해졌습니다. 이번 주에는 구인 건수, 기업 감원 계획, 민간 고용에 이어 금요일 11월 고용보고서가 나와 연준의 향후 경로를 가늠할 단서가 될 전망입니다.",
+   "source": "야후 파이낸스",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-090524515.html"
+  },
+  {
+   "title": "OPEC+ 합의 불발·호르무즈 유조선 공격에 유가 반등",
+   "summary": "OPEC과 산유국 연합이 주말 회의에서 합의에 이르지 못했고, 호르무즈 해협 유조선과 사우디 에너지 시설에 대한 공격이 이어지며 공급 우려가 다시 커졌습니다. 다만 유가는 11월 한 달 동안 약 20% 하락해 5개월 만의 월간 하락이 예상된다고 전해졌습니다.",
+   "source": "팁랭크스",
+   "url": "https://www.tipranks.com/news/stock-market-today-nov-30-markets-brace-for-huangs-testimony-and-jobs-report"
+  },
+  {
+   "title": "이번 주 마벨·세일즈포스·옥타 등 기술기업 실적 발표",
+   "summary": "이번 주에는 반도체 기업 마벨 테크놀로지, 소프트웨어 기업 세일즈포스, 보안 기업 옥타 등 기술기업 실적 발표가 이어집니다. 오늘은 루브릭이 실적 발표 일정에 올라 있습니다.",
+   "source": "야후 파이낸스",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-090524515.html"
+  }
+ ],
+ "schedule": [
+  {
+   "time": "23:30",
+   "text": "미국 정규장 개장"
+  },
+  {
+   "time": "06:00",
+   "text": "미국 정규장 마감 (12월 1일 화요일 새벽)"
+  }
+ ],
+ "kind": "us"
+}
