@@ -123,29 +123,29 @@
       }
     }
     lines.sort((x, y) => y.score - x.score);
-    const uniq = [];
-    for (const l of lines) {
-      const sig = l.s + ':' + l.touches.join(',');
-      if (uniq.some(u => u.sig === sig || (u.s === l.s && Math.abs(u.slope - l.slope) < Math.abs(l.slope) * 0.06))) continue;
-      l.sig = sig; uniq.push(l);
-      if (uniq.length >= 5) break;
-    }
-    const pick = clamp(opts.trendIndex | 0, 0, Math.max(0, uniq.length - 1));
-    const tr = uniq[pick] || null;
-    const lineAt = tr ? (i => tr.a + tr.slope * (i - tr.i0)) : null;   // i = 슬롯 인덱스(실수 허용)
-    const lineJ = j => lineAt(I[j]);
+    const minBars = Math.max(5, Math.round(n * 0.035));
 
     // ---------- 박스권(매물대) ----------
-    let box = null;
-    const minBars = Math.max(5, Math.round(n * 0.035));
-    if (tr) {
+    // 조건
+    //  1) 추세선 고점을 찍고 "하락한 구간"에서 만든 박스 (박스 직전 고점 = 그 추세선 고점, 사이에 다른 고점 X)
+    //  2) 하락 폭에 비해 좁은 횡보 (박스 높이 ≤ 직전 고점~하단 하락폭의 40%)
+    //  3) 박스는 반드시 하락 추세선 아래
+    //  4) 박스가 시작된 뒤 다시 추세선 고점을 찍으면 안 됨 (돌파 직전 박스 상단 터치만 허용)
+    function boxFor(l) {
+      const lj = j => l.a + l.slope * (I[j] - l.i0);
       const boxes = [];
-      for (const p of (tr.T <= 2 ? tr.touches : tr.touches.slice(1))) {
+      const peaks = l.T <= 2 ? l.touches : l.touches.slice(1);
+      for (const p of peaks) {
+        const nextTouch = l.touches.find(q => q > p);
         let tried = 0;
         for (const L1 of PLb) {
           if (L1 <= p) continue;
+          if (nextTouch != null && L1 >= nextTouch) break;
           if (++tried > 20) break;
           if (H[p] - L[L1] < 0.08 * R) continue;
+          // 하락 구간의 바닥이어야 함: 고점~L1 사이에 더 낮은 저점이 없어야
+          let mnBefore = Infinity; for (let j = p; j < L1; j++) mnBefore = Math.min(mnBefore, L[j]);
+          if (mnBefore < L[L1] - 0.01 * R) continue;
           const bottom = L[L1];
           // 상단 = 첫 저점 이후 반등 고점(하단을 다시 찾아오기 전까지의 몸통 최고점)
           let top = -Infinity, R1 = null;
@@ -156,9 +156,9 @@
           }
           if (!(top > bottom + 0.015 * R)) continue;
           const bh = top - bottom;
-          if (H[p] - top < 0.5 * bh) continue;
+          if (bh > 0.4 * (H[p] - bottom)) continue;            // 하락폭 대비 좁은 횡보만
           const tol = Math.max(0.2 * bh, 0.006 * R);
-          const tolDown = Math.max(0.35 * bh, 0.015 * R);   // 밑꼬리·소폭 이탈은 박스 하단 터치로 인정
+          const tolDown = Math.max(0.35 * bh, 0.015 * R);       // 밑꼬리·소폭 이탈은 하단 터치로 인정
           let E = n - 1, brk = null;
           for (let j = L1 + 1; j < n; j++) {
             if (C[j] < bottom - tolDown) { E = j - 1; brk = 'down'; break; }
@@ -166,13 +166,12 @@
           }
           const bars = E - L1 + 1;
           if (bars < minBars) continue;
-          // 박스권은 반드시 하락 추세선 "아래"에 있어야 함
-          //  - 박스 시작 지점에서 상단이 추세선 아래
-          //  - 추세선이 박스 상단을 지나는 지점은 박스 구간의 60% 이후(돌파 직전)여야 함
-          if (top > lineJ(L1) - tolB) continue;
+          const tolB2 = 0.012 * R;
+          if (top > lj(L1) - tolB2) continue;
           let cross = E;
-          for (let j = L1; j <= E; j++) if (lineJ(j) < top - tolB) { cross = j; break; }
+          for (let j = L1; j <= E; j++) if (lj(j) < top - tolB2) { cross = j; break; }
           if (cross - L1 < 0.6 * (E - L1)) continue;
+          if (l.touches.some(q => q > L1 && (q < L1 + 0.8 * (E - L1) || q > E + Math.max(3, 0.2 * (E - L1))))) continue;   // 돌파 직전·직후 박스 상단 터치만 허용
           boxes.push({ peak: p, L1, R1, E, bottom, top, bh, tol, brk, bars });
         }
       }
@@ -181,8 +180,28 @@
         if (ax !== ay) return ay - ax;
         return y.bars - x.bars;
       });
-      box = boxes[0] || null;
+      return boxes[0] || null;
     }
+
+    // 추세선 후보마다 박스를 찾아 함께 평가 (박스 있는 추세선 우선)
+    const uniq = [];
+    for (const l of lines) {
+      const sig = l.s + ':' + l.touches.join(',');
+      if (uniq.some(u => u.sig === sig || (u.s === l.s && Math.abs(u.slope - l.slope) < Math.abs(l.slope) * 0.06))) continue;
+      l.sig = sig; uniq.push(l);
+      if (uniq.length >= 12) break;
+    }
+    uniq.forEach(l => {
+      l.box = boxFor(l);
+      l.score2 = l.score + (l.box ? 20 + Math.min(10, l.box.bars / n * 60) : 0);
+    });
+    uniq.sort((x, y) => y.score2 - x.score2);
+    uniq.length = Math.min(uniq.length, 5);
+    const pick = clamp(opts.trendIndex | 0, 0, Math.max(0, uniq.length - 1));
+    const tr = uniq[pick] || null;
+    const lineAt = tr ? (i => tr.a + tr.slope * (i - tr.i0)) : null;   // i = 슬롯 인덱스(실수 허용)
+    const lineJ = j => lineAt(I[j]);
+    const box = tr ? tr.box : null;
 
     if (box) {
       const { L1, E, bottom, top, bh } = box;
@@ -258,7 +277,7 @@
       let r = -1, failed = -1;
       for (let j = b + 1; j < Math.min(n, b + 1 + maxR); j++) {
         if (L[j] <= lineJ(j) + 0.02 * R) {
-          if (C[j] >= lineJ(j) - tolB) r = j; else failed = j;
+          if (C[j] >= lineJ(j) - 0.03 * R) r = j; else failed = j;
           break;
         }
       }
