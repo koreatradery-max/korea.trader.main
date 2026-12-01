@@ -1,0 +1,96 @@
+{
+ "date": "2026-12-02",
+ "weekday": "수",
+ "generatedAt": "2026-12-02T08:15+09:00",
+ "headline": "뉴욕증시는 AI·반도체주 강세로 사흘째 올랐고, 필라델피아 반도체지수는 4.71% 상승했습니다. 미 10년물 금리는 5%를 넘었습니다.",
+ "us": [
+  {
+   "name": "S&P 500",
+   "value": "7,404.20",
+   "chg": "+0.81%"
+  },
+  {
+   "name": "나스닥",
+   "value": "24,800.05",
+   "chg": "+1.31%"
+  },
+  {
+   "name": "다우",
+   "value": "50,935.33",
+   "chg": "+0.22%"
+  },
+  {
+   "name": "필라델피아 반도체",
+   "value": "9,883.19",
+   "chg": "+4.71%"
+  }
+ ],
+ "macro": [
+  {
+   "name": "원/달러",
+   "value": "1,329.00원",
+   "chg": "+0.15%"
+  },
+  {
+   "name": "미 10년물",
+   "value": "5.07%",
+   "chg": "+14bp"
+  },
+  {
+   "name": "WTI",
+   "value": "$86.41"
+  },
+  {
+   "name": "금",
+   "value": "$3,600.40"
+  },
+  {
+   "name": "비트코인",
+   "value": "$59,900",
+   "chg": "+0.33%"
+  }
+ ],
+ "news": [
+  {
+   "title": "뉴욕증시, AI 인프라주 주도로 3대 지수 상승 마감",
+   "summary": "1일(현지시간) S&P 500은 0.81%, 나스닥은 1.31%, 다우는 0.22% 올랐습니다. 11월 부진 뒤 AI 인프라 관련주를 중심으로 반등했고, 업종별로는 커뮤니케이션서비스가 가장 강했습니다.",
+   "source": "모틀리풀",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/"
+  },
+  {
+   "title": "美 11월 ISM 제조업 55.4·10월 구인 774만건…금리 인상 경계 지속",
+   "summary": "11월 ISM 제조업지수는 55.4로 확장 국면을 이어갔고, 10월 JOLTS 구인건수는 약 774만 건으로 2024년 5월 이후 가장 많았습니다. 시장은 12월 9일 연준 회의에서 0.25%포인트 인상을 반영하고 있습니다.",
+   "source": "모틀리풀",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/"
+  },
+  {
+   "title": "엔비디아 3% 넘게 상승…젠슨 황, 의회 증언",
+   "summary": "엔비디아는 젠슨 황 CEO가 워싱턴 의회에서 증언하는 가운데 3% 넘게 올랐습니다. 황 CEO는 회사가 수출통제 법규를 지켜왔다고 밝혔습니다. 장중 AMD는 약 8%, 브로드컴은 약 5% 올랐습니다.",
+   "source": "비스타파트너스",
+   "url": "https://vistapglobal.com/wall-street-opens-december-higher-as-ai-rebound-lifts-the-nasdaq-1-3-and-the-10-year-yield-tops-5-amd-ant-be-cbrs-eprx-hood-modd-nvda-pltr-ser-spcx-tsla/"
+  },
+  {
+   "title": "블룸에너지 18% 급등, 델·로빈후드도 강세",
+   "summary": "블룸에너지는 스페이스X 데이터센터 프로젝트와 관련해 18.09% 올랐습니다. 델은 약 7.5%, 내년 1월 주말 거래 도입 계획을 밝힌 로빈후드는 6.52% 상승했습니다.",
+   "source": "모틀리풀",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/"
+  },
+  {
+   "title": "국제유가 약 5% 급등…호르무즈 공급 우려",
+   "summary": "서부텍사스산원유(WTI)는 호르무즈 해협 공급 우려로 약 5% 올라 배럴당 86달러대에서 거래를 마쳤습니다. 유가 상승과 금리 부담이 증시 상승 폭을 일부 제한했습니다.",
+   "source": "더라이브러리",
+   "url": "https://thelibraryestate.com/united-states-markets-closing-report-nasdaq-leads-a-higher-close-as-chip-and-ai-names-surge-and-oil-jumps-dec-1-2026/"
+  }
+ ],
+ "schedule": [
+  {
+   "time": "22:15",
+   "text": "미국 11월 ADP 민간고용 발표"
+  },
+  {
+   "time": "23:30",
+   "text": "미국 정규장 개장"
+  }
+ ],
+ "kind": "morning"
+}
