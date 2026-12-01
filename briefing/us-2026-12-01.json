@@ -1,0 +1,102 @@
+{
+ "date": "2026-12-01",
+ "weekday": "화",
+ "generatedAt": "2026-12-01T21:30+09:00",
+ "headline": "11월 급락했던 AI·반도체주가 반등하며 나스닥100 선물을 중심으로 미국 지수 선물이 오르고 있습니다",
+ "us": [
+  {
+   "name": "S&P 500 선물",
+   "value": "7,396.00",
+   "chg": "+0.61%"
+  },
+  {
+   "name": "나스닥100 선물",
+   "value": "27,354.25",
+   "chg": "+0.94%"
+  },
+  {
+   "name": "다우 선물",
+   "value": "50,949.00",
+   "chg": "+0.19%"
+  },
+  {
+   "name": "VIX(전일)",
+   "value": "20.70",
+   "chg": "-5.74%"
+  }
+ ],
+ "macro": [
+  {
+   "name": "원/달러",
+   "value": "1,327.70원",
+   "chg": "+0.05%"
+  },
+  {
+   "name": "미 10년물",
+   "value": "5.00%",
+   "chg": "+7bp"
+  },
+  {
+   "name": "WTI",
+   "value": "$83.80",
+   "chg": "+1.70%"
+  },
+  {
+   "name": "금",
+   "value": "$3,661.90",
+   "chg": "+0.67%"
+  },
+  {
+   "name": "비트코인",
+   "value": "$61,332",
+   "chg": "+2.73%"
+  }
+ ],
+ "news": [
+  {
+   "title": "AI주 반등 이어지며 미국 지수 선물 상승",
+   "summary": "11월 매도세 이후 AI 관련주가 반등을 이어가면서 미국 지수 선물이 장 전 오르고 있습니다. 브로드컴과 AMD도 프리마켓에서 상승했다고 전해졌습니다.",
+   "source": "로이터",
+   "url": "https://duke.fm/2026/12/01/wall-st-futures-gain-as-ai-stocks-extend-recovery/"
+  },
+  {
+   "title": "젠슨 황 엔비디아 CEO, 오늘 의회 비공개 출석",
+   "summary": "젠슨 황 CEO가 오늘 하원 외교위원회 비공개 일정에 참석하고, 목요일에는 공개 청문회가 예정돼 있습니다. 기술 업종(XLK)은 11월 한 달간 10% 가까이 하락했습니다.",
+   "source": "야후 파이낸스",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-091513322.html"
+  },
+  {
+   "title": "12월 9일 FOMC, 0.25%p 금리 인상 가능성 높게 반영",
+   "summary": "블룸버그 집계 기준 시장은 12월 9일 연준 회의에서 0.25%p 금리 인상 가능성을 96%로 반영하고 있습니다. 미 10년물 금리는 5% 선까지 올라왔습니다.",
+   "source": "팁랭크스",
+   "url": "https://www.tipranks.com/news/stock-market-today-dec-1-markets-await-jensen-huangs-congressional-interview"
+  },
+  {
+   "title": "호르무즈 해협·사우디 시설 공격 소식에 유가 강세",
+   "summary": "이란의 호르무즈 해협 선박 공격과 후티 반군의 사우디 에너지 시설 공격 소식이 전해지며 국제유가가 오르고 있습니다. 사우디 가스 시설 한 곳에서는 제한적인 화재가 발생했다고 전해졌습니다.",
+   "source": "야후 파이낸스",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-091513322.html"
+  },
+  {
+   "title": "블룸에너지·가상자산 관련주 프리마켓 상승",
+   "summary": "블룸에너지는 스페이스X가 텍사스 AI 데이터센터에 자사 연료전지를 배치한다는 보도 이후 프리마켓에서 4.8% 올랐습니다. 비트코인 반등과 함께 스트래티지, 로빈후드, 코인베이스도 상승했습니다.",
+   "source": "로이터",
+   "url": "https://duke.fm/2026/12/01/wall-st-futures-gain-as-ai-stocks-extend-recovery/"
+  }
+ ],
+ "schedule": [
+  {
+   "time": "23:30",
+   "text": "미국 정규장 개장"
+  },
+  {
+   "time": "00:00",
+   "text": "미국 11월 ISM 제조업 지수·10월 JOLTS 구인 건수 발표 (2일)"
+  },
+  {
+   "time": "06:00",
+   "text": "미국 정규장 마감, 이후 마벨·옥타·몽고DB 실적 발표 (2일 새벽)"
+  }
+ ],
+ "kind": "us"
+}
