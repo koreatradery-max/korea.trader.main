@@ -1,0 +1,106 @@
+{
+ "date": "2026-12-02",
+ "weekday": "수",
+ "generatedAt": "2026-12-02T21:30+09:00",
+ "headline": "엔비디아 약세와 국채금리 상승 속에 나스닥100 선물은 내리고 다우 선물은 오르고 있습니다",
+ "us": [
+  {
+   "name": "S&P 500 선물",
+   "value": "7,410.50",
+   "chg": "-0.06%"
+  },
+  {
+   "name": "나스닥100 선물",
+   "value": "27,359.00",
+   "chg": "-0.74%"
+  },
+  {
+   "name": "다우 선물",
+   "value": "51,187.00",
+   "chg": "+0.41%"
+  },
+  {
+   "name": "VIX(전일)",
+   "value": "19.53",
+   "chg": "+1.40%"
+  }
+ ],
+ "macro": [
+  {
+   "name": "원/달러",
+   "value": "1,327.70원",
+   "chg": "-0.10%"
+  },
+  {
+   "name": "미 10년물",
+   "value": "5.07%",
+   "chg": "+1.2bp"
+  },
+  {
+   "name": "WTI",
+   "value": "$87.85",
+   "chg": "+1.67%"
+  },
+  {
+   "name": "금",
+   "value": "$3,632.30",
+   "chg": "+0.89%"
+  },
+  {
+   "name": "비트코인",
+   "value": "$60,077",
+   "chg": "+0.62%"
+  }
+ ],
+ "news": [
+  {
+   "title": "엔비디아 프리마켓 하락에 나스닥100 선물 약세",
+   "summary": "젠슨 황 CEO의 전날 의회 출석 이후 엔비디아가 프리마켓에서 2.4% 내리며 나스닥100 선물이 1%가량 하락했습니다. 엔비디아는 직전 3거래일 연속 올랐고, 전날 다우는 6거래일 연속 상승 마감했습니다.",
+   "source": "FX엠파이어",
+   "url": "https://www.fxempire.com/forecasts/article/nasdaq-100-and-sp500-e-mini-futures-slip-as-traders-await-adp-jobs-report-1649094"
+  },
+  {
+   "title": "미 10년물 금리 5% 웃돌고 유가도 상승",
+   "summary": "미 10년물 국채금리는 전날 13.1bp 오른 5.054%로 마감했습니다. 국채금리와 유가가 함께 오르면서 S&P 500 선물도 장 전 소폭 약세를 보였습니다.",
+   "source": "저널아르타",
+   "url": "https://journalarta.com/en/2026/12/02/sp-500-faces-a-cautious-open-as-futures-slip-and-yields-rise/"
+  },
+  {
+   "title": "다음 주 FOMC, 0.5%p 인상 가능성 반영 확대",
+   "summary": "CME 페드워치 기준 다음 주 연준 회의에서 0.5%p 금리 인상이 나올 가능성이 10%로, 전 거래일보다 두 배로 높아졌습니다. AI주 반등이 주춤한 배경으로도 이 점이 거론됐습니다.",
+   "source": "PiQ마켓츠",
+   "url": "https://piqmarkets.com/story/nasdaq-100-futures-fall-1-as-ai-share-rebound-stalls"
+  },
+  {
+   "title": "오늘 밤 ADP 11월 민간고용 발표",
+   "summary": "미국 동부시간 오전 8시 15분에 ADP 11월 민간고용이 발표됩니다. 다우존스 집계 예상치는 7만5천 명 증가로, 10월(8만6천 명)보다 적습니다. 금요일에는 정부 고용보고서가 나옵니다.",
+   "source": "FX엠파이어",
+   "url": "https://www.fxempire.com/forecasts/article/nasdaq-100-and-sp500-e-mini-futures-slip-as-traders-await-adp-jobs-report-1649094"
+  },
+  {
+   "title": "세일즈포스·스노우플레이크 장 마감 후 실적 발표",
+   "summary": "세일즈포스, 스노우플레이크, 파이브 빌로우가 오늘 장 마감 후 실적을 발표하고, 메이시스는 장 시작 전 실적을 내놓습니다.",
+   "source": "IC마켓츠",
+   "url": "https://www.ic.com/blog/u-s-futures-steady-as-ai-stocks-drive-market-gains-2nd-december-2026-ic/"
+  }
+ ],
+ "schedule": [
+  {
+   "time": "22:15",
+   "text": "미국 ADP 11월 민간고용 발표"
+  },
+  {
+   "time": "23:30",
+   "text": "미국 정규장 개장"
+  },
+  {
+   "time": "00:30",
+   "text": "미국 EIA 주간 원유재고 발표"
+  },
+  {
+   "time": "06:00 이후",
+   "text": "세일즈포스·스노우플레이크 실적 발표(장 마감 후)"
+  }
+ ],
+ "kind": "us"
+}
