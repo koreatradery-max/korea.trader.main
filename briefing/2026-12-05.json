@@ -1,0 +1,98 @@
+{
+ "date": "2026-12-05",
+ "weekday": "토",
+ "generatedAt": "2026-12-05T08:20+09:00",
+ "headline": "뉴욕증시는 엔비디아 공시 지연 보도와 AI 수익성 우려에 하락했습니다. 반도체지수가 6.40% 급락했고 나스닥은 2.37% 내렸습니다.",
+ "us": [
+  {
+   "name": "S&P 500",
+   "value": "7,297.07",
+   "chg": "-1.47%"
+  },
+  {
+   "name": "나스닥",
+   "value": "24,186.78",
+   "chg": "-2.37%"
+  },
+  {
+   "name": "다우",
+   "value": "50,760.79",
+   "chg": "-0.77%"
+  },
+  {
+   "name": "필라델피아 반도체",
+   "value": "9,362.48",
+   "chg": "-6.40%"
+  }
+ ],
+ "macro": [
+  {
+   "name": "원/달러",
+   "value": "1,319.00원",
+   "chg": "-0.15%"
+  },
+  {
+   "name": "미 10년물",
+   "value": "5.02%",
+   "chg": "-6bp"
+  },
+  {
+   "name": "WTI",
+   "value": "$83.15",
+   "chg": "-1.43%"
+  },
+  {
+   "name": "금",
+   "value": "$3,756.40",
+   "chg": "+0.34%"
+  },
+  {
+   "name": "비트코인",
+   "value": "$45,892",
+   "chg": "-13.55%"
+  }
+ ],
+ "news": [
+  {
+   "title": "뉴욕증시 하락 마감…반도체지수 6.40% 급락",
+   "summary": "4일(현지시간) S&P 500은 1.47%, 나스닥은 2.37%, 다우는 0.77% 내렸습니다. 반도체주 매도가 이어지며 필라델피아 반도체지수가 6.40% 떨어졌고, 헬스케어·필수소비재 등 방어 업종으로 매수세가 옮겨갔습니다.",
+   "source": "야후 파이낸스",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+  },
+  {
+   "title": "엔비디아, 분기 보고서 제출 지연 보도에 급락",
+   "summary": "엔비디아가 분기 보고서(10-Q) 제출을 미룰 것이라는 보도가 나오면서 주가가 장중 7%대 하락해 시가총액 약 2,700억 달러가 줄었습니다. 오라클도 10% 가까이 떨어져 3년여 만의 최저치를 기록했고, 코어위브·네비우스 등 AI 인프라주도 10% 넘게 내렸습니다.",
+   "source": "로이터(스포크스맨리뷰 게재)",
+   "url": "https://www.spokesman.com/stories/2026/dec/04/wall-street-sinks-as-nvidia-fuels-fresh-ai-jitters/"
+  },
+  {
+   "title": "오픈AI 매출, 내부 목표 밑돌았다는 보도",
+   "summary": "월스트리트저널은 오픈AI의 11월 말 연환산 매출이 약 500억 달러로 두 달 전과 비슷하고 내부 목표보다 20% 가량 낮다고 보도했습니다. 이 소식에 AI 투자의 수익성에 대한 우려가 다시 커졌습니다.",
+   "source": "야후 파이낸스",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+  },
+  {
+   "title": "미국 11월 일자리 6천 개 감소…예상 밖 부진",
+   "summary": "미국 비농업 고용은 11월에 6천 개 줄어 9만 개 증가 예상을 크게 밑돌았고, 실업률은 4.0%로 낮아졌습니다. 로이터는 시장이 다음 주 수요일 연준 회의에서 0.25%포인트 금리 인상을 널리 예상하고 있다고 전했습니다.",
+   "source": "로이터(스포크스맨리뷰 게재)",
+   "url": "https://www.spokesman.com/stories/2026/dec/04/wall-street-sinks-as-nvidia-fuels-fresh-ai-jitters/"
+  },
+  {
+   "title": "비트코인, 2년여 만에 5만 달러 아래로",
+   "summary": "비트코인이 4일 2년여 만에 처음으로 5만 달러 아래로 내려갔습니다. 2025년 10월 기록한 12만 6천 달러 이상의 사상 최고치보다 약 60% 낮은 수준입니다.",
+   "source": "야후 파이낸스",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+  }
+ ],
+ "schedule": [
+  {
+   "time": "종일",
+   "text": "국내 증시 주말 휴장"
+  },
+  {
+   "time": "종일",
+   "text": "미국 증시 주말 휴장 (다음 정규장은 12월 7일(월) 23:30 개장)"
+  }
+ ],
+ "kind": "morning"
+}
