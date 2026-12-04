@@ -1,0 +1,98 @@
+{
+ "date": "2026-12-04",
+ "weekday": "금",
+ "generatedAt": "2026-12-04T21:25+09:00",
+ "headline": "오픈AI 매출 부진 보도에 나스닥100 선물이 약세를 보이며, 11월 고용보고서 발표를 기다리고 있습니다",
+ "us": [
+  {
+   "name": "S&P 500 선물",
+   "value": "7,375.50",
+   "chg": "-0.54%"
+  },
+  {
+   "name": "나스닥100 선물",
+   "value": "27,169.50",
+   "chg": "-1.76%"
+  },
+  {
+   "name": "다우 선물",
+   "value": "51,332.00",
+   "chg": "+0.18%"
+  },
+  {
+   "name": "VIX(전일)",
+   "value": "20.10",
+   "chg": "+8.88%"
+  }
+ ],
+ "macro": [
+  {
+   "name": "원/달러",
+   "value": "1,321.30원",
+   "chg": "+0.02%"
+  },
+  {
+   "name": "미 10년물",
+   "value": "5.07%",
+   "chg": "-0.2bp"
+  },
+  {
+   "name": "WTI",
+   "value": "$82.23",
+   "chg": "-2.52%"
+  },
+  {
+   "name": "금",
+   "value": "$3,638.50",
+   "chg": "-2.81%"
+  },
+  {
+   "name": "비트코인",
+   "value": "$51,198",
+   "chg": "-3.56%"
+  }
+ ],
+ "news": [
+  {
+   "title": "오픈AI 매출 목표 미달 보도에 기술주 선물 약세",
+   "summary": "월스트리트저널은 오픈AI의 11월 말 연환산 매출이 약 500억 달러로 두 달 전과 비슷했고 내부 목표보다 20% 낮았다고 보도했습니다. 이 보도로 AI 관련 우려가 다시 커지면서 나스닥100 선물이 장 전 한때 2% 넘게 하락했습니다.",
+   "source": "로이터(야후 파이낸스)",
+   "url": "https://finance.yahoo.com/technology/ai/articles/wall-st-futures-retreat-openai-103740450.html"
+  },
+  {
+   "title": "반도체·AI 인프라 종목 프리마켓 동반 하락",
+   "summary": "로이터에 따르면 장 전 거래에서 AMD가 6.3%, 인텔이 5.8%, 브로드컴이 4.5%, 엔비디아가 4.3% 하락했고 코어위브·네비우스·IREN도 6~7%대 내렸습니다. 엔비디아는 젠슨 황 CEO의 의회 증언과 관련된 부담도 함께 거론됐습니다.",
+   "source": "로이터(야후 파이낸스)",
+   "url": "https://finance.yahoo.com/technology/ai/articles/wall-st-futures-retreat-openai-103740450.html"
+  },
+  {
+   "title": "오늘 밤 11월 고용보고서 발표",
+   "summary": "로이터 설문에서 11월 비농업 고용은 9만 명 증가로 10월(16만 5천 명)보다 둔화할 것으로 예상됐고, 실업률은 4.1%로 유지될 것으로 전망됐습니다. 시간당 평균임금은 전월 대비 0.3% 상승이 예상치로 제시됐습니다.",
+   "source": "야후 파이낸스",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html"
+  },
+  {
+   "title": "다음 주 연준 회의 앞두고 금리 인상 전망 우세",
+   "summary": "트레이더들은 12월 8~9일 연준 회의에서 0.25%포인트 금리 인상을 대부분 가격에 반영했고, 2027년까지 긴축적인 정책이 이어질 것으로 보고 있습니다. 트럼프 대통령은 금리를 내려야 한다는 입장을 밝혔습니다.",
+   "source": "로이터(야후 파이낸스)",
+   "url": "https://finance.yahoo.com/technology/ai/articles/wall-st-futures-retreat-openai-103740450.html"
+  },
+  {
+   "title": "테슬라 이사회 의장 \"스페이스X와 합병 합의 없어\"",
+   "summary": "테슬라의 로빈 덴홀름 이사회 의장은 테슬라와 스페이스X가 합병에 합의하지 않았다고 밝혔습니다. 장 전 거래에서 테슬라는 2.8%, 스페이스X는 2.9% 하락했습니다.",
+   "source": "로이터(야후 파이낸스)",
+   "url": "https://finance.yahoo.com/technology/ai/articles/wall-st-futures-retreat-openai-103740450.html"
+  }
+ ],
+ "schedule": [
+  {
+   "time": "22:30",
+   "text": "미국 11월 고용보고서(비농업 고용·실업률·임금) 발표"
+  },
+  {
+   "time": "23:30",
+   "text": "미국 정규장 개장"
+  }
+ ],
+ "kind": "us"
+}
