@@ -6979,12 +6979,12 @@ function vwPostHtml(p){
     <div class="vw-meta"><span class="vw-cat">${VW_CATS[p.category] || '정보'}</span><span title="${escapeAttr(fmtDate(p.createdAt))}">${fmtDate(p.createdAt).slice(0, 10)}</span>${vwHoldTag(p)}</div>
     <h3 class="vw-title">${vwHi(p.title || '')}</h3>
     ${blog ? blogHtml : `<div class="vw-text${long && !expanded ? ' clamp' : ''}">${vwHi(p.body || '')}</div>`}
+    ${(blog ? expanded : (!long || expanded)) ? POST_CHEER_HTML : ''}
     ${long && (blog || !vwSearch) ? `<button type="button" class="text-link vw-more-btn" data-vexpand="${p.id}">${expanded ? '접기' : (blog ? '본문 전체 보기' : '더 보기')}</button>` : ''}
     ${tags ? `<div class="vw-tags">${tags}</div>` : ''}
     ${link ? `<div class="vw-link">참고 링크 <a href="${escapeAttr(link)}" target="_blank" rel="noopener nofollow ugc">${escapeHtml(link)}</a></div>` : ''}
     ${imgHtml}
     ${p.pdfId ? `<div class="vw-pdf">${pdfChipHtml(p, escapeHtml(p.pdfName || 'PDF') + ' 내려받기')}</div>` : ''}
-    ${(blog ? expanded : (!long || expanded)) ? POST_CHEER_HTML : ''}
     <div class="r-comp vw-comp">${compLine(p)}</div>
     <div class="vw-acts">
       <button type="button" class="heart-btn${liked ? ' on' : ''}" data-vheart="${p.id}" aria-label="하트">${HEART_SVG}<span>${Number(p.hearts || 0)}</span></button>
