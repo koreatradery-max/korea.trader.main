@@ -1738,6 +1738,39 @@
   .post-cheer .pc-tx span{ display:block; margin-top:3px; font-size:13px; color:var(--muted, var(--ink-2)); }
   .post-cheer .pc-go{ flex:none; padding:9px 15px; border-radius:999px; background:var(--gold); color:#1B1608; font-size:13.5px; font-weight:800; white-space:nowrap; }
   @media (max-width:560px){ .post-cheer{ flex-wrap:wrap; padding:16px; } .post-cheer .pc-go{ width:100%; text-align:center; } }
+  /* 글 하단 차트 매매 바로가기 */
+  .post-chart{ --cb:#3B82F6; display:flex; align-items:center; gap:16px; margin:10px 0 6px; padding:18px 20px; border:1px solid color-mix(in srgb, var(--cb) 45%, transparent); border-radius:14px; background:linear-gradient(120deg, color-mix(in srgb, var(--cb) 14%, var(--paper)), var(--paper) 70%); color:var(--ink); text-decoration:none !important; transition:transform .2s ease, box-shadow .2s ease, border-color .2s ease; }
+  .post-chart:hover{ transform:translateY(-2px); border-color:var(--cb); box-shadow:0 8px 26px -12px color-mix(in srgb, var(--cb) 75%, transparent); }
+  .post-chart .pc-ic{ flex:none; width:42px; height:42px; border-radius:50%; display:grid; place-items:center; background:var(--cb); color:#fff; }
+  .post-chart .pc-ic svg{ width:21px; height:21px; }
+  .post-chart .pc-ic path{ stroke-dasharray:40; stroke-dashoffset:0; }
+  .post-chart:hover .pc-ic path{ animation:chDraw 1.1s ease-in-out infinite; }
+  .post-chart .pc-tx{ flex:1; min-width:0; }
+  .post-chart .pc-tx b{ display:block; font-size:15.5px; font-weight:800; letter-spacing:-.02em; color:var(--ink); }
+  .post-chart .pc-tx span{ display:block; margin-top:3px; font-size:13px; color:var(--muted, var(--ink-2)); }
+  .post-chart .pc-go{ flex:none; padding:9px 15px; border-radius:999px; background:var(--cb); color:#fff; font-size:13.5px; font-weight:800; white-space:nowrap; }
+  @media (max-width:560px){ .post-chart{ flex-wrap:wrap; padding:16px; } .post-chart .pc-go{ width:100%; text-align:center; } }
+  @keyframes chDraw{ 0%{ stroke-dashoffset:40; } 60%,100%{ stroke-dashoffset:0; } }
+  .ch-fx{ position:fixed; inset:0; z-index:9999; pointer-events:none; overflow:hidden; }
+  .ch-fx .ch-wash{ position:absolute; inset:0; background:radial-gradient(circle at var(--gx) var(--gy), rgba(147,197,253,.95) 0%, rgba(59,130,246,.88) 20%, rgba(17,42,96,.94) 48%, #05080F 78%); clip-path:circle(0 at var(--gx) var(--gy)); transition:clip-path .75s cubic-bezier(.7,0,.3,1), opacity .6s ease; }
+  .ch-fx.go .ch-wash{ clip-path:circle(150% at var(--gx) var(--gy)); }
+  .ch-fx.out .ch-wash{ opacity:0; }
+  .ch-fx .ch-grid{ position:absolute; inset:0; background-image:linear-gradient(rgba(191,219,254,.08) 1px, transparent 1px), linear-gradient(90deg, rgba(191,219,254,.08) 1px, transparent 1px); background-size:48px 48px; opacity:0; transition:opacity .5s ease .3s; }
+  .ch-fx.go .ch-grid{ opacity:1; } .ch-fx.out .ch-grid{ opacity:0; transition-delay:0s; }
+  .ch-fx .ch-candles{ position:absolute; left:50%; bottom:18%; transform:translateX(-50%); display:flex; align-items:flex-end; gap:clamp(6px,1.2vw,12px); height:34vh; }
+  .ch-fx .ch-candles i{ position:relative; width:clamp(10px,1.6vw,18px); height:var(--h); border-radius:3px; background:var(--c); transform:scaleY(0); transform-origin:bottom; opacity:.9; transition:transform .5s cubic-bezier(.2,.8,.2,1) var(--dl), opacity .4s ease; box-shadow:0 0 14px color-mix(in srgb, var(--c) 70%, transparent); }
+  .ch-fx .ch-candles i:before{ content:""; position:absolute; left:50%; top:-14%; bottom:-14%; width:2px; transform:translateX(-50%); background:var(--c); opacity:.7; }
+  .ch-fx.go .ch-candles i{ transform:scaleY(1); } .ch-fx.out .ch-candles i{ opacity:0; }
+  .ch-fx .ch-line{ position:absolute; inset:0; width:100%; height:100%; }
+  .ch-fx .ch-line path{ fill:none; stroke:#BFDBFE; stroke-width:3; stroke-linecap:round; stroke-linejoin:round; filter:drop-shadow(0 0 10px rgba(147,197,253,.9)); stroke-dasharray:1600; stroke-dashoffset:1600; transition:stroke-dashoffset 1.1s cubic-bezier(.6,0,.2,1) .35s, opacity .4s ease; }
+  .ch-fx.go .ch-line path{ stroke-dashoffset:0; } .ch-fx.out .ch-line path{ opacity:0; }
+  .ch-fx .gd-core{ position:absolute; left:50%; top:32%; transform:translate(-50%,-50%) scale(.6); opacity:0; text-align:center; color:#EFF6FF; transition:transform .7s cubic-bezier(.2,.8,.2,1) .35s, opacity .5s ease .35s; }
+  .ch-fx.go .gd-core{ opacity:1; transform:translate(-50%,-50%) scale(1); }
+  .ch-fx.out .gd-core{ opacity:0; transform:translate(-50%,-60%) scale(1.05); transition-delay:0s; }
+  .ch-fx .gd-msg{ font-size:clamp(18px,2.2vw,26px); font-weight:700; letter-spacing:-.01em; text-shadow:0 2px 18px rgba(0,20,60,.7); }
+  .ch-fx .gd-sub{ margin-top:6px; font-size:13px; color:rgba(219,234,254,.8); letter-spacing:.08em; }
+  section[data-view].ch-arrive{ animation:chArrive .7s cubic-bezier(.2,.8,.2,1); }
+  @keyframes chArrive{ from{ opacity:0; transform:translateY(18px); } to{ opacity:1; transform:none; } }
   .gd-fx{ position:fixed; inset:0; z-index:9999; pointer-events:none; overflow:hidden; }
   .gd-fx .gd-wash{ position:absolute; inset:0; background:radial-gradient(circle at var(--gx) var(--gy), rgba(255,226,140,.95) 0%, rgba(232,181,60,.85) 18%, rgba(120,84,18,.92) 45%, #0A0805 75%); clip-path:circle(0 at var(--gx) var(--gy)); transition:clip-path .75s cubic-bezier(.7,0,.3,1), opacity .6s ease; }
   .gd-fx.go .gd-wash{ clip-path:circle(150% at var(--gx) var(--gy)); }
@@ -6961,7 +6994,7 @@ function vwHit(id){
 }
 function vwShareUrl(id){ return WORKER_URL + '/p/' + id; }
 
-const POST_CHEER_HTML = `<a class="post-cheer" href="#support"><span class="pc-ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.5 3 5 6.4 5c2 0 3.6 1.1 4.6 2.7C12 6.1 13.6 5 15.6 5 19 5 21.1 8.5 19.6 11.8 17.5 16.4 12 21 12 21z"/></svg></span><span class="pc-tx"><b>이 글이 도움이 되었다면</b><span>작은 후원이 더 좋은 기록을 이어가게 합니다</span></span><span class="pc-go">후원 바로가기 →</span></a>`;
+const POST_CHEER_HTML = `<a class="post-cheer" href="#support"><span class="pc-ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.5 3 5 6.4 5c2 0 3.6 1.1 4.6 2.7C12 6.1 13.6 5 15.6 5 19 5 21.1 8.5 19.6 11.8 17.5 16.4 12 21 12 21z"/></svg></span><span class="pc-tx"><b>이 글이 도움이 되었다면</b><span>작은 후원이 더 좋은 기록을 이어가게 합니다</span></span><span class="pc-go">후원 바로가기 →</span></a><a class="post-chart" href="#moesan"><span class="pc-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l5-5 4 3 7-8"/><path d="M15 7h4v4"/></svg></span><span class="pc-tx"><b>차트 매매 방법이 궁금하다면</b><span>뫼산 매매법부터 영상 강의까지 한 번에</span></span><span class="pc-go">매매 방법 보기 →</span></a>`;
 function vwPostHtml(p){
   const liked = vwMyHearts.has(p.id);
   const imgs = Number(p.imgCount || 0);
@@ -8061,6 +8094,36 @@ document.addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === 
   }, true);
 })();
 document.addEventListener('click', e => { const a = e.target.closest && e.target.closest('a.post-cheer'); if (a && !e.defaultPrevented){ try{ closeViewer(); }catch(_){} } });
+/* ===== 글 하단 차트 매매 바로가기 → 차트 전환 ===== */
+(function chartGo(){
+  const reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let busy = false;
+  document.addEventListener('click', e => {
+    const a = e.target.closest && e.target.closest('a.post-chart');
+    if (!a) return;
+    if (reduce || busy || e.metaKey || e.ctrlKey || e.shiftKey){ try{ closeViewer(); }catch(_){} return; }
+    e.preventDefault(); busy = true;
+    const r = a.getBoundingClientRect(), gx = r.left + r.width / 2, gy = r.top + r.height / 2;
+    const fx = document.createElement('div'); fx.className = 'ch-fx';
+    fx.style.setProperty('--gx', gx + 'px'); fx.style.setProperty('--gy', gy + 'px');
+    const hs = [28, 40, 34, 52, 46, 62, 55, 72, 66, 84, 78, 96], up = [1,1,0,1,0,1,0,1,0,1,0,1];
+    const candles = hs.map((h, i) => `<i style="--h:${h}%;--c:${up[i] ? '#60A5FA' : '#F87171'};--dl:${(.3 + i * .06).toFixed(2)}s"></i>`).join('');
+    fx.innerHTML = `<div class="ch-wash"></div><div class="ch-grid"></div><svg class="ch-line" viewBox="0 0 1000 600" preserveAspectRatio="none" aria-hidden="true"><path d="M0 520 L120 470 L210 500 L320 400 L410 430 L520 320 L610 350 L720 240 L800 270 L900 150 L1000 110"/></svg><div class="ch-candles">${candles}</div><div class="gd-core"><div class="gd-msg">차트 매매의 모든 것으로 이동합니다</div><div class="gd-sub">LEARN THE CHART</div></div>`;
+    document.body.appendChild(fx);
+    void fx.offsetWidth; setTimeout(() => fx.classList.add('go'), 20);
+    setTimeout(() => {
+      try{ closeViewer(); }catch(_){}
+      location.hash = 'moesan';
+      setTimeout(() => {
+        window.scrollTo(0, 0);
+        const sec = document.querySelector('section[data-view="moesan"]');
+        if (sec){ sec.classList.remove('ch-arrive'); void sec.offsetWidth; sec.classList.add('ch-arrive'); }
+        fx.classList.add('out');
+        setTimeout(() => { fx.remove(); busy = false; }, 700);
+      }, 120);
+    }, 1500);
+  }, true);
+})();
 /* ===== 누적 방문 ===== */
 (async function siteVisits(){
   const el = $('#hsJournal'); if (!el) return;
