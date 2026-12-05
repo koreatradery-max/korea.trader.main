@@ -1727,6 +1727,17 @@
   @keyframes gdShine{ 0%,70%{ transform:translateX(-120%) skewX(-20deg); } 100%{ transform:translateX(220%) skewX(-20deg); } }
   .nav-support{ position:relative; overflow:hidden; }
   .nav-support::before{ content:""; position:absolute; top:0; bottom:0; left:0; width:40%; background:linear-gradient(90deg, transparent, rgba(255,240,190,.55), transparent); animation:gdShine 4.5s ease-in-out infinite; pointer-events:none; }
+  /* 글 하단 후원 박스 */
+  .post-cheer{ display:flex; align-items:center; gap:16px; margin:26px 0 6px; padding:18px 20px; border:1px solid color-mix(in srgb, var(--gold) 45%, transparent); border-radius:14px; background:linear-gradient(120deg, color-mix(in srgb, var(--gold) 14%, var(--paper)), var(--paper) 70%); color:var(--ink); text-decoration:none !important; transition:transform .2s ease, box-shadow .2s ease, border-color .2s ease; }
+  .post-cheer:hover{ transform:translateY(-2px); border-color:var(--gold); box-shadow:0 8px 26px -12px color-mix(in srgb, var(--gold) 70%, transparent); }
+  .post-cheer .pc-ic{ flex:none; width:42px; height:42px; border-radius:50%; display:grid; place-items:center; background:var(--gold); color:#1B1608; }
+  .post-cheer .pc-ic svg{ width:20px; height:20px; }
+  .post-cheer:hover .pc-ic svg{ animation:gdBeat .9s ease-in-out infinite; }
+  .post-cheer .pc-tx{ flex:1; min-width:0; }
+  .post-cheer .pc-tx b{ display:block; font-size:15.5px; font-weight:800; letter-spacing:-.02em; color:var(--ink); }
+  .post-cheer .pc-tx span{ display:block; margin-top:3px; font-size:13px; color:var(--muted, var(--ink-2)); }
+  .post-cheer .pc-go{ flex:none; padding:9px 15px; border-radius:999px; background:var(--gold); color:#1B1608; font-size:13.5px; font-weight:800; white-space:nowrap; }
+  @media (max-width:560px){ .post-cheer{ flex-wrap:wrap; padding:16px; } .post-cheer .pc-go{ width:100%; text-align:center; } }
   .gd-fx{ position:fixed; inset:0; z-index:9999; pointer-events:none; overflow:hidden; }
   .gd-fx .gd-wash{ position:absolute; inset:0; background:radial-gradient(circle at var(--gx) var(--gy), rgba(255,226,140,.95) 0%, rgba(232,181,60,.85) 18%, rgba(120,84,18,.92) 45%, #0A0805 75%); clip-path:circle(0 at var(--gx) var(--gy)); transition:clip-path .75s cubic-bezier(.7,0,.3,1), opacity .6s ease; }
   .gd-fx.go .gd-wash{ clip-path:circle(150% at var(--gx) var(--gy)); }
@@ -5272,6 +5283,9 @@ function openViewer(p){
   let comp = $('#vComp');
   if (!comp){ comp = document.createElement('div'); comp.id = 'vComp'; comp.className = 'r-comp'; foot.parentNode.insertBefore(comp, foot); }
   comp.innerHTML = compLine(p);
+  let cheer = $('#vCheer');
+  if (!cheer){ cheer = document.createElement('div'); cheer.id = 'vCheer'; foot.parentNode.insertBefore(cheer, comp); }
+  cheer.innerHTML = POST_CHEER_HTML;
   if (p.videoUrl) foot.innerHTML += `<a class="pdf-chip" style="color:var(--up)" href="${esc(p.videoUrl)}" target="_blank" rel="noopener">▶ 녹화본 시청</a>`;
   if (p.pdfId) foot.innerHTML += pdfChipHtml(p, esc(p.pdfName || "PDF") + " 내려받기");
   foot.style.display = (p.pdfId || p.videoUrl) ? "flex" : "none";
@@ -6947,6 +6961,7 @@ function vwHit(id){
 }
 function vwShareUrl(id){ return WORKER_URL + '/p/' + id; }
 
+const POST_CHEER_HTML = `<a class="post-cheer" href="#support"><span class="pc-ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.5 3 5 6.4 5c2 0 3.6 1.1 4.6 2.7C12 6.1 13.6 5 15.6 5 19 5 21.1 8.5 19.6 11.8 17.5 16.4 12 21 12 21z"/></svg></span><span class="pc-tx"><b>이 글이 도움이 되었다면</b><span>작은 후원이 더 좋은 기록을 이어가게 합니다</span></span><span class="pc-go">후원 바로가기 →</span></a>`;
 function vwPostHtml(p){
   const liked = vwMyHearts.has(p.id);
   const imgs = Number(p.imgCount || 0);
@@ -6969,6 +6984,7 @@ function vwPostHtml(p){
     ${link ? `<div class="vw-link">참고 링크 <a href="${escapeAttr(link)}" target="_blank" rel="noopener nofollow ugc">${escapeHtml(link)}</a></div>` : ''}
     ${imgHtml}
     ${p.pdfId ? `<div class="vw-pdf">${pdfChipHtml(p, escapeHtml(p.pdfName || 'PDF') + ' 내려받기')}</div>` : ''}
+    ${(blog ? expanded : (!long || expanded)) ? POST_CHEER_HTML : ''}
     <div class="r-comp vw-comp">${compLine(p)}</div>
     <div class="vw-acts">
       <button type="button" class="heart-btn${liked ? ' on' : ''}" data-vheart="${p.id}" aria-label="하트">${HEART_SVG}<span>${Number(p.hearts || 0)}</span></button>
@@ -8017,7 +8033,7 @@ document.addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === 
   const reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
   let busy = false;
   document.addEventListener('click', e => {
-    const a = e.target.closest && e.target.closest('a.nav-support, a.hx-cheer');
+    const a = e.target.closest && e.target.closest('a.nav-support, a.hx-cheer, a.post-cheer');
     if (!a || reduce || busy || e.metaKey || e.ctrlKey || e.shiftKey) return;
     if (currentView === 'support') return;
     e.preventDefault(); busy = true;
@@ -8033,6 +8049,7 @@ document.addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === 
     document.body.appendChild(fx);
     void fx.offsetWidth; setTimeout(() => fx.classList.add('go'), 20);
     setTimeout(() => {
+      if (a.classList.contains('post-cheer')){ try{ closeViewer(); }catch(_){} }
       location.hash = 'support';
       setTimeout(() => {
         const sec = document.querySelector('section[data-view="support"]');
@@ -8043,6 +8060,7 @@ document.addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === 
     }, 1350);
   }, true);
 })();
+document.addEventListener('click', e => { const a = e.target.closest && e.target.closest('a.post-cheer'); if (a && !e.defaultPrevented){ try{ closeViewer(); }catch(_){} } });
 /* ===== 누적 방문 ===== */
 (async function siteVisits(){
   const el = $('#hsJournal'); if (!el) return;
