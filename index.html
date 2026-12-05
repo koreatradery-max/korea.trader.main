@@ -967,6 +967,31 @@
     .tabnav a{ flex:1 1 0; min-width:0; padding:2px 0; font-size:10.5px; letter-spacing:-.02em; }
     .tabnav a svg{ width:19px; height:19px; }
   }
+  /* 모바일 하단 메뉴: 5개 + 더보기 */
+  .nav-more{ display:none; }
+  .md-wrap{ display:none; }
+  @media (max-width:860px){
+    .tabnav a[data-view="briefing"], .tabnav a[data-view="challenge"], .tabnav a[data-view="journal"], .tabnav a[data-view="rank"], .tabnav a[data-view="admin"]{ display:none !important; }
+    .nav-more{ flex:1 1 0; min-width:0; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:3px; padding:2px 0; border:0; background:none; color:var(--muted); font:inherit; font-size:10.5px; letter-spacing:-.02em; cursor:pointer; -webkit-tap-highlight-color:transparent; }
+    .nav-more svg{ width:19px; height:19px; }
+    .nav-more.on, .nav-more[aria-expanded="true"]{ color:var(--ink); font-weight:600; }
+    .md-wrap{ display:block; position:fixed; inset:0; z-index:60; pointer-events:none; }
+    .md-wrap.show{ pointer-events:auto; }
+    .md-dim{ position:absolute; inset:0; background:rgba(0,0,0,.5); opacity:0; transition:opacity .25s ease; }
+    .md-wrap.show .md-dim{ opacity:1; }
+    .md-panel{ position:absolute; top:0; right:0; bottom:0; width:min(78vw,300px); background:var(--paper); border-left:1px solid var(--border); box-shadow:-12px 0 40px rgba(0,0,0,.35); transform:translateX(102%); transition:transform .28s cubic-bezier(.2,.8,.2,1); display:flex; flex-direction:column; padding:calc(14px + env(safe-area-inset-top)) 14px calc(14px + env(safe-area-inset-bottom)); }
+    .md-wrap.show .md-panel{ transform:none; }
+    .md-head{ display:flex; align-items:center; justify-content:space-between; padding:4px 6px 14px; border-bottom:1px solid var(--border); margin-bottom:10px; }
+    .md-head b{ font-size:16px; color:var(--ink); }
+    .md-close{ width:34px; height:34px; border-radius:10px; border:1px solid var(--border); background:var(--paper-2, transparent); color:var(--ink); font-size:18px; line-height:1; cursor:pointer; }
+    .md-list{ display:flex; flex-direction:column; gap:4px; overflow-y:auto; }
+    .md-list a{ display:flex; align-items:center; gap:12px; padding:13px 12px; border-radius:12px; color:var(--ink-2, var(--ink)); text-decoration:none; font-size:15px; font-weight:600; }
+    .md-list a svg{ width:20px; height:20px; flex:none; color:var(--muted); }
+    .md-list a.on{ background:color-mix(in srgb, var(--ink) 8%, transparent); color:var(--ink); }
+    .md-list a:active{ background:color-mix(in srgb, var(--ink) 12%, transparent); }
+    .md-list a.md-support{ margin-top:8px; justify-content:center; background:linear-gradient(135deg,#F2D27A,#C8961E); color:#1B1608; }
+    .md-list a.md-support svg{ color:#1B1608; }
+  }
   /* 홈 배경 차트 */
   .home-hero{ position:relative; }
   .hero-bg{ position:absolute; left:0; right:0; top:-30px; height:calc(100% + 60px); width:100%; z-index:0; pointer-events:none; opacity:.55;
@@ -1851,6 +1876,7 @@
       <a data-view="journal" href="#journal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 6-6"/></svg><span class="nl">매매일지</span><span class="ns">일지</span></a>
       <a data-view="rank" href="#rank"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 21V11M12 21V4M18 21v-7"/></svg><span class="nl">순위</span><span class="ns">순위</span></a>
       <a data-view="support" href="#support" class="nav-support"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.5-9.3C1.1 8.3 3.3 5 6.7 5c2 0 3.4 1.1 4.3 2.4h2C13.9 6.1 15.3 5 17.3 5c3.4 0 5.6 3.3 4.2 6.7C19.5 16.4 12 21 12 21z"/></svg><span class="nl">후원</span><span class="ns">후원</span></a>
+      <button type="button" class="nav-more" id="navMore" aria-haspopup="dialog" aria-expanded="false" aria-label="메뉴 더보기"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span class="ns">더보기</span></button>
       <a data-view="admin" href="#admin" id="navAdmin" hidden><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/></svg><span class="nl">관리자</span><span class="ns">관리자</span></a>
     </nav>
     <div class="sh-actions">
@@ -8061,6 +8087,37 @@ document.addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === 
   if (io) new MutationObserver(ms => { for (const m of ms) for (const n of m.addedNodes) if (n.nodeType === 1){ if (n.matches && n.matches(SEL)) scan(n.parentNode); else scan(n); } }).observe(document.querySelector('main') || document.body, { childList:true, subtree:true });
 })();
 
+/* ===== 모바일 더보기 메뉴 ===== */
+(function mobileMore(){
+  const btn = document.getElementById('navMore'); if (!btn) return;
+  const EXTRA = ['briefing', 'challenge', 'journal', 'rank', 'support', 'admin'];
+  const wrap = document.createElement('div'); wrap.className = 'md-wrap'; wrap.id = 'mdWrap';
+  wrap.innerHTML = '<div class="md-dim"></div><div class="md-panel" role="dialog" aria-modal="true" aria-label="전체 메뉴"><div class="md-head"><b>전체 메뉴</b><button type="button" class="md-close" aria-label="닫기">×</button></div><nav class="md-list"></nav></div>';
+  document.body.appendChild(wrap);
+  const list = wrap.querySelector('.md-list');
+  function build(){
+    list.innerHTML = '';
+    EXTRA.forEach(v => {
+      const src = document.querySelector('#tabnav a[data-view="' + v + '"]');
+      if (!src || src.hidden) return;
+      const a = document.createElement('a'); a.href = '#' + v; a.dataset.mdView = v;
+      if (v === 'support') a.className = 'nav-support md-support';
+      const svg = src.querySelector('svg'); if (svg) a.appendChild(svg.cloneNode(true));
+      const nl = src.querySelector('.nl'); a.appendChild(document.createTextNode(nl ? nl.textContent : v));
+      a.classList.toggle('on', currentView === v);
+      list.appendChild(a);
+    });
+  }
+  function open(){ build(); wrap.classList.add('show'); btn.setAttribute('aria-expanded', 'true'); }
+  function close(){ wrap.classList.remove('show'); btn.setAttribute('aria-expanded', 'false'); }
+  btn.addEventListener('click', () => wrap.classList.contains('show') ? close() : open());
+  wrap.querySelector('.md-dim').addEventListener('click', close);
+  wrap.querySelector('.md-close').addEventListener('click', close);
+  list.addEventListener('click', e => { if (e.target.closest('a')) setTimeout(close, 0); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
+  function mark(){ btn.classList.toggle('on', EXTRA.includes((location.hash || '#home').slice(1).split(/[/?]/)[0])); }
+  window.addEventListener('hashchange', () => { mark(); close(); }); mark();
+})();
 /* ===== 후원 버튼 → 황금빛 전환 ===== */
 (function goldSupport(){
   const reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
