@@ -1,94 +1,90 @@
 {
- "date": "2026-12-07",
- "weekday": "월",
- "generatedAt": "2026-12-07T08:25+09:00",
- "headline": "이번 주 올해 마지막 FOMC를 앞두고 연준의 0.25%p 금리 인상이 유력하게 거론됩니다. 지난 금요일 뉴욕증시는 반도체 급락에 하락 마감했습니다.",
+ "date": "2026-12-08",
+ "weekday": "화",
+ "generatedAt": "2026-12-08T08:05+09:00",
+ "headline": "밤사이 뉴욕증시는 엔비디아 우려와 테슬라·스페이스X 합병 협상 결렬 여파로 하락했고, 필라델피아 반도체지수는 3.96% 내렸습니다.",
  "us": [
   {
    "name": "S&P 500",
-   "value": "7,297.07",
-   "chg": "-1.47%"
+   "value": "7,222.54",
+   "chg": "-1.02%"
   },
   {
    "name": "나스닥",
-   "value": "24,186.78",
-   "chg": "-2.37%"
+   "value": "23,826.04",
+   "chg": "-1.49%"
   },
   {
    "name": "다우",
-   "value": "50,760.79",
-   "chg": "-0.77%"
+   "value": "50,420.61",
+   "chg": "-0.67%"
   },
   {
    "name": "필라델피아 반도체",
-   "value": "9,362.48",
-   "chg": "-6.40%"
+   "value": "8,991.85",
+   "chg": "-3.96%"
   }
  ],
  "macro": [
   {
    "name": "원/달러",
-   "value": "1,321.00원",
-   "chg": "0.00%"
+   "value": "1,313.00원",
+   "chg": "-0.61%"
   },
   {
    "name": "미 10년물",
-   "value": "5.02%",
-   "chg": "-6bp"
+   "value": "5.00%",
+   "chg": "-2.2bp"
   },
   {
    "name": "WTI",
-   "value": "$83.15",
+   "value": "$81.59",
    "chg": "0.00%"
   },
   {
    "name": "금",
-   "value": "$3,756.40",
+   "value": "$3,758.40",
    "chg": "0.00%"
   },
   {
    "name": "비트코인",
-   "value": "$45,907",
-   "chg": "+6.56%"
+   "value": "$47,635",
+   "chg": "+2.41%"
   }
  ],
  "news": [
   {
-   "title": "연준, 9일 FOMC서 0.25%p 금리 인상 유력",
-   "summary": "로이터는 연준이 이번 주 수요일 올해 마지막 회의에서 기준금리를 올릴 것으로 널리 예상된다고 전했습니다. CME 페드워치 기준 시장은 0.25%p 인상을 거의 확실시하고 있으며, 0.5%p 인상 가능성도 일부 반영돼 있습니다.",
-   "source": "로이터(인베스팅닷컴 게재)",
-   "url": "https://www.investing.com/news/economy-news/fed-interest-rate-outlook-set-to-test-us-stocks-fragile-rebound-5069645"
-  },
-  {
-   "title": "금리 선물, 내년 3월까지 추가 인상 가능성 반영",
-   "summary": "CME 페드워치에 따르면 이번 회의 0.25%p 인상 확률은 95.6%, 0.5%p 인상 확률은 4.4%로 집계됐습니다. 현재 기준금리는 연 3.75~4.00%이며, 내년 1월 회의에서의 추가 인상 확률도 68.0%로 나타났습니다.",
+   "title": "뉴욕증시, 반도체 약세에 3대 지수 동반 하락",
+   "summary": "7일(현지시간) S&P 500은 1.02%, 나스닥은 1.49%, 다우는 0.67% 내렸습니다. 엔비디아(-5.72%), 마이크론(-6.73%), AMD(-4.98%) 등 반도체주가 약세였던 반면 메타(+3.98%)와 마이크로소프트(+1.90%)는 올랐습니다.",
    "source": "서울경제",
-   "url": "https://en.sedaily.com/world/2026/12/07/fed-seen-raising-rates-again-with-three-hikes-possible-by"
+   "url": "https://en.sedaily.com/world/2026/12/08/wall-street-falls-on-chip-selloff-tesla-sinks-10-percent-as"
   },
   {
-   "title": "S&P 500, 10월 고점 대비 약 7% 낮은 수준…이번 주 CPI·브로드컴 실적",
-   "summary": "S&P 500은 지난 금요일 엔비디아의 분기 보고서 제출 지연 보도 여파로 하락해 10월 6일 사상 최고치보다 약 7% 낮은 수준에서 마감했습니다. 이번 주에는 목요일 미국 11월 소비자물가지수(CPI) 발표와 수요일 브로드컴 실적 발표가 예정돼 있습니다.",
-   "source": "로이터(인베스팅닷컴 게재)",
-   "url": "https://www.investing.com/news/economy-news/fed-interest-rate-outlook-set-to-test-us-stocks-fragile-rebound-5069645"
+   "title": "테슬라·스페이스X 합병 협상 결렬…테슬라 10% 급락",
+   "summary": "테슬라는 증권거래위원회(SEC) 공시를 통해 가치평가 등 조건에 합의하지 못해 스페이스X와의 합병 협상을 끝냈다고 밝혔습니다. 이 소식에 테슬라 주가는 10.36% 하락했습니다.",
+   "source": "일렉트렉",
+   "url": "https://electrek.co/2026/12/07/tesla-tsla-stock-crashes-spacex-merger-talks-end/"
   },
   {
-   "title": "나스닥·NYSE 아카, 하루 23시간 주식 거래 도입",
-   "summary": "나스닥과 NYSE 아카는 미 동부시간 6일 밤 9시부터 주 5일, 하루 23시간 주식 거래를 시작할 예정이라고 밝혔습니다. 야간 세션은 밤 9시부터 새벽 4시까지이며, 상장 주식·ADR·ETF가 대상입니다. 뉴욕증권거래소(NYSE) 본시장의 거래 시간은 그대로 유지됩니다.",
-   "source": "24/7 월스트리트(야후 파이낸스 게재)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-nyse-arca-set-launch-180219276.html"
+   "title": "엔비디아, 분기 보고서 제출 지연 여파 이어져",
+   "summary": "엔비디아는 지난 4일 SEC에 8~10월 분기 보고서를 기한 내 제출할 수 없다고 알렸고, 이후 투자자들의 경계가 이어지고 있습니다. 젠슨 황 CEO는 10일 미 하원 비공개 청문회에 출석할 예정입니다.",
+   "source": "서울경제",
+   "url": "https://en.sedaily.com/world/2026/12/08/wall-street-falls-on-chip-selloff-tesla-sinks-10-percent-as"
   },
   {
-   "title": "코스피, 6거래일 상승 뒤 지난 금요일 장중 5% 넘게 급락",
-   "summary": "코스피는 6거래일 연속 오르며 장중 5,680선까지 회복했지만, 지난 금요일 오픈AI 매출이 내부 목표를 밑돌았다는 보도 이후 장중 5% 이상 급락했습니다. 이번 주에는 중국 11월 수출(8일)과 물가 지표(9일), 미국 FOMC 결과와 CPI(10일), 한국 12월 1~10일 수출(11일)이 발표됩니다.",
-   "source": "아시아경제",
-   "url": "https://www.asiae.co.kr/article/2026120615470146682"
+   "title": "삼성전자 인수설에 데이터센터 냉각업체 모덱서스 급등",
+   "summary": "삼성전자가 데이터센터 냉각장비 업체 모덱서스 솔루션즈 인수에 근접했다는 보도가 나오면서 이 회사 주가가 30% 넘게 뛰었습니다.",
+   "source": "모틀리 풀",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-slides-as-nvidia-s-troubles-deepen-and-tesla-plunges-10-on-spacex-merger-fallout/"
+  },
+  {
+   "title": "국제유가, 공급 과잉 우려에 2% 가까이 하락",
+   "summary": "7일 WTI 1월물은 배럴당 1.56달러(1.88%) 내린 81.59달러, 브렌트유 2월물은 1.90% 내린 89.89달러에 거래를 마쳤습니다. 국제에너지기구(IEA)가 이번 분기 공급 과잉 전환을 전망한 점이 영향을 줬습니다.",
+   "source": "서울경제",
+   "url": "https://en.sedaily.com/world/2026/12/08/wall-street-falls-on-chip-selloff-tesla-sinks-10-percent-as"
   }
  ],
  "schedule": [
-  {
-   "time": "11:00",
-   "text": "나스닥·NYSE 아카 첫 야간(23시간 거래) 세션 시작 (미 동부 6일 21:00)"
-  },
   {
    "time": "23:30",
    "text": "미국 정규장 개장"
