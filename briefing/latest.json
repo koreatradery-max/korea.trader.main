@@ -1,87 +1,87 @@
 {
- "date": "2026-12-08",
- "weekday": "화",
- "generatedAt": "2026-12-08T08:05+09:00",
- "headline": "밤사이 뉴욕증시는 엔비디아 우려와 테슬라·스페이스X 합병 협상 결렬 여파로 하락했고, 필라델피아 반도체지수는 3.96% 내렸습니다.",
+ "date": "2026-12-09",
+ "weekday": "수",
+ "generatedAt": "2026-12-09T08:10+09:00",
+ "headline": "밤사이 뉴욕증시는 연준 금리 결정을 앞두고 소프트웨어주 반등에 3대 지수가 모두 올랐고, 반도체지수는 0.65% 내렸습니다.",
  "us": [
   {
    "name": "S&P 500",
-   "value": "7,222.54",
-   "chg": "-1.02%"
+   "value": "7,257.08",
+   "chg": "+0.48%"
   },
   {
    "name": "나스닥",
-   "value": "23,826.04",
-   "chg": "-1.49%"
+   "value": "24,026.11",
+   "chg": "+0.84%"
   },
   {
    "name": "다우",
-   "value": "50,420.61",
-   "chg": "-0.67%"
+   "value": "50,738.80",
+   "chg": "+0.63%"
   },
   {
    "name": "필라델피아 반도체",
-   "value": "8,991.85",
-   "chg": "-3.96%"
+   "value": "8,933.82",
+   "chg": "-0.65%"
   }
  ],
  "macro": [
   {
    "name": "원/달러",
-   "value": "1,313.00원",
-   "chg": "-0.61%"
+   "value": "1,319.50원",
+   "chg": "+0.50%"
   },
   {
    "name": "미 10년물",
-   "value": "5.00%",
-   "chg": "-2.2bp"
+   "value": "5.02%",
+   "chg": "+1.8bp"
   },
   {
    "name": "WTI",
-   "value": "$81.59",
+   "value": "$82.29",
    "chg": "0.00%"
   },
   {
    "name": "금",
-   "value": "$3,758.40",
+   "value": "$3,797.10",
    "chg": "0.00%"
   },
   {
    "name": "비트코인",
-   "value": "$47,635",
-   "chg": "+2.41%"
+   "value": "$47,472",
+   "chg": "-0.33%"
   }
  ],
  "news": [
   {
-   "title": "뉴욕증시, 반도체 약세에 3대 지수 동반 하락",
-   "summary": "7일(현지시간) S&P 500은 1.02%, 나스닥은 1.49%, 다우는 0.67% 내렸습니다. 엔비디아(-5.72%), 마이크론(-6.73%), AMD(-4.98%) 등 반도체주가 약세였던 반면 메타(+3.98%)와 마이크로소프트(+1.90%)는 올랐습니다.",
-   "source": "서울경제",
-   "url": "https://en.sedaily.com/world/2026/12/08/wall-street-falls-on-chip-selloff-tesla-sinks-10-percent-as"
+   "title": "뉴욕증시, 소프트웨어주 반등에 3대 지수 상승 마감",
+   "summary": "8일(현지시간) S&P 500은 0.48%, 나스닥은 0.84%, 다우는 0.63% 올랐습니다. 다음 날 연준 금리 결정을 앞두고 소프트웨어주 강세가 반도체주 약세를 상쇄했습니다.",
+   "source": "야후 파이낸스",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
   },
   {
-   "title": "테슬라·스페이스X 합병 협상 결렬…테슬라 10% 급락",
-   "summary": "테슬라는 증권거래위원회(SEC) 공시를 통해 가치평가 등 조건에 합의하지 못해 스페이스X와의 합병 협상을 끝냈다고 밝혔습니다. 이 소식에 테슬라 주가는 10.36% 하락했습니다.",
-   "source": "일렉트렉",
-   "url": "https://electrek.co/2026/12/07/tesla-tsla-stock-crashes-spacex-merger-talks-end/"
-  },
-  {
-   "title": "엔비디아, 분기 보고서 제출 지연 여파 이어져",
-   "summary": "엔비디아는 지난 4일 SEC에 8~10월 분기 보고서를 기한 내 제출할 수 없다고 알렸고, 이후 투자자들의 경계가 이어지고 있습니다. 젠슨 황 CEO는 10일 미 하원 비공개 청문회에 출석할 예정입니다.",
-   "source": "서울경제",
-   "url": "https://en.sedaily.com/world/2026/12/08/wall-street-falls-on-chip-selloff-tesla-sinks-10-percent-as"
-  },
-  {
-   "title": "삼성전자 인수설에 데이터센터 냉각업체 모덱서스 급등",
-   "summary": "삼성전자가 데이터센터 냉각장비 업체 모덱서스 솔루션즈 인수에 근접했다는 보도가 나오면서 이 회사 주가가 30% 넘게 뛰었습니다.",
+   "title": "마이크로소프트 4% 상승…AI 위험 규제 필요성 제기",
+   "summary": "마이크로소프트 주가는 약 4% 올라 476.88달러에 마감했습니다. 브래드 스미스 사장은 가장 위험한 AI 기능에 대해 정부가 법적 한도를 정해야 한다고 촉구했습니다.",
    "source": "모틀리 풀",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-slides-as-nvidia-s-troubles-deepen-and-tesla-plunges-10-on-spacex-merger-fallout/"
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-today-dec-8-nasdaq-rebounds-as-microsoft-surges-4-and-ai-stocks-find-their-footing/"
   },
   {
-   "title": "국제유가, 공급 과잉 우려에 2% 가까이 하락",
-   "summary": "7일 WTI 1월물은 배럴당 1.56달러(1.88%) 내린 81.59달러, 브렌트유 2월물은 1.90% 내린 89.89달러에 거래를 마쳤습니다. 국제에너지기구(IEA)가 이번 분기 공급 과잉 전환을 전망한 점이 영향을 줬습니다.",
-   "source": "서울경제",
-   "url": "https://en.sedaily.com/world/2026/12/08/wall-street-falls-on-chip-selloff-tesla-sinks-10-percent-as"
+   "title": "사이버보안주 강세…세일포인트 11% 급등",
+   "summary": "세일포인트는 영업이익 전망을 높인 뒤 약 11% 올랐고, 옥타는 약 10%, 크라우드스트라이크는 약 6% 상승했습니다.",
+   "source": "비스타 파트너스",
+   "url": "https://vistapglobal.com/wall-street-closes-higher-as-tech-rebounds-ahead-of-wednesdays-fed-decision-daily-market-summary-for-tuesday-december-8-2026-amzn-ant-bug-eprx-gs-googl-modd-nvda-okta-panw-sail-ser/"
+  },
+  {
+   "title": "엔비디아 약보합…미 법무부, 중국 GPU 우회 수출 기소",
+   "summary": "엔비디아는 0.8% 내린 129.86달러에 마감했습니다. 미 법무부는 엔비디아 GPU 서버를 중국으로 빼돌린 혐의로 3명을 기소한 사실을 공개했습니다.",
+   "source": "비스타 파트너스",
+   "url": "https://vistapglobal.com/wall-street-closes-higher-as-tech-rebounds-ahead-of-wednesdays-fed-decision-daily-market-summary-for-tuesday-december-8-2026-amzn-ant-bug-eprx-gs-googl-modd-nvda-okta-panw-sail-ser/"
+  },
+  {
+   "title": "연준 FOMC 회의 시작…시장은 0.25%p 인상 반영",
+   "summary": "이틀간의 FOMC 회의가 8일 시작됐습니다. 금리선물 시장은 기준금리를 연 4.00~4.25%로 0.25%포인트 올릴 가능성을 약 95%로 반영했습니다.",
+   "source": "비스타 파트너스",
+   "url": "https://vistapglobal.com/wall-street-closes-higher-as-tech-rebounds-ahead-of-wednesdays-fed-decision-daily-market-summary-for-tuesday-december-8-2026-amzn-ant-bug-eprx-gs-googl-modd-nvda-okta-panw-sail-ser/"
   }
  ],
  "schedule": [
@@ -92,6 +92,10 @@
   {
    "time": "04:00",
    "text": "(10일) 미국 FOMC 금리 결정 발표"
+  },
+  {
+   "time": "04:30",
+   "text": "(10일) 연준 의장 기자회견"
   },
   {
    "time": "22:30",
