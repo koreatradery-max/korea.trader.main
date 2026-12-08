@@ -1,0 +1,98 @@
+{
+ "date": "2026-12-08",
+ "weekday": "화",
+ "generatedAt": "2026-12-08T21:25+09:00",
+ "headline": "반도체주 반등에 미국 지수 선물이 소폭 오르는 가운데, 연준 FOMC 회의가 오늘 시작됩니다",
+ "us": [
+  {
+   "name": "S&P 500 선물",
+   "value": "7,257.25",
+   "chg": "+0.36%"
+  },
+  {
+   "name": "나스닥100 선물",
+   "value": "26,655.50",
+   "chg": "+0.62%"
+  },
+  {
+   "name": "다우 선물",
+   "value": "50,535.00",
+   "chg": "+0.11%"
+  },
+  {
+   "name": "VIX(전일)",
+   "value": "22.24",
+   "chg": "-4.39%"
+  }
+ ],
+ "macro": [
+  {
+   "name": "원/달러",
+   "value": "1,320.30원",
+   "chg": "+0.56%"
+  },
+  {
+   "name": "미 10년물",
+   "value": "5.01%",
+   "chg": "+0.4bp"
+  },
+  {
+   "name": "WTI",
+   "value": "$82.37",
+   "chg": "+0.96%"
+  },
+  {
+   "name": "금",
+   "value": "$3,803.80",
+   "chg": "+0.50%"
+  },
+  {
+   "name": "비트코인",
+   "value": "$47,851",
+   "chg": "+0.46%"
+  }
+ ],
+ "news": [
+  {
+   "title": "AI 성장 우려 매도 뒤 미국 지수 선물 소폭 상승",
+   "summary": "AI 성장성에 대한 의문으로 이어진 매도세 이후, 반도체 등 AI 관련주가 회복되면서 미국 지수 선물이 소폭 올랐습니다. 전날 주요 지수는 11월 말 이후 최저 수준으로 마감했습니다.",
+   "source": "로이터",
+   "url": "https://wkzo.com/2026/12/08/wall-st-futures-edge-up-as-ai-firms-recover-fed-in-focus/"
+  },
+  {
+   "title": "엔비디아, 4거래일 16% 넘게 하락 후 프리마켓 반등",
+   "summary": "엔비디아는 최근 4거래일 동안 16% 넘게 떨어진 뒤 프리마켓에서 1.4% 올랐습니다. 수출 통제 관련 조사와 지난주 금요일 분기보고서(10-Q) 제출 연기가 하락 배경으로 꼽혔고, 젠슨 황 CEO는 10일 하원 정보위원회에 출석할 예정입니다.",
+   "source": "로이터",
+   "url": "https://wkzo.com/2026/12/08/wall-st-futures-edge-up-as-ai-firms-recover-fed-in-focus/"
+  },
+  {
+   "title": "테슬라, 스페이스X 합병 무산 여파로 프리마켓 추가 하락",
+   "summary": "테슬라는 가치평가 이견으로 스페이스X와의 합병 협상을 끝낸 뒤 전날 10.4% 하락했고, 프리마켓에서도 1.8% 더 내렸습니다.",
+   "source": "로이터",
+   "url": "https://wkzo.com/2026/12/08/wall-st-futures-edge-up-as-ai-firms-recover-fed-in-focus/"
+  },
+  {
+   "title": "톨브라더스, 4분기 순이익 감소에 프리마켓 9% 하락",
+   "summary": "미국 주택건설업체 톨브라더스가 4분기 순이익이 줄었다고 발표하면서 프리마켓에서 9% 하락했습니다.",
+   "source": "로이터",
+   "url": "https://wkzo.com/2026/12/08/wall-st-futures-edge-up-as-ai-firms-recover-fed-in-focus/"
+  },
+  {
+   "title": "연준, 올해 마지막 FOMC 시작…9일 금리 결정",
+   "summary": "연준은 오늘부터 이틀간 올해 마지막 통화정책회의를 열고 미국 시간 9일 금리를 결정합니다. 시장은 0.25%포인트 인상을 예상하고 있으며, 케빈 워시 의장의 내년 정책 경로 발언에 관심이 쏠려 있습니다.",
+   "source": "야후 파이낸스·로이터",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
+  }
+ ],
+ "schedule": [
+  {
+   "time": "23:30",
+   "text": "미국 정규장 개장"
+  },
+  {
+   "time": "06:00",
+   "text": "미국 정규장 마감(9일 새벽)"
+  }
+ ],
+ "kind": "us"
+}
