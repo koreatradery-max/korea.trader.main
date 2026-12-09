@@ -1,0 +1,106 @@
+{
+ "date": "2026-12-09",
+ "weekday": "수",
+ "generatedAt": "2026-12-09T21:25+09:00",
+ "headline": "연준의 금리 결정을 앞두고 기술주 매도세에 나스닥100 선물이 1%가량 하락하고 있습니다",
+ "us": [
+  {
+   "name": "S&P 500 선물",
+   "value": "7,219.75",
+   "chg": "-0.57%"
+  },
+  {
+   "name": "나스닥100 선물",
+   "value": "26,437.75",
+   "chg": "-1.03%"
+  },
+  {
+   "name": "다우 선물",
+   "value": "50,560.00",
+   "chg": "-0.43%"
+  },
+  {
+   "name": "VIX(전일)",
+   "value": "22.66",
+   "chg": "+3.80%"
+  }
+ ],
+ "macro": [
+  {
+   "name": "원/달러",
+   "value": "1,321.60원",
+   "chg": "+0.16%"
+  },
+  {
+   "name": "미 10년물",
+   "value": "4.97%",
+   "chg": "-3.5bp"
+  },
+  {
+   "name": "WTI",
+   "value": "$82.24",
+   "chg": "-0.06%"
+  },
+  {
+   "name": "금",
+   "value": "$3,798.60",
+   "chg": "+0.04%"
+  },
+  {
+   "name": "비트코인",
+   "value": "$48,587",
+   "chg": "+2.46%"
+  }
+ ],
+ "news": [
+  {
+   "title": "연준, 오늘 올해 마지막 FOMC 결과 발표",
+   "summary": "시장은 연준이 기준금리를 0.25%p 올려 연 4.00~4.25%로 조정할 것으로 보고 있으며, CME 페드워치 기준 인상 확률은 약 95%입니다. 9월에 이은 올해 두 번째 인상이 될지와 점도표가 주목받고 있습니다.",
+   "source": "키플링어",
+   "url": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"
+  },
+  {
+   "title": "기술주 차익 매도 재개, 나스닥 선물 약세",
+   "summary": "전날 주요 지수가 오른 뒤 기술주에서 자금이 빠지는 흐름이 다시 나타나며 나스닥100 선물이 S&P 500·다우 선물보다 크게 밀리고 있습니다. 반도체 ETF(SOXX)도 2% 가까이 하락했습니다.",
+   "source": "야후 파이낸스",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
+  },
+  {
+   "title": "트럼프 대통령, 금리 결정 앞두고 연준 압박",
+   "summary": "트럼프 대통령이 금리 인하를 다시 요구했고, CNBC에 따르면 백악관 측이 연준 인사들에게 낮은 금리를 요구하는 이메일을 보낸 것으로 전해졌습니다. 선물 시장은 인하 가능성을 반영하지 않고 있습니다.",
+   "source": "팁랭크스",
+   "url": "https://www.tipranks.com/news/stock-market-today-dec-9-futures-waver-ahead-of-feds-interest-rate-decision"
+  },
+  {
+   "title": "미국 원유 재고 증가에 유가 소폭 하락",
+   "summary": "미국석유협회(API) 집계에서 지난주 원유 재고가 223만 배럴, 휘발유 재고가 515만 배럴 늘면서 유가가 약보합을 보이고 있습니다. 호르무즈 해협 해운 관련 우려는 계속 시장 심리에 부담이 되고 있습니다.",
+   "source": "팁랭크스",
+   "url": "https://www.tipranks.com/news/u-s-stock-futures-await-feds-interest-rate-decision"
+  },
+  {
+   "title": "브로드컴·어도비 장 마감 후 실적 발표",
+   "summary": "브로드컴과 어도비가 오늘 장 마감 후 실적을 발표하며, 어도비는 이달 취임한 새 CEO 체제의 첫 실적입니다. 장 전에는 츄이와 캠벨이 실적을 내놓습니다.",
+   "source": "팁랭크스",
+   "url": "https://www.tipranks.com/news/these-are-the-stocks-reporting-earnings-today-december-9-2026"
+  }
+ ],
+ "schedule": [
+  {
+   "time": "23:30",
+   "text": "미국 정규장 개장"
+  },
+  {
+   "time": "04:00",
+   "text": "연준 FOMC 금리 결정 발표(10일 새벽)"
+  },
+  {
+   "time": "04:30",
+   "text": "워시 연준 의장 기자회견(10일 새벽)"
+  },
+  {
+   "time": "06:00",
+   "text": "미국 정규장 마감 후 브로드컴·어도비 실적 발표(10일 새벽)"
+  }
+ ],
+ "kind": "us"
+}
