@@ -1,0 +1,98 @@
+{
+ "date": "2026-12-11",
+ "weekday": "금",
+ "generatedAt": "2026-12-11T08:10+09:00",
+ "headline": "미국 11월 소비자물가가 3.7% 오르며 추가 금리 인상 우려가 커지자 뉴욕 3대 지수가 3% 안팎 급락했고, 반도체지수는 4.69% 내렸습니다.",
+ "us": [
+  {
+   "name": "S&P 500",
+   "value": "7,046.57",
+   "chg": "-2.91%"
+  },
+  {
+   "name": "나스닥",
+   "value": "23,334.34",
+   "chg": "-3.03%"
+  },
+  {
+   "name": "다우",
+   "value": "49,148.59",
+   "chg": "-3.13%"
+  },
+  {
+   "name": "필라델피아 반도체",
+   "value": "8,794.95",
+   "chg": "-4.69%"
+  }
+ ],
+ "macro": [
+  {
+   "name": "원/달러",
+   "value": "1,332.50원",
+   "chg": "+0.99%"
+  },
+  {
+   "name": "미 10년물",
+   "value": "4.91%",
+   "chg": "-2.6bp"
+  },
+  {
+   "name": "WTI",
+   "value": "$81.91",
+   "chg": "0.00%"
+  },
+  {
+   "name": "금",
+   "value": "$3,745.80",
+   "chg": "0.00%"
+  },
+  {
+   "name": "비트코인",
+   "value": "$47,077",
+   "chg": "-6.35%"
+  }
+ ],
+ "news": [
+  {
+   "title": "미 11월 CPI 3.7% 상승… 뉴욕증시 3% 안팎 급락",
+   "summary": "10일(현지시간) 발표된 미국 11월 소비자물가는 1년 전보다 3.7% 올랐습니다. 인플레이션이 여전히 높다는 우려에 S&P 500 종목의 약 95%가 하락했고, 다우지수는 3.13% 내렸습니다.",
+   "source": "AP",
+   "url": "https://www.bnnbloomberg.ca/markets/2026/12/10/the-sp-500-tumbles-2-and-the-dow-drops-1300-points-in-a-near-wipeout-on-wall-street/"
+  },
+  {
+   "title": "연준 위원들 \"내년 두 차례 추가 인상 가능성\"… 10년물 금리 한때 4.99%",
+   "summary": "연준은 9일 기준금리를 0.25%p 올렸고, 위원들은 내년에 두 차례 더 인상할 가능성이 크다고 내다봤습니다. 미 10년물 국채금리는 물가 발표 직후 4.99%까지 올랐다가 4.92% 안팎으로 돌아왔습니다.",
+   "source": "AP",
+   "url": "https://www.bnnbloomberg.ca/markets/2026/12/10/the-sp-500-tumbles-2-and-the-dow-drops-1300-points-in-a-near-wipeout-on-wall-street/"
+  },
+  {
+   "title": "브로드컴, AI 칩 매출 245% 급증에 하락장 속 상승",
+   "summary": "브로드컴은 AI 칩 매출이 245% 늘어난 223억 달러를 기록하는 등 시장 예상보다 좋은 실적을 내놓아 약세장 속에서도 3.1% 올랐습니다. 반면 시에나는 실적이 예상에 못 미쳐 12.3% 하락했습니다.",
+   "source": "AP",
+   "url": "https://www.bnnbloomberg.ca/markets/2026/12/10/the-sp-500-tumbles-2-and-the-dow-drops-1300-points-in-a-near-wipeout-on-wall-street/"
+  },
+  {
+   "title": "AI 투자 회의론 확산… 버켄스탁은 실적 전망 부진에 23% 급락",
+   "summary": "엔스케일이 자금 조달을 이유로 웨스트버지니아 데이터센터 부지 공사를 멈췄다는 소식에 AI 관련주가 약세를 보였습니다. 버켄스탁은 부진한 회계연도 전망을 내놓아 23.05% 하락했고, 캐터필러도 7.77% 내렸습니다.",
+   "source": "모틀리풀",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-stocks-tumble-as-hot-inflation-data-and-ai-spending-doubts-weigh-on-markets/"
+  },
+  {
+   "title": "비트코인 4만8천 달러 아래로… 금값도 2% 넘게 하락",
+   "summary": "비트코인은 전날 5만 달러를 넘었다가 4만8천 달러 아래로 떨어졌고, 지난 주말에는 4만1천 달러 근처까지 밀린 바 있습니다. 금 가격도 2.25% 내린 온스당 3,716달러를 기록했습니다.",
+   "source": "AP·모틀리풀",
+   "url": "https://www.bnnbloomberg.ca/markets/2026/12/10/the-sp-500-tumbles-2-and-the-dow-drops-1300-points-in-a-near-wipeout-on-wall-street/"
+  }
+ ],
+ "schedule": [
+  {
+   "time": "09:00",
+   "text": "국내 증시 개장"
+  },
+  {
+   "time": "23:30",
+   "text": "미국 정규장 개장"
+  }
+ ],
+ "kind": "morning"
+}

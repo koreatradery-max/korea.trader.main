@@ -1,105 +1,97 @@
 {
- "date": "2026-12-10",
- "weekday": "목",
- "generatedAt": "2026-12-10T08:25+09:00",
- "headline": "연준이 기준금리를 0.25%p 올리고 내년 추가 인상을 시사한 가운데 뉴욕증시는 혼조 마감했고, 반도체지수는 3.29% 올랐습니다.",
+ "date": "2026-12-11",
+ "weekday": "금",
+ "generatedAt": "2026-12-11T08:10+09:00",
+ "headline": "미국 11월 소비자물가가 3.7% 오르며 추가 금리 인상 우려가 커지자 뉴욕 3대 지수가 3% 안팎 급락했고, 반도체지수는 4.69% 내렸습니다.",
  "us": [
   {
    "name": "S&P 500",
-   "value": "7,258.07",
-   "chg": "+0.01%"
+   "value": "7,046.57",
+   "chg": "-2.91%"
   },
   {
    "name": "나스닥",
-   "value": "24,063.38",
-   "chg": "+0.16%"
+   "value": "23,334.34",
+   "chg": "-3.03%"
   },
   {
    "name": "다우",
-   "value": "50,735.17",
-   "chg": "-0.01%"
+   "value": "49,148.59",
+   "chg": "-3.13%"
   },
   {
    "name": "필라델피아 반도체",
-   "value": "9,228.14",
-   "chg": "+3.29%"
+   "value": "8,794.95",
+   "chg": "-4.69%"
   }
  ],
  "macro": [
   {
    "name": "원/달러",
-   "value": "1,319.50원",
-   "chg": "0.00%"
+   "value": "1,332.50원",
+   "chg": "+0.99%"
   },
   {
    "name": "미 10년물",
-   "value": "4.96%",
-   "chg": "-4.5bp"
+   "value": "4.91%",
+   "chg": "-2.6bp"
   },
   {
    "name": "WTI",
-   "value": "$82.01",
+   "value": "$81.91",
    "chg": "0.00%"
   },
   {
    "name": "금",
-   "value": "$3,801.80",
+   "value": "$3,745.80",
    "chg": "0.00%"
   },
   {
    "name": "비트코인",
-   "value": "$50,251",
-   "chg": "+5.97%"
+   "value": "$47,077",
+   "chg": "-6.35%"
   }
  ],
  "news": [
   {
-   "title": "연준, 기준금리 0.25%p 인상… 2027년 추가 인상 시사",
-   "summary": "9일(현지시간) 연준이 만장일치로 기준금리를 4.00~4.25%로 0.25%p 올렸습니다. 9월 이후 두 번째 인상이며, 위원 다수는 내년에 두세 차례 추가 인상을 예상했습니다.",
-   "source": "야후 파이낸스",
-   "url": "https://finance.yahoo.com/economy/policy/articles/fed-raises-rates-4-4-200337660.html"
+   "title": "미 11월 CPI 3.7% 상승… 뉴욕증시 3% 안팎 급락",
+   "summary": "10일(현지시간) 발표된 미국 11월 소비자물가는 1년 전보다 3.7% 올랐습니다. 인플레이션이 여전히 높다는 우려에 S&P 500 종목의 약 95%가 하락했고, 다우지수는 3.13% 내렸습니다.",
+   "source": "AP",
+   "url": "https://www.bnnbloomberg.ca/markets/2026/12/10/the-sp-500-tumbles-2-and-the-dow-drops-1300-points-in-a-near-wipeout-on-wall-street/"
   },
   {
-   "title": "브로드컴, 4분기 실적·가이던스 예상 상회… 시간외 상승",
-   "summary": "브로드컴의 4분기 매출은 354억 달러로 1년 전보다 97% 늘었고, AI 반도체 매출은 223억 달러로 245% 증가했습니다. 다음 분기 매출 전망을 약 387억 달러로 제시했고, 주가는 시간외 거래에서 2.85% 올랐습니다.",
-   "source": "야후 파이낸스(인베스팅닷컴)",
-   "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-surges-ai-chip-growth-215220244.html"
+   "title": "연준 위원들 \"내년 두 차례 추가 인상 가능성\"… 10년물 금리 한때 4.99%",
+   "summary": "연준은 9일 기준금리를 0.25%p 올렸고, 위원들은 내년에 두 차례 더 인상할 가능성이 크다고 내다봤습니다. 미 10년물 국채금리는 물가 발표 직후 4.99%까지 올랐다가 4.92% 안팎으로 돌아왔습니다.",
+   "source": "AP",
+   "url": "https://www.bnnbloomberg.ca/markets/2026/12/10/the-sp-500-tumbles-2-and-the-dow-drops-1300-points-in-a-near-wipeout-on-wall-street/"
   },
   {
-   "title": "마이크론, 자사주 매입 제한 해제에 급등",
-   "summary": "반도체 지원법(CHIPS Act) 보조금과 연계된 2년간의 자사주 매입 제한이 풀리면서 마이크론 주가가 장중 8% 넘게 올랐습니다. 같은 날 JP모건은 내년 비용 전망을 1,160억~1,170억 달러로 제시한 뒤 0.7% 올랐습니다.",
-   "source": "야후 파이낸스",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
+   "title": "브로드컴, AI 칩 매출 245% 급증에 하락장 속 상승",
+   "summary": "브로드컴은 AI 칩 매출이 245% 늘어난 223억 달러를 기록하는 등 시장 예상보다 좋은 실적을 내놓아 약세장 속에서도 3.1% 올랐습니다. 반면 시에나는 실적이 예상에 못 미쳐 12.3% 하락했습니다.",
+   "source": "AP",
+   "url": "https://www.bnnbloomberg.ca/markets/2026/12/10/the-sp-500-tumbles-2-and-the-dow-drops-1300-points-in-a-near-wipeout-on-wall-street/"
   },
   {
-   "title": "비트코인, 약 1주일 만에 5만 달러 회복",
-   "summary": "비트코인이 하루 새 한때 6% 넘게 오르며 약 1주일 만에 5만 달러를 넘어섰습니다. 스트래티지, 코인베이스, 로빈후드 등 관련주도 함께 올랐습니다.",
-   "source": "야후 파이낸스",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
+   "title": "AI 투자 회의론 확산… 버켄스탁은 실적 전망 부진에 23% 급락",
+   "summary": "엔스케일이 자금 조달을 이유로 웨스트버지니아 데이터센터 부지 공사를 멈췄다는 소식에 AI 관련주가 약세를 보였습니다. 버켄스탁은 부진한 회계연도 전망을 내놓아 23.05% 하락했고, 캐터필러도 7.77% 내렸습니다.",
+   "source": "모틀리풀",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-stocks-tumble-as-hot-inflation-data-and-ai-spending-doubts-weigh-on-markets/"
   },
   {
-   "title": "국제유가, 미 재고 증가에 소폭 하락",
-   "summary": "WTI 1월물은 0.3% 내린 배럴당 82.01달러, 브렌트유 2월물은 1.2% 내린 89.70달러에 마감했습니다. 미국 원유·디젤 재고가 늘어난 영향이며, 호르무즈 해협 인근 유조선 피격 등 해상 운송 위험은 계속되고 있습니다.",
-   "source": "블룸버그(리그존)",
-   "url": "https://www.rigzone.com/news/wire/oil_steadies_in_light_trading-09-dec-2026-185277-article/"
+   "title": "비트코인 4만8천 달러 아래로… 금값도 2% 넘게 하락",
+   "summary": "비트코인은 전날 5만 달러를 넘었다가 4만8천 달러 아래로 떨어졌고, 지난 주말에는 4만1천 달러 근처까지 밀린 바 있습니다. 금 가격도 2.25% 내린 온스당 3,716달러를 기록했습니다.",
+   "source": "AP·모틀리풀",
+   "url": "https://www.bnnbloomberg.ca/markets/2026/12/10/the-sp-500-tumbles-2-and-the-dow-drops-1300-points-in-a-near-wipeout-on-wall-street/"
   }
  ],
  "schedule": [
   {
-   "time": "22:30",
-   "text": "미국 11월 소비자물가지수(CPI) 발표"
-  },
-  {
-   "time": "22:30",
-   "text": "미국 주간 신규 실업수당 청구건수 발표"
+   "time": "09:00",
+   "text": "국내 증시 개장"
   },
   {
    "time": "23:30",
    "text": "미국 정규장 개장"
-  },
-  {
-   "time": "04:00",
-   "text": "(11일) 미국 11월 월간 재정수지 발표"
   }
  ],
  "kind": "morning"
