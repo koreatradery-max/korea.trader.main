@@ -1,101 +1,97 @@
 {
- "date": "2026-12-10",
- "weekday": "목",
- "generatedAt": "2026-12-10T21:25+09:00",
- "headline": "연준의 금리 인상 다음 날, 11월 CPI 발표를 앞두고 미국 지수 선물이 일제히 하락하고 있습니다",
+ "date": "2026-12-11",
+ "weekday": "금",
+ "generatedAt": "2026-12-11T21:25+09:00",
+ "headline": "전일 3%대 급락 뒤 반도체주 반등에 미국 지수 선물이 소폭 오르고, 유가는 5% 가까이 떨어졌습니다",
  "us": [
   {
    "name": "S&P 500 선물",
-   "value": "7,214.25",
-   "chg": "-0.69%"
+   "value": "7,071.25",
+   "chg": "+0.26%"
   },
   {
    "name": "나스닥100 선물",
-   "value": "26,611.75",
-   "chg": "-1.01%"
+   "value": "26,123.00",
+   "chg": "+0.42%"
   },
   {
    "name": "다우 선물",
-   "value": "50,334.00",
-   "chg": "-0.90%"
+   "value": "49,273.00",
+   "chg": "+0.18%"
   },
   {
    "name": "VIX(전일)",
-   "value": "21.39",
-   "chg": "+3.18%"
+   "value": "25.05",
+   "chg": "-4.50%"
   }
  ],
  "macro": [
   {
    "name": "원/달러",
-   "value": "1,321.70원",
-   "chg": "+0.17%"
+   "value": "1,324.20원",
+   "chg": "-0.62%"
   },
   {
    "name": "미 10년물",
-   "value": "4.94%",
-   "chg": "+0.6bp"
+   "value": "4.91%",
+   "chg": "-2.2bp"
   },
   {
    "name": "WTI",
-   "value": "$82.32",
-   "chg": "+0.38%"
+   "value": "$77.08",
+   "chg": "-5.90%"
   },
   {
    "name": "금",
-   "value": "$3,801.20",
-   "chg": "-0.02%"
+   "value": "$3,755.80",
+   "chg": "+0.27%"
   },
   {
    "name": "비트코인",
-   "value": "$48,224",
-   "chg": "-4.07%"
+   "value": "$46,975",
+   "chg": "-0.26%"
   }
  ],
  "news": [
   {
-   "title": "연준, 기준금리 0.25%p 인상…2027년 추가 인상 시사",
-   "summary": "연준이 만장일치로 기준금리를 연 4.00~4.25%로 올렸습니다. 점도표는 2027년에 두세 차례 추가 인상 가능성을 보여 줬고, 이 소식에 지수 선물이 약세를 보이고 있습니다.",
+   "title": "전일 뉴욕 증시 3%대 급락…연준 추가 인상·AI 투자 우려 겹쳐",
+   "summary": "목요일 S&P 500은 2.91%, 나스닥은 3.03%, 다우는 3.13% 하락했습니다. 내년에도 연준이 금리를 더 올릴 수 있다는 우려와 AI 인프라 투자 차질 소식이 함께 작용했습니다.",
+   "source": "야후 파이낸스",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"
+  },
+  {
+   "title": "장 전 반도체·메모리주 반등, 지수 선물 소폭 상승 전환",
+   "summary": "프리마켓에서 마이크론과 샌디스크가 약 2%, 웨스턴디지털과 시게이트가 약 1% 오르는 등 반도체·메모리 종목이 반등했습니다. 엔비디아, AMD, 인텔도 1% 안팎 상승 중입니다.",
    "source": "트레이딩키",
-   "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262343732-stock-cpi-fomc-avgo-mu-nvda-adbe-tradingkey"
+   "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262345796-stock-cpi-fomc-avgo-mu-nvda-amd-ai-iran-tradingkey"
   },
   {
-   "title": "오늘 밤 11월 소비자물가지수(CPI) 발표",
-   "summary": "미국 11월 CPI가 한국 시간 22시 30분에 발표됩니다. 근원 CPI는 전월 대비 0.2%, 전년 대비 2.9% 상승이 예상되고 있습니다.",
-   "source": "팁랭크스",
-   "url": "https://www.tipranks.com/news/stock-market-today-dec-10-futures-jittery-ahead-of-november-cpi-data"
+   "title": "국제유가 5% 가까이 하락, 8월 이후 최저",
+   "summary": "미 하원이 의회 승인 없는 대이란 추가 군사행동을 막는 결의안을 통과시켰고, 이스라엘에서 새 정부 구성이 승인되면서 공급 불안이 누그러졌습니다. WTI는 배럴당 77달러대로 내려왔습니다.",
+   "source": "야후 파이낸스(로이터)",
+   "url": "https://uk.finance.yahoo.com/news/brent-wti-fall-lowest-levels-100356637.html"
   },
   {
-   "title": "브로드컴, 4분기 매출 97% 증가 발표 후 프리마켓 상승",
-   "summary": "브로드컴은 회계 4분기 매출이 전년보다 97% 늘어난 354억 4천만 달러라고 발표하고 200억 달러 규모 자사주 매입 계획도 내놨습니다. 발표 후 프리마켓에서 주가가 오르고 있습니다.",
+   "title": "이란, 호르무즈 해협 재개방 제안 전달",
+   "summary": "이란 외무장관은 호르무즈 해협 재개방과 협상 재개를 위한 '균형 잡힌' 제안을 중재국을 통해 전달했다고 밝혔습니다. 유가에 반영됐던 지정학적 위험 프리미엄이 줄어드는 배경으로 꼽힙니다.",
    "source": "트레이딩키",
-   "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262343732-stock-cpi-fomc-avgo-mu-nvda-adbe-tradingkey"
+   "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262345796-stock-cpi-fomc-avgo-mu-nvda-amd-ai-iran-tradingkey"
   },
   {
-   "title": "어도비, 2027 회계연도 가이던스 실망에 프리마켓 하락",
-   "summary": "어도비는 4분기 실적이 예상치에 부합했지만 2027 회계연도 매출 전망이 시장 기대에 못 미쳤습니다. 이 소식에 프리마켓에서 주가가 5% 넘게 내리고 있습니다.",
-   "source": "롤링아웃",
-   "url": "https://rollingout.com/2026/12/10/stock-market-today-today-cpi-fed-hike/"
-  },
-  {
-   "title": "엔스케일, 웨스트버지니아 데이터센터 공사 중단…반도체주 약세",
-   "summary": "엔스케일이 자금 조달 지연을 이유로 앤트로픽에 연산 자원을 공급할 예정이던 웨스트버지니아 데이터센터 공사를 멈췄습니다. 이 소식에 프리마켓에서 반도체주가 약세를 보였습니다.",
-   "source": "롤링아웃",
-   "url": "https://rollingout.com/2026/12/10/stock-market-today-today-cpi-fed-hike/"
+   "title": "임시 예산 오늘 밤 만료…상원 정부 예산안 표결 예정",
+   "summary": "연방정부 임시 예산이 미 동부 시간 오늘 밤 만료돼 상원이 오늘 예산안 핵심 표결을 진행해야 합니다. 셧다운 여부가 장중 변수로 거론되고 있습니다.",
+   "source": "트레이딩키",
+   "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262345796-stock-cpi-fomc-avgo-mu-nvda-amd-ai-iran-tradingkey"
   }
  ],
  "schedule": [
-  {
-   "time": "22:30",
-   "text": "미국 11월 소비자물가지수(CPI) 발표"
-  },
   {
    "time": "23:30",
    "text": "미국 정규장 개장"
   },
   {
    "time": "06:00",
-   "text": "미국 정규장 마감 후 코스트코 실적 발표(11일 새벽)"
+   "text": "미국 정규장 마감 (토요일 새벽)"
   }
  ],
  "kind": "us"

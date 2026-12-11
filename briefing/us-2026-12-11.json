@@ -1,0 +1,98 @@
+{
+ "date": "2026-12-11",
+ "weekday": "금",
+ "generatedAt": "2026-12-11T21:25+09:00",
+ "headline": "전일 3%대 급락 뒤 반도체주 반등에 미국 지수 선물이 소폭 오르고, 유가는 5% 가까이 떨어졌습니다",
+ "us": [
+  {
+   "name": "S&P 500 선물",
+   "value": "7,071.25",
+   "chg": "+0.26%"
+  },
+  {
+   "name": "나스닥100 선물",
+   "value": "26,123.00",
+   "chg": "+0.42%"
+  },
+  {
+   "name": "다우 선물",
+   "value": "49,273.00",
+   "chg": "+0.18%"
+  },
+  {
+   "name": "VIX(전일)",
+   "value": "25.05",
+   "chg": "-4.50%"
+  }
+ ],
+ "macro": [
+  {
+   "name": "원/달러",
+   "value": "1,324.20원",
+   "chg": "-0.62%"
+  },
+  {
+   "name": "미 10년물",
+   "value": "4.91%",
+   "chg": "-2.2bp"
+  },
+  {
+   "name": "WTI",
+   "value": "$77.08",
+   "chg": "-5.90%"
+  },
+  {
+   "name": "금",
+   "value": "$3,755.80",
+   "chg": "+0.27%"
+  },
+  {
+   "name": "비트코인",
+   "value": "$46,975",
+   "chg": "-0.26%"
+  }
+ ],
+ "news": [
+  {
+   "title": "전일 뉴욕 증시 3%대 급락…연준 추가 인상·AI 투자 우려 겹쳐",
+   "summary": "목요일 S&P 500은 2.91%, 나스닥은 3.03%, 다우는 3.13% 하락했습니다. 내년에도 연준이 금리를 더 올릴 수 있다는 우려와 AI 인프라 투자 차질 소식이 함께 작용했습니다.",
+   "source": "야후 파이낸스",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"
+  },
+  {
+   "title": "장 전 반도체·메모리주 반등, 지수 선물 소폭 상승 전환",
+   "summary": "프리마켓에서 마이크론과 샌디스크가 약 2%, 웨스턴디지털과 시게이트가 약 1% 오르는 등 반도체·메모리 종목이 반등했습니다. 엔비디아, AMD, 인텔도 1% 안팎 상승 중입니다.",
+   "source": "트레이딩키",
+   "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262345796-stock-cpi-fomc-avgo-mu-nvda-amd-ai-iran-tradingkey"
+  },
+  {
+   "title": "국제유가 5% 가까이 하락, 8월 이후 최저",
+   "summary": "미 하원이 의회 승인 없는 대이란 추가 군사행동을 막는 결의안을 통과시켰고, 이스라엘에서 새 정부 구성이 승인되면서 공급 불안이 누그러졌습니다. WTI는 배럴당 77달러대로 내려왔습니다.",
+   "source": "야후 파이낸스(로이터)",
+   "url": "https://uk.finance.yahoo.com/news/brent-wti-fall-lowest-levels-100356637.html"
+  },
+  {
+   "title": "이란, 호르무즈 해협 재개방 제안 전달",
+   "summary": "이란 외무장관은 호르무즈 해협 재개방과 협상 재개를 위한 '균형 잡힌' 제안을 중재국을 통해 전달했다고 밝혔습니다. 유가에 반영됐던 지정학적 위험 프리미엄이 줄어드는 배경으로 꼽힙니다.",
+   "source": "트레이딩키",
+   "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262345796-stock-cpi-fomc-avgo-mu-nvda-amd-ai-iran-tradingkey"
+  },
+  {
+   "title": "임시 예산 오늘 밤 만료…상원 정부 예산안 표결 예정",
+   "summary": "연방정부 임시 예산이 미 동부 시간 오늘 밤 만료돼 상원이 오늘 예산안 핵심 표결을 진행해야 합니다. 셧다운 여부가 장중 변수로 거론되고 있습니다.",
+   "source": "트레이딩키",
+   "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262345796-stock-cpi-fomc-avgo-mu-nvda-amd-ai-iran-tradingkey"
+  }
+ ],
+ "schedule": [
+  {
+   "time": "23:30",
+   "text": "미국 정규장 개장"
+  },
+  {
+   "time": "06:00",
+   "text": "미국 정규장 마감 (토요일 새벽)"
+  }
+ ],
+ "kind": "us"
+}
