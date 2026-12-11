@@ -1,0 +1,98 @@
+{
+ "date": "2026-12-12",
+ "weekday": "토",
+ "generatedAt": "2026-12-12T08:15+09:00",
+ "headline": "브로드컴 급등에 반도체지수가 4.24% 반등해 나스닥은 1.09% 올랐지만, 유가가 6% 가까이 내리며 에너지주가 약세를 보여 다우는 0.31% 하락했습니다.",
+ "us": [
+  {
+   "name": "S&P 500",
+   "value": "7,066.17",
+   "chg": "+0.28%"
+  },
+  {
+   "name": "나스닥",
+   "value": "23,587.96",
+   "chg": "+1.09%"
+  },
+  {
+   "name": "다우",
+   "value": "48,993.88",
+   "chg": "-0.31%"
+  },
+  {
+   "name": "필라델피아 반도체",
+   "value": "9,167.84",
+   "chg": "+4.24%"
+  }
+ ],
+ "macro": [
+  {
+   "name": "원/달러",
+   "value": "1,327.00원",
+   "chg": "-0.41%"
+  },
+  {
+   "name": "미 10년물",
+   "value": "4.89%",
+   "chg": "-3.4bp"
+  },
+  {
+   "name": "WTI",
+   "value": "$77.20",
+   "chg": "-5.75%"
+  },
+  {
+   "name": "금",
+   "value": "$3,743.70",
+   "chg": "-0.06%"
+  },
+  {
+   "name": "비트코인",
+   "value": "$46,860",
+   "chg": "-0.51%"
+  }
+ ],
+ "news": [
+  {
+   "title": "뉴욕증시 혼조 마감… 반도체 반등에 나스닥 1.09% 상승",
+   "summary": "11일(현지시간) 나스닥은 1.09%, S&P 500은 0.27% 올랐지만 다우는 에너지주 약세 영향으로 0.31% 내렸습니다. 전날 급락 뒤 반도체주가 반등을 이끌었습니다.",
+   "source": "모틀리풀(야후 파이낸스)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-11-222517190.html"
+  },
+  {
+   "title": "브로드컴 8.72% 급등… AI 칩 매출 전망에 반도체 투자심리 회복",
+   "summary": "브로드컴은 AI 칩 매출에 대한 긍정적인 전망을 내놓은 뒤 주가가 8.72% 올랐습니다. 이 소식이 반도체 업종 전반의 투자심리를 되살렸다는 평가가 나왔습니다.",
+   "source": "모틀리풀(야후 파이낸스)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-11-222517190.html"
+  },
+  {
+   "title": "마이크론·메타 장중 강세… 기술주 중심 반등",
+   "summary": "장중 마이크론은 AI 기반 자동차용 신형 칩 출하 소식에 7% 넘게 올랐고, 메타도 5%대 상승했습니다. 전날 매도세 이후 반도체·AI 종목으로 매수세가 돌아왔습니다.",
+   "source": "모틀리풀(야후 파이낸스)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-midday-dec-11-174129034.html"
+  },
+  {
+   "title": "국제유가 6% 안팎 급락… 8월 이후 최저 수준",
+   "summary": "이란 전쟁이 완화될 수 있다는 기대에 WTI는 7% 가까이 내려 배럴당 76달러 부근까지 떨어지며 8월 초 이후 최저 수준을 기록했습니다. 미 하원이 의회 승인 없는 참전을 막는 결의안을 통과시킨 점이 영향을 줬습니다.",
+   "source": "야후 파이낸스",
+   "url": "https://finance.yahoo.com/markets/article/oil-prices-tank-5-to-lowest-level-since-august-153606999.html"
+  },
+  {
+   "title": "이스라엘 네타냐후 총리 실각… 아이젠코트 소수 정부 출범",
+   "summary": "이스라엘에서 가디 아이젠코트 전 참모총장이 의회 승인을 받아 네타냐후 총리를 밀어내고 소수 정부를 꾸렸습니다. 시장에서는 이란 공습 재개 가능성이 낮아질 수 있다는 분석이 나왔습니다.",
+   "source": "로이터",
+   "url": "https://boereport.com/2026/12/11/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster/"
+  }
+ ],
+ "schedule": [
+  {
+   "time": "종일",
+   "text": "국내 증시 주말 휴장"
+  },
+  {
+   "time": "종일",
+   "text": "미국 증시 주말 휴장 (다음 정규장은 12월 14일(월) 23:30 개장)"
+  }
+ ],
+ "kind": "morning"
+}
