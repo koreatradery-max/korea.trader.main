@@ -1,8 +1,8 @@
 {
- "date": "2026-12-12",
- "weekday": "토",
- "generatedAt": "2026-12-12T08:15+09:00",
- "headline": "브로드컴 급등에 반도체지수가 4.24% 반등해 나스닥은 1.09% 올랐지만, 유가가 6% 가까이 내리며 에너지주가 약세를 보여 다우는 0.31% 하락했습니다.",
+ "date": "2026-12-14",
+ "weekday": "월",
+ "generatedAt": "2026-12-14T08:10+09:00",
+ "headline": "주말 사이 이란 혁명수비대가 호르무즈 해협 유조선 기뢰 피격을 주장했고, 이번 주에는 일본은행 금리 결정과 오라클·마이크론 실적이 예정돼 있습니다.",
  "us": [
   {
    "name": "S&P 500",
@@ -28,8 +28,8 @@
  "macro": [
   {
    "name": "원/달러",
-   "value": "1,327.00원",
-   "chg": "-0.41%"
+   "value": "1,327.50원",
+   "chg": "-0.38%"
   },
   {
    "name": "미 10년물",
@@ -39,59 +39,67 @@
   {
    "name": "WTI",
    "value": "$77.20",
-   "chg": "-5.75%"
+   "chg": "0.00%"
   },
   {
    "name": "금",
    "value": "$3,743.70",
-   "chg": "-0.06%"
+   "chg": "0.00%"
   },
   {
    "name": "비트코인",
-   "value": "$46,860",
-   "chg": "-0.51%"
+   "value": "$47,841",
+   "chg": "-0.02%"
   }
  ],
  "news": [
   {
-   "title": "뉴욕증시 혼조 마감… 반도체 반등에 나스닥 1.09% 상승",
-   "summary": "11일(현지시간) 나스닥은 1.09%, S&P 500은 0.27% 올랐지만 다우는 에너지주 약세 영향으로 0.31% 내렸습니다. 전날 급락 뒤 반도체주가 반등을 이끌었습니다.",
-   "source": "모틀리풀(야후 파이낸스)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-11-222517190.html"
+   "title": "이란 혁명수비대 \"호르무즈서 유조선 기뢰 피격\"… 미군은 부인",
+   "summary": "이란 혁명수비대는 13일 호르무즈 해협에서 24시간 동안 유조선 5척이 기뢰에 부딪혔다고 주장했습니다. 미 중부사령부는 이 주장을 부인했습니다.",
+   "source": "알자지라",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza"
   },
   {
-   "title": "브로드컴 8.72% 급등… AI 칩 매출 전망에 반도체 투자심리 회복",
-   "summary": "브로드컴은 AI 칩 매출에 대한 긍정적인 전망을 내놓은 뒤 주가가 8.72% 올랐습니다. 이 소식이 반도체 업종 전반의 투자심리를 되살렸다는 평가가 나왔습니다.",
-   "source": "모틀리풀(야후 파이낸스)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-11-222517190.html"
+   "title": "후티 반군, 사우디 공격 주장… 사우디는 리야드행 드론 요격",
+   "summary": "예멘 후티 반군은 13일 리야드와 제다항, 송유관 펌프장 등을 공격했다고 주장했으며, 사우디 방공망은 리야드로 향하던 드론을 요격했다고 밝혔습니다. 후티 측 주장은 확인되지 않았습니다.",
+   "source": "걸프뉴스",
+   "url": "https://gulfnews.com/world/gulf/middle-east-conflict-irgc-warns-us-after-downing-another-drone-houthis-claim-saudi-attacks-1.500781835"
   },
   {
-   "title": "마이크론·메타 장중 강세… 기술주 중심 반등",
-   "summary": "장중 마이크론은 AI 기반 자동차용 신형 칩 출하 소식에 7% 넘게 올랐고, 메타도 5%대 상승했습니다. 전날 매도세 이후 반도체·AI 종목으로 매수세가 돌아왔습니다.",
-   "source": "모틀리풀(야후 파이낸스)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-midday-dec-11-174129034.html"
+   "title": "일본은행, 18일 금리 결정… 1.5%로 인상 전망 우세",
+   "summary": "일본은행은 17~18일 통화정책회의를 엽니다. 로이터 조사에서 이코노미스트 70명 모두가 기준금리를 1.25%에서 1.5%로 0.25%p 올릴 것으로 예상했습니다.",
+   "source": "인베스팅라이브",
+   "url": "https://investinglive.com/central-banks/boj-tankan-preview-three-things-to-watch-before-friday-s-expected-hike-to-1-5/"
   },
   {
-   "title": "국제유가 6% 안팎 급락… 8월 이후 최저 수준",
-   "summary": "이란 전쟁이 완화될 수 있다는 기대에 WTI는 7% 가까이 내려 배럴당 76달러 부근까지 떨어지며 8월 초 이후 최저 수준을 기록했습니다. 미 하원이 의회 승인 없는 참전을 막는 결의안을 통과시킨 점이 영향을 줬습니다.",
-   "source": "야후 파이낸스",
-   "url": "https://finance.yahoo.com/markets/article/oil-prices-tank-5-to-lowest-level-since-august-153606999.html"
+   "title": "이번 주 오라클·마이크론·나이키 실적 발표",
+   "summary": "오라클은 14일(현지시간) 장 마감 후, 마이크론과 나이키는 17일 장 마감 후 실적을 발표할 예정입니다. 마이크론은 앞서 분기 매출을 615억 달러 안팎으로 제시한 바 있습니다.",
+   "source": "인베스팅닷컴",
+   "url": "https://www.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-1418-2026-5083158"
   },
   {
-   "title": "이스라엘 네타냐후 총리 실각… 아이젠코트 소수 정부 출범",
-   "summary": "이스라엘에서 가디 아이젠코트 전 참모총장이 의회 승인을 받아 네타냐후 총리를 밀어내고 소수 정부를 꾸렸습니다. 시장에서는 이란 공습 재개 가능성이 낮아질 수 있다는 분석이 나왔습니다.",
-   "source": "로이터",
-   "url": "https://boereport.com/2026/12/11/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster/"
+   "title": "연준, 지난주 0.25%p 인상… 내년 추가 인상 시사",
+   "summary": "미 연준은 9일 기준금리를 0.25%p 올려 올해 두 번째 인상을 단행했습니다. 점도표는 2027년에 최소 두 차례 추가 인상 가능성을 보여줬습니다.",
+   "source": "키플링어",
+   "url": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"
   }
  ],
  "schedule": [
   {
-   "time": "종일",
-   "text": "국내 증시 주말 휴장"
+   "time": "08:50",
+   "text": "일본은행 12월 단칸(기업단기경제관측) 발표"
   },
   {
-   "time": "종일",
-   "text": "미국 증시 주말 휴장 (다음 정규장은 12월 14일(월) 23:30 개장)"
+   "time": "13:30",
+   "text": "일본 10월 산업생산 발표"
+  },
+  {
+   "time": "23:30",
+   "text": "미국 정규장 개장"
+  },
+  {
+   "time": "장 마감 후",
+   "text": "오라클 실적 발표 (한국 시간 15일 새벽)"
   }
  ],
  "kind": "morning"

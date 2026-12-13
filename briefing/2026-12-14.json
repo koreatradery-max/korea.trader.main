@@ -1,0 +1,106 @@
+{
+ "date": "2026-12-14",
+ "weekday": "월",
+ "generatedAt": "2026-12-14T08:10+09:00",
+ "headline": "주말 사이 이란 혁명수비대가 호르무즈 해협 유조선 기뢰 피격을 주장했고, 이번 주에는 일본은행 금리 결정과 오라클·마이크론 실적이 예정돼 있습니다.",
+ "us": [
+  {
+   "name": "S&P 500",
+   "value": "7,066.17",
+   "chg": "+0.28%"
+  },
+  {
+   "name": "나스닥",
+   "value": "23,587.96",
+   "chg": "+1.09%"
+  },
+  {
+   "name": "다우",
+   "value": "48,993.88",
+   "chg": "-0.31%"
+  },
+  {
+   "name": "필라델피아 반도체",
+   "value": "9,167.84",
+   "chg": "+4.24%"
+  }
+ ],
+ "macro": [
+  {
+   "name": "원/달러",
+   "value": "1,327.50원",
+   "chg": "-0.38%"
+  },
+  {
+   "name": "미 10년물",
+   "value": "4.89%",
+   "chg": "-3.4bp"
+  },
+  {
+   "name": "WTI",
+   "value": "$77.20",
+   "chg": "0.00%"
+  },
+  {
+   "name": "금",
+   "value": "$3,743.70",
+   "chg": "0.00%"
+  },
+  {
+   "name": "비트코인",
+   "value": "$47,841",
+   "chg": "-0.02%"
+  }
+ ],
+ "news": [
+  {
+   "title": "이란 혁명수비대 \"호르무즈서 유조선 기뢰 피격\"… 미군은 부인",
+   "summary": "이란 혁명수비대는 13일 호르무즈 해협에서 24시간 동안 유조선 5척이 기뢰에 부딪혔다고 주장했습니다. 미 중부사령부는 이 주장을 부인했습니다.",
+   "source": "알자지라",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza"
+  },
+  {
+   "title": "후티 반군, 사우디 공격 주장… 사우디는 리야드행 드론 요격",
+   "summary": "예멘 후티 반군은 13일 리야드와 제다항, 송유관 펌프장 등을 공격했다고 주장했으며, 사우디 방공망은 리야드로 향하던 드론을 요격했다고 밝혔습니다. 후티 측 주장은 확인되지 않았습니다.",
+   "source": "걸프뉴스",
+   "url": "https://gulfnews.com/world/gulf/middle-east-conflict-irgc-warns-us-after-downing-another-drone-houthis-claim-saudi-attacks-1.500781835"
+  },
+  {
+   "title": "일본은행, 18일 금리 결정… 1.5%로 인상 전망 우세",
+   "summary": "일본은행은 17~18일 통화정책회의를 엽니다. 로이터 조사에서 이코노미스트 70명 모두가 기준금리를 1.25%에서 1.5%로 0.25%p 올릴 것으로 예상했습니다.",
+   "source": "인베스팅라이브",
+   "url": "https://investinglive.com/central-banks/boj-tankan-preview-three-things-to-watch-before-friday-s-expected-hike-to-1-5/"
+  },
+  {
+   "title": "이번 주 오라클·마이크론·나이키 실적 발표",
+   "summary": "오라클은 14일(현지시간) 장 마감 후, 마이크론과 나이키는 17일 장 마감 후 실적을 발표할 예정입니다. 마이크론은 앞서 분기 매출을 615억 달러 안팎으로 제시한 바 있습니다.",
+   "source": "인베스팅닷컴",
+   "url": "https://www.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-1418-2026-5083158"
+  },
+  {
+   "title": "연준, 지난주 0.25%p 인상… 내년 추가 인상 시사",
+   "summary": "미 연준은 9일 기준금리를 0.25%p 올려 올해 두 번째 인상을 단행했습니다. 점도표는 2027년에 최소 두 차례 추가 인상 가능성을 보여줬습니다.",
+   "source": "키플링어",
+   "url": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"
+  }
+ ],
+ "schedule": [
+  {
+   "time": "08:50",
+   "text": "일본은행 12월 단칸(기업단기경제관측) 발표"
+  },
+  {
+   "time": "13:30",
+   "text": "일본 10월 산업생산 발표"
+  },
+  {
+   "time": "23:30",
+   "text": "미국 정규장 개장"
+  },
+  {
+   "time": "장 마감 후",
+   "text": "오라클 실적 발표 (한국 시간 15일 새벽)"
+  }
+ ],
+ "kind": "morning"
+}
