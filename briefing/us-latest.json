@@ -1,87 +1,87 @@
 {
- "date": "2026-12-11",
- "weekday": "금",
- "generatedAt": "2026-12-11T21:25+09:00",
- "headline": "전일 3%대 급락 뒤 반도체주 반등에 미국 지수 선물이 소폭 오르고, 유가는 5% 가까이 떨어졌습니다",
+ "date": "2026-12-14",
+ "weekday": "월",
+ "generatedAt": "2026-12-14T21:25+09:00",
+ "headline": "지난주 급락했던 AI·반도체주가 진정되며 미국 지수 선물이 소폭 오르고 있고, 오늘 장 마감 후 오라클이 실적을 발표합니다",
  "us": [
   {
    "name": "S&P 500 선물",
-   "value": "7,071.25",
-   "chg": "+0.26%"
+   "value": "7,083.25",
+   "chg": "+0.21%"
   },
   {
    "name": "나스닥100 선물",
-   "value": "26,123.00",
-   "chg": "+0.42%"
+   "value": "26,338.25",
+   "chg": "+0.06%"
   },
   {
    "name": "다우 선물",
-   "value": "49,273.00",
-   "chg": "+0.18%"
+   "value": "49,147.00",
+   "chg": "+0.23%"
   },
   {
    "name": "VIX(전일)",
-   "value": "25.05",
-   "chg": "-4.50%"
+   "value": "23.51",
+   "chg": "+1.12%"
   }
  ],
  "macro": [
   {
    "name": "원/달러",
-   "value": "1,324.20원",
-   "chg": "-0.62%"
+   "value": "1,326.90원",
+   "chg": "-0.05%"
   },
   {
    "name": "미 10년물",
-   "value": "4.91%",
-   "chg": "-2.2bp"
+   "value": "4.88%",
+   "chg": "-0.8bp"
   },
   {
    "name": "WTI",
-   "value": "$77.08",
-   "chg": "-5.90%"
+   "value": "$77.98",
+   "chg": "+1.01%"
   },
   {
    "name": "금",
-   "value": "$3,755.80",
-   "chg": "+0.27%"
+   "value": "$3,712.50",
+   "chg": "-0.83%"
   },
   {
    "name": "비트코인",
-   "value": "$46,975",
-   "chg": "-0.26%"
+   "value": "$46,844",
+   "chg": "-1.24%"
   }
  ],
  "news": [
   {
-   "title": "전일 뉴욕 증시 3%대 급락…연준 추가 인상·AI 투자 우려 겹쳐",
-   "summary": "목요일 S&P 500은 2.91%, 나스닥은 3.03%, 다우는 3.13% 하락했습니다. 내년에도 연준이 금리를 더 올릴 수 있다는 우려와 AI 인프라 투자 차질 소식이 함께 작용했습니다.",
-   "source": "야후 파이낸스",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"
+   "title": "미국 지수 선물 소폭 상승…AI·반도체주 진정세",
+   "summary": "올해 마지막 완전한 거래 주간을 시작하며 S&P 500과 다우 선물은 소폭 올랐고, 지난주 AI 투자 자금 조달 우려로 급락했던 반도체·AI주는 장 전 큰 움직임 없이 진정된 모습입니다. 브렌트유 선물은 0.7% 반등했습니다.",
+   "source": "로이터(야후 파이낸스)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-muted-ai-111120884.html"
   },
   {
-   "title": "장 전 반도체·메모리주 반등, 지수 선물 소폭 상승 전환",
-   "summary": "프리마켓에서 마이크론과 샌디스크가 약 2%, 웨스턴디지털과 시게이트가 약 1% 오르는 등 반도체·메모리 종목이 반등했습니다. 엔비디아, AMD, 인텔도 1% 안팎 상승 중입니다.",
-   "source": "트레이딩키",
-   "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262345796-stock-cpi-fomc-avgo-mu-nvda-amd-ai-iran-tradingkey"
+   "title": "연준 금리 인상 뒤 첫 주…내년 추가 인상 베팅 커져",
+   "summary": "연준은 지난주 예상대로 기준금리를 0.25%p 올렸고, 워시 의장은 물가가 여전히 너무 높다고 밝혔습니다. 11월 소비자물가 상승 압력이 다소 낮아졌지만 금융시장에서는 내년 추가 인상 가능성에 대한 베팅이 늘었으며, 오늘은 무살렘 세인트루이스 연은 총재의 발언이 예정돼 있습니다.",
+   "source": "로이터(야후 파이낸스)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-muted-ai-111120884.html"
   },
   {
-   "title": "국제유가 5% 가까이 하락, 8월 이후 최저",
-   "summary": "미 하원이 의회 승인 없는 대이란 추가 군사행동을 막는 결의안을 통과시켰고, 이스라엘에서 새 정부 구성이 승인되면서 공급 불안이 누그러졌습니다. WTI는 배럴당 77달러대로 내려왔습니다.",
-   "source": "야후 파이낸스(로이터)",
-   "url": "https://uk.finance.yahoo.com/news/brent-wti-fall-lowest-levels-100356637.html"
+   "title": "오라클, 오늘 장 마감 후 분기 실적 발표",
+   "summary": "오라클이 월요일 장 마감 후 실적을 발표합니다. 지난 분기 잔여 수행 의무(RPO)는 6,640억 달러, 잉여현금흐름은 마이너스 50억 달러였으며, 이번 발표에서는 AI 인프라 투자와 클라우드 성장, 자금 조달 문제가 관심사로 꼽힙니다.",
+   "source": "인베스팅닷컴(야후 파이낸스)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/investing-com-stocks-watch-week-033415943.html"
   },
   {
-   "title": "이란, 호르무즈 해협 재개방 제안 전달",
-   "summary": "이란 외무장관은 호르무즈 해협 재개방과 협상 재개를 위한 '균형 잡힌' 제안을 중재국을 통해 전달했다고 밝혔습니다. 유가에 반영됐던 지정학적 위험 프리미엄이 줄어드는 배경으로 꼽힙니다.",
-   "source": "트레이딩키",
-   "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262345796-stock-cpi-fomc-avgo-mu-nvda-amd-ai-iran-tradingkey"
+   "title": "앤트로픽, 장 전 3%대 하락…내일 보호예수 일부 해제",
+   "summary": "상장 후 침묵 기간이 끝나 모건스탠리·제프리스 등이 분석 보고서를 내놓은 가운데 앤트로픽 주가는 장 전 3.1% 내렸습니다. 화요일에는 부분적인 보호예수 해제로 최대 3억 300만 주가 매도 가능해집니다.",
+   "source": "로이터·인베스팅닷컴(야후 파이낸스)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-muted-ai-111120884.html"
   },
   {
-   "title": "임시 예산 오늘 밤 만료…상원 정부 예산안 표결 예정",
-   "summary": "연방정부 임시 예산이 미 동부 시간 오늘 밤 만료돼 상원이 오늘 예산안 핵심 표결을 진행해야 합니다. 셧다운 여부가 장중 변수로 거론되고 있습니다.",
-   "source": "트레이딩키",
-   "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262345796-stock-cpi-fomc-avgo-mu-nvda-amd-ai-iran-tradingkey"
+   "title": "제약·바이오 장 전 등락…리듬 상승, 반다 하락",
+   "summary": "아스트라제네카가 비만 치료제 개발사 리듬 파마슈티컬스를 약 100억 달러에 인수하는 협상을 마무리하고 있다는 파이낸셜타임스 보도에 리듬 주가는 장 전 3.5% 올랐습니다. 반다 파마슈티컬스는 미 FDA가 희귀 피부질환 치료제 승인을 거절하면서 9.5% 떨어졌습니다.",
+   "source": "로이터(야후 파이낸스)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-muted-ai-111120884.html"
   }
  ],
  "schedule": [
@@ -91,7 +91,7 @@
   },
   {
    "time": "06:00",
-   "text": "미국 정규장 마감 (토요일 새벽)"
+   "text": "미국 정규장 마감 (화요일 새벽), 이어 오라클 분기 실적 발표 예정"
   }
  ],
  "kind": "us"
