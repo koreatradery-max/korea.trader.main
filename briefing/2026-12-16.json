@@ -1,0 +1,98 @@
+{
+ "date": "2026-12-16",
+ "weekday": "수",
+ "generatedAt": "2026-12-16T08:05+09:00",
+ "headline": "예상보다 높은 근원 생산자물가와 추가 긴축 우려에 뉴욕증시 3대 지수가 모두 내렸고, 다우와 나스닥은 연초 대비 하락으로 돌아섰습니다.",
+ "us": [
+  {
+   "name": "S&P 500",
+   "value": "6,893.46",
+   "chg": "-1.30%"
+  },
+  {
+   "name": "나스닥",
+   "value": "23,106.43",
+   "chg": "-0.87%"
+  },
+  {
+   "name": "다우",
+   "value": "47,713.51",
+   "chg": "-1.62%"
+  },
+  {
+   "name": "필라델피아 반도체",
+   "value": "8,840.19",
+   "chg": "-0.52%"
+  }
+ ],
+ "macro": [
+  {
+   "name": "원/달러",
+   "value": "1,341.00원",
+   "chg": "+1.17%"
+  },
+  {
+   "name": "미 10년물",
+   "value": "4.84%",
+   "chg": "-2bp"
+  },
+  {
+   "name": "WTI",
+   "value": "$76.08",
+   "chg": "0.00%"
+  },
+  {
+   "name": "금",
+   "value": "$3,738.10",
+   "chg": "0.00%"
+  },
+  {
+   "name": "비트코인",
+   "value": "$45,315",
+   "chg": "-0.99%"
+  }
+ ],
+ "news": [
+  {
+   "title": "뉴욕증시 일제히 하락… 다우 786포인트↓, 다우·나스닥 올해 상승분 반납",
+   "summary": "15일 다우는 1.62%, S&P 500은 1.30%, 나스닥은 0.87% 내렸습니다. 다우는 5거래일 연속 하락했고, S&P 500의 11개 업종이 모두 약세를 보였습니다.",
+   "source": "컴퍼니 크로니클",
+   "url": "https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026"
+  },
+  {
+   "title": "美 11월 근원 PPI 0.4% 상승… 예상치 0.2% 웃돌아",
+   "summary": "11월 생산자물가는 휘발유 가격 하락으로 전월보다 0.1% 내렸지만, 근원 생산자물가는 0.4% 올라 시장 예상(0.2%)을 웃돌았습니다. 이에 연준의 추가 금리 인상 전망이 힘을 얻었습니다.",
+   "source": "비스타P글로벌",
+   "url": "https://vistapglobal.com/stock-market-today-december-15-2026-bearish-sp-500-falls-1-30-dow-sheds-786-points-as-hot-core-ppi-views-fuel-fed-hike-fears-ant-azn-eprx-kod-modd-net-orcl-ser-spcx-tsla/"
+  },
+  {
+   "title": "윌리엄스 뉴욕연은 총재 \"내년 추가 긴축 필요할 듯\"",
+   "summary": "존 윌리엄스 뉴욕 연은 총재는 인플레이션이 여전히 너무 높다며 내년에 통화정책을 어느 정도 더 긴축하는 것이 적절할 것이라고 말했습니다. 연준은 지난 9일 기준금리를 4.00~4.25%로 올린 바 있습니다.",
+   "source": "컴퍼니 크로니클",
+   "url": "https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026"
+  },
+  {
+   "title": "오라클, 실적 호조에 9.9% 급등… 엔비디아는 52주 신저가",
+   "summary": "오라클은 2분기 매출이 38% 늘어난 220억 9천만 달러로 예상치를 웃돌면서 9.89% 올랐습니다. 반면 엔비디아는 3.63% 내려 52주 최저가를 기록했습니다.",
+   "source": "비스타P글로벌",
+   "url": "https://vistapglobal.com/stock-market-today-december-15-2026-bearish-sp-500-falls-1-30-dow-sheds-786-points-as-hot-core-ppi-views-fuel-fed-hike-fears-ant-azn-eprx-kod-modd-net-orcl-ser-spcx-tsla/"
+  },
+  {
+   "title": "화이자, 2027년 매출 가이던스 580억~610억 달러 제시",
+   "summary": "화이자는 2027년 매출 전망을 580억~610억 달러, 조정 주당순이익 전망을 2.70~2.90달러로 발표했습니다. 2026년 전망은 유지했습니다.",
+   "source": "화이자 공시(미 SEC)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000078003/000007800326000139/pfe-12152026xexh99.htm"
+  }
+ ],
+ "schedule": [
+  {
+   "time": "22:30",
+   "text": "미국 11월 소매판매 발표"
+  },
+  {
+   "time": "23:30",
+   "text": "미국 정규장 개장"
+  }
+ ],
+ "kind": "morning"
+}
