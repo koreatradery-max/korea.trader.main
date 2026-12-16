@@ -1,0 +1,110 @@
+{
+ "date": "2026-12-17",
+ "weekday": "목",
+ "generatedAt": "2026-12-17T08:06+09:00",
+ "headline": "미국의 대중 반도체 수출 확대 의사 소식과 애플·마이크론 계약에 반도체지수가 6% 뛰며 뉴욕증시 3대 지수가 반등했습니다.",
+ "us": [
+  {
+   "name": "S&P 500",
+   "value": "6,974.08",
+   "chg": "+1.17%"
+  },
+  {
+   "name": "나스닥",
+   "value": "23,448.50",
+   "chg": "+1.48%"
+  },
+  {
+   "name": "다우",
+   "value": "47,916.42",
+   "chg": "+0.43%"
+  },
+  {
+   "name": "필라델피아 반도체",
+   "value": "9,369.93",
+   "chg": "+5.99%"
+  }
+ ],
+ "macro": [
+  {
+   "name": "원/달러",
+   "value": "1,356.50원",
+   "chg": "+1.16%"
+  },
+  {
+   "name": "미 10년물",
+   "value": "4.90%",
+   "chg": "+6.4bp"
+  },
+  {
+   "name": "WTI",
+   "value": "$78.34",
+   "chg": "0.00%"
+  },
+  {
+   "name": "금",
+   "value": "$3,638.80",
+   "chg": "0.00%"
+  },
+  {
+   "name": "비트코인",
+   "value": "$43,582",
+   "chg": "-1.57%"
+  }
+ ],
+ "news": [
+  {
+   "title": "반도체주 일제히 반등… 필라델피아 반도체지수 5.99% 상승",
+   "summary": "트럼프 대통령이 시진핑 주석에게 미국이 중국에 더 많은 반도체를 수출할 의향이 있다고 말했다는 중국 측 발표가 나오면서 반도체주가 크게 올랐습니다. 다만 이는 중국 측 설명이며 구체적인 칩이나 기업은 언급되지 않았습니다.",
+   "source": "컴퍼니 크로니클",
+   "url": "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026"
+  },
+  {
+   "title": "애플, 마이크론과 85억 달러 메모리 공급 계약… 마이크론 7.9%↑",
+   "summary": "애플이 마이크론의 버지니아 매너서스 공장에서 생산하는 메모리를 자사 모뎀용으로 공급받는 약 85억 달러 규모 계약을 발표했습니다. 마이크론 주가는 801.79달러로 마감했고, 생산은 2028년부터 시작될 예정입니다.",
+   "source": "컴퍼니 크로니클",
+   "url": "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026"
+  },
+  {
+   "title": "AMD 9.3%·엔비디아 3.4% 상승, 전날 낙폭 만회",
+   "summary": "AMD는 454.45달러, 엔비디아는 123.28달러, 브로드컴은 3.07% 올랐습니다. S&P 500과 나스닥은 전날 하락분을 되찾았고, 애플·아마존·테슬라는 소폭 내렸습니다.",
+   "source": "모틀리 풀",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/"
+  },
+  {
+   "title": "바스라항 인근 유조선 드론 피격… WTI 3.6%·브렌트 4.2% 상승",
+   "summary": "이라크 바스라항 근처에서 유조선이 드론 공격을 받았다는 소식에 WTI 1월물이 장 마감 후 배럴당 78.80달러 안팎까지 올랐습니다. 금 2월물은 약 1.6% 내렸습니다.",
+   "source": "컴퍼니 크로니클",
+   "url": "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026"
+  },
+  {
+   "title": "미 11월 소매판매 보합… 10년물 국채금리 4.90%로 상승",
+   "summary": "미국 11월 소매판매는 전월과 같은 수준(0.0%)에 머물렀습니다. 10년물 국채금리는 6bp 오른 4.90%, 달러지수는 약 0.8% 오른 106.6 수준을 기록했습니다.",
+   "source": "컴퍼니 크로니클",
+   "url": "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026"
+  }
+ ],
+ "schedule": [
+  {
+   "time": "19:00",
+   "text": "유로존 11월 소비자물가 발표"
+  },
+  {
+   "time": "21:00",
+   "text": "영국 중앙은행(BOE) 통화정책 결정"
+  },
+  {
+   "time": "22:15",
+   "text": "유럽중앙은행(ECB) 통화정책 결정"
+  },
+  {
+   "time": "22:30",
+   "text": "미국 주간 신규 실업수당 청구건수·11월 주택착공·건축허가 발표"
+  },
+  {
+   "time": "23:30",
+   "text": "미국 정규장 개장"
+  }
+ ],
+ "kind": "morning"
+}
