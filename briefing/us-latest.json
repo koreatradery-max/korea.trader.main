@@ -1,97 +1,101 @@
 {
- "date": "2026-12-16",
- "weekday": "수",
- "generatedAt": "2026-12-16T21:35+09:00",
- "headline": "전날 급락 뒤 AI·반도체주 반등에 나스닥100 선물이 1%대 오르며 11월 소매판매 발표를 기다리고 있습니다",
+ "date": "2026-12-17",
+ "weekday": "목",
+ "generatedAt": "2026-12-17T21:35+09:00",
+ "headline": "반도체주 반등 이틀째에 나스닥100 선물이 1%대 오르며 마이크론 실적과 러트닉 청문회를 기다리고 있습니다",
  "us": [
   {
    "name": "S&P 500 선물",
-   "value": "6,935.00",
-   "chg": "+0.52%"
+   "value": "7,059.00",
+   "chg": ""
   },
   {
    "name": "나스닥100 선물",
-   "value": "26,022.75",
-   "chg": "+1.07%"
+   "value": "26,752.00",
+   "chg": ""
   },
   {
    "name": "다우 선물",
-   "value": "47,745.00",
-   "chg": "-0.03%"
+   "value": "48,216.00",
+   "chg": ""
   },
   {
    "name": "VIX(전일)",
-   "value": "24.64",
-   "chg": "-2.99%"
+   "value": "22.05",
+   "chg": "-7.24%"
   }
  ],
  "macro": [
   {
    "name": "원/달러",
-   "value": "1,353.50원",
-   "chg": "+0.93%"
+   "value": "1,347.20원",
+   "chg": "-0.69%"
   },
   {
    "name": "미 10년물",
-   "value": "4.85%",
-   "chg": "+0.8bp"
+   "value": "4.96%",
+   "chg": "+6bp"
   },
   {
    "name": "WTI",
-   "value": "$77.17",
-   "chg": "+1.43%"
+   "value": "$80.56",
+   "chg": ""
   },
   {
    "name": "금",
-   "value": "$3,674.40",
-   "chg": "-1.70%"
+   "value": "$3,697.60",
+   "chg": ""
   },
   {
    "name": "비트코인",
-   "value": "$44,048",
-   "chg": "-0.52%"
+   "value": "$45,729",
+   "chg": "+3.97%"
   }
  ],
  "news": [
   {
-   "title": "AI주 회복에 미국 지수 선물 반등",
-   "summary": "전날 오라클 호실적에도 기술주 랠리가 꺾이며 마감했던 뉴욕 증시가 선물시장에서 반등하고 있습니다. 다우지수는 전날 5거래일 연속 하락하며 올해 처음으로 연초 대비 마이너스로 마감했습니다.",
-   "source": "로이터(야후 파이낸스)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-rise-ai-110731765.html"
+   "title": "반도체주 랠리 이어지며 미국 지수 선물 상승",
+   "summary": "AI 투자 수익성 우려로 인한 매도 이후 반도체주 중심의 반등이 이틀째 이어지고 있습니다. 미국 동부시간 오전 6시 35분 기준 나스닥100 선물은 1.76%, S&P 500 선물은 1.13% 올랐고 엔비디아는 장 전 5.5% 상승했습니다.",
+   "source": "로이터(인베스팅닷컴)",
+   "url": "https://www.investing.com/news/economy-news/wall-st-futures-rise-as-chips-extend-rally-micron-results-awaited-5092050"
   },
   {
-   "title": "반도체주 프리마켓 일제히 상승",
-   "summary": "전날 3%대 하락했던 엔비디아가 프리마켓에서 1%대 오르고 인텔·마이크론도 2~3%대 상승했습니다. 엔비디아는 수출 통제 관련 조사 우려로 10월 고점 이후 상승분의 절반을 반납한 상태입니다.",
-   "source": "로이터(야후 파이낸스)",
-   "url": "https://kfgo.com/2026/12/16/us-stock-futures-rise-as-ai-trade-recovers-data-on-tap/"
+   "title": "마이크론, 오늘 장 마감 후 실적 발표",
+   "summary": "마이크론이 미국 장 마감 후 실적을 발표할 예정입니다. 애플과의 85억 달러 규모 메모리 칩 계약 소식이 전해진 가운데 마이크론 주가는 장 전 2.7% 올랐습니다.",
+   "source": "로이터(인베스팅닷컴)",
+   "url": "https://www.investing.com/news/economy-news/wall-st-futures-rise-as-chips-extend-rally-micron-results-awaited-5092050"
   },
   {
-   "title": "매파적 연준 우려 지속…골드만, 금리 인상 전망 앞당겨",
-   "summary": "11월 생산자물가가 하락했지만 여전히 높은 수준이어서 추가 금리 인상 베팅이 이어지고 있습니다. 존 윌리엄스 뉴욕 연은 총재 발언 이후 골드만삭스는 이번 인상 사이클의 마지막 인상 시점 전망을 앞당겼습니다.",
-   "source": "로이터(야후 파이낸스)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-rise-ai-110731765.html"
-  },
-  {
-   "title": "오늘 밤 11월 소매판매·산업생산 발표",
-   "summary": "11월 소매판매가 한국 시간 22시 30분에 발표되며 시장 예상치는 전월 대비 보합(0%)입니다. 산업생산과 12월 S&P 글로벌 PMI 예비치도 함께 나옵니다.",
+   "title": "러트닉 상무장관, 엔비디아 칩 중국 유입 문제로 상원 청문회 출석",
+   "summary": "하워드 러트닉 상무장관이 엔비디아 첨단 칩이 중국으로 흘러간 과정에서 상무부의 역할과 관련해 상원 은행위원회에 출석합니다. 베선트 재무장관은 전날 H200보다 앞선 AI 칩은 중국에 팔지 않겠다고 밝혔습니다.",
    "source": "야후 파이낸스",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html"
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
   },
   {
-   "title": "유가 넉달 만의 저점에서 반등",
-   "summary": "미국석유협회(API) 집계에서 지난주 원유 재고가 143만 배럴 줄었고, 국제에너지기구(IEA)는 2027년 공급 과잉 전망치를 하루 380만 배럴에서 250만 배럴로 낮췄습니다. 다만 글로벌 공급 과잉 우려로 상승 폭은 제한되고 있습니다.",
-   "source": "팁랭크스",
-   "url": "https://www.tipranks.com/news/stock-market-today-dec-16-futures-rise-as-chip-stocks-rally-ahead-of-retail-sales"
+   "title": "레나, 실적 부진·인도 전망 하향에 장 전 약세",
+   "summary": "주택건설사 레나는 4분기 매출과 이익이 예상치를 밑돌고 2027년 주택 인도 전망을 낮춰 장 전 6.9% 하락했습니다. 반면 카맥스는 중고차 판매 증가로 3분기 매출이 늘어 6.2% 올랐습니다.",
+   "source": "로이터(인베스팅닷컴)",
+   "url": "https://www.investing.com/news/economy-news/wall-st-futures-rise-as-chips-extend-rally-micron-results-awaited-5092050"
+  },
+  {
+   "title": "내년 1월 연준 금리 인상 가능성 80% 반영",
+   "summary": "11월 물가가 에너지 가격 하락으로 다소 낮아졌지만 여전히 높은 수준에 머물면서 내년 금리 인상 전망이 힘을 얻고 있습니다. CME 페드워치 기준 1월 0.25%포인트 인상 확률은 80%이며, 오늘 굴스비 시카고 연은 총재의 발언도 예정돼 있습니다.",
+   "source": "로이터(인베스팅닷컴)",
+   "url": "https://www.investing.com/news/economy-news/wall-st-futures-rise-as-chips-extend-rally-micron-results-awaited-5092050"
   }
  ],
  "schedule": [
   {
    "time": "22:30",
-   "text": "미국 11월 소매판매 발표"
+   "text": "미국 주간 신규 실업수당 청구건수·필라델피아 연은 제조업지수 발표"
   },
   {
    "time": "23:30",
    "text": "미국 정규장 개장"
+  },
+  {
+   "time": "장 후",
+   "text": "마이크론 실적 발표 (한국시간 18일 새벽)"
   }
  ],
  "kind": "us"
