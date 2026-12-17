@@ -1,109 +1,101 @@
 {
- "date": "2026-12-17",
- "weekday": "목",
- "generatedAt": "2026-12-17T08:06+09:00",
- "headline": "미국의 대중 반도체 수출 확대 의사 소식과 애플·마이크론 계약에 반도체지수가 6% 뛰며 뉴욕증시 3대 지수가 반등했습니다.",
+ "date": "2026-12-18",
+ "weekday": "금",
+ "generatedAt": "2026-12-18T08:20+09:00",
+ "headline": "엔비디아가 11% 넘게 오르는 등 반도체주가 급반등하며 나스닥이 4.14%, S&P 500이 3.19% 상승 마감했습니다.",
  "us": [
   {
    "name": "S&P 500",
-   "value": "6,974.08",
-   "chg": "+1.17%"
+   "value": "7,196.60",
+   "chg": "+3.19%"
   },
   {
    "name": "나스닥",
-   "value": "23,448.50",
-   "chg": "+1.48%"
+   "value": "24,420.18",
+   "chg": "+4.14%"
   },
   {
    "name": "다우",
-   "value": "47,916.42",
-   "chg": "+0.43%"
+   "value": "48,973.79",
+   "chg": "+2.21%"
   },
   {
    "name": "필라델피아 반도체",
-   "value": "9,369.93",
-   "chg": "+5.99%"
+   "value": "10,180.03",
+   "chg": "+8.65%"
   }
  ],
  "macro": [
   {
    "name": "원/달러",
-   "value": "1,356.50원",
-   "chg": "+1.16%"
+   "value": "1,341.80원",
+   "chg": "-1.08%"
   },
   {
    "name": "미 10년물",
-   "value": "4.90%",
-   "chg": "+6.4bp"
+   "value": "4.99%",
+   "chg": "+9.4bp"
   },
   {
    "name": "WTI",
-   "value": "$78.34",
-   "chg": "0.00%"
+   "value": "$81.17",
+   "chg": ""
   },
   {
    "name": "금",
-   "value": "$3,638.80",
-   "chg": "0.00%"
+   "value": "$3,714.20",
+   "chg": ""
   },
   {
    "name": "비트코인",
-   "value": "$43,582",
-   "chg": "-1.57%"
+   "value": "$45,800",
+   "chg": "+4.13%"
   }
  ],
  "news": [
   {
-   "title": "반도체주 일제히 반등… 필라델피아 반도체지수 5.99% 상승",
-   "summary": "트럼프 대통령이 시진핑 주석에게 미국이 중국에 더 많은 반도체를 수출할 의향이 있다고 말했다는 중국 측 발표가 나오면서 반도체주가 크게 올랐습니다. 다만 이는 중국 측 설명이며 구체적인 칩이나 기업은 언급되지 않았습니다.",
+   "title": "반도체주 급반등… 엔비디아 11.75%·AMD 11.6% 상승",
+   "summary": "필라델피아 반도체지수가 8.65% 오르며 장을 이끌었습니다. 엔비디아는 137.77달러, AMD는 507.18달러로 마감했고 브로드컴도 7.87% 올랐습니다. 러트닉 상무장관의 대중 반도체 수출통제 관련 상원 증언이 상승 배경으로 거론됐습니다.",
    "source": "컴퍼니 크로니클",
-   "url": "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026"
+   "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-3-2-percent-nasdaq-4-1-percent-chips-december-17-2026"
   },
   {
-   "title": "애플, 마이크론과 85억 달러 메모리 공급 계약… 마이크론 7.9%↑",
-   "summary": "애플이 마이크론의 버지니아 매너서스 공장에서 생산하는 메모리를 자사 모뎀용으로 공급받는 약 85억 달러 규모 계약을 발표했습니다. 마이크론 주가는 801.79달러로 마감했고, 생산은 2028년부터 시작될 예정입니다.",
-   "source": "컴퍼니 크로니클",
-   "url": "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026"
+   "title": "마이크론 1분기 매출 636억 달러로 366% 증가… 시간외 하락",
+   "summary": "마이크론은 장 마감 후 회계 1분기 매출 636억 1천만 달러, 조정 주당순이익 39.93달러를 발표해 시장 예상을 웃돌았고, 다음 분기 매출 가이던스로 680억 달러(±15억 달러)를 제시했습니다. 정규장에서 7%대 올랐던 주가는 시간외 거래에서 4% 안팎 내렸습니다.",
+   "source": "스톡애널리시스",
+   "url": "https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/"
   },
   {
-   "title": "AMD 9.3%·엔비디아 3.4% 상승, 전날 낙폭 만회",
-   "summary": "AMD는 454.45달러, 엔비디아는 123.28달러, 브로드컴은 3.07% 올랐습니다. S&P 500과 나스닥은 전날 하락분을 되찾았고, 애플·아마존·테슬라는 소폭 내렸습니다.",
+   "title": "앤트로픽 관련 소식에 Arm 12.77% 상승, 카맥스는 실적에 13.9%↑",
+   "summary": "Arm은 AI 에이전트와 실물 기기를 연결하는 앤트로픽과의 협력 소식에 12.77% 올랐습니다. 앤트로픽이 엔비디아 칩 구매를 위해 약 170억 달러 규모의 자금 조달을 검토 중이라는 보도도 AI 관련주에 영향을 줬습니다. 카맥스는 예상보다 좋은 분기 실적으로 13.90% 올랐습니다.",
    "source": "모틀리 풀",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/"
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-stocks-surge-as-nvidia-jumps-nearly-12-is-wall-street-s-ai-sell-off-over/"
   },
   {
-   "title": "바스라항 인근 유조선 드론 피격… WTI 3.6%·브렌트 4.2% 상승",
-   "summary": "이라크 바스라항 근처에서 유조선이 드론 공격을 받았다는 소식에 WTI 1월물이 장 마감 후 배럴당 78.80달러 안팎까지 올랐습니다. 금 2월물은 약 1.6% 내렸습니다.",
+   "title": "신규 실업수당 청구 18만1천 건… 10년물 금리 4.9%대 후반",
+   "summary": "미국 주간 신규 실업수당 청구건수는 18만 1천 건으로 집계됐습니다. 10년물 국채금리는 전날 4.89%에서 4.9%대 후반으로 올랐고, VIX 지수는 14% 넘게 내린 20선 초반을 기록했습니다.",
    "source": "컴퍼니 크로니클",
-   "url": "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026"
+   "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-3-2-percent-nasdaq-4-1-percent-chips-december-17-2026"
   },
   {
-   "title": "미 11월 소매판매 보합… 10년물 국채금리 4.90%로 상승",
-   "summary": "미국 11월 소매판매는 전월과 같은 수준(0.0%)에 머물렀습니다. 10년물 국채금리는 6bp 오른 4.90%, 달러지수는 약 0.8% 오른 106.6 수준을 기록했습니다.",
+   "title": "바브엘만데브 인근 유조선 피해에 WTI 2.94% 상승",
+   "summary": "바브엘만데브 해협 인근에서 유조선 피해 소식이 또 전해지며 WTI 선물이 배럴당 80.64달러 안팎으로 2.94% 올랐습니다. 금 선물은 2.22% 오른 온스당 3,719.50달러, 달러지수는 0.53% 내린 106.06을 기록했습니다.",
    "source": "컴퍼니 크로니클",
-   "url": "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026"
+   "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-3-2-percent-nasdaq-4-1-percent-chips-december-17-2026"
   }
  ],
  "schedule": [
   {
-   "time": "19:00",
-   "text": "유로존 11월 소비자물가 발표"
-  },
-  {
-   "time": "21:00",
-   "text": "영국 중앙은행(BOE) 통화정책 결정"
-  },
-  {
-   "time": "22:15",
-   "text": "유럽중앙은행(ECB) 통화정책 결정"
-  },
-  {
-   "time": "22:30",
-   "text": "미국 주간 신규 실업수당 청구건수·11월 주택착공·건축허가 발표"
+   "time": "낮",
+   "text": "일본은행(BOJ) 통화정책 결정 (발표 시각 미정)"
   },
   {
    "time": "23:30",
-   "text": "미국 정규장 개장"
+   "text": "미국 정규장 개장 · 분기 옵션 만기일"
+  },
+  {
+   "time": "밤",
+   "text": "미국 12월 미시간대 소비자심리지수 확정치 발표"
   }
  ],
  "kind": "morning"
