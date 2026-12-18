@@ -1,101 +1,97 @@
 {
- "date": "2026-12-18",
- "weekday": "금",
- "generatedAt": "2026-12-18T08:20+09:00",
- "headline": "엔비디아가 11% 넘게 오르는 등 반도체주가 급반등하며 나스닥이 4.14%, S&P 500이 3.19% 상승 마감했습니다.",
+ "date": "2026-12-19",
+ "weekday": "토",
+ "generatedAt": "2026-12-19T08:15+09:00",
+ "headline": "뉴욕증시가 3거래일 연속 올라 나스닥은 1.92%, S&P 500은 1.46% 상승 마감했고, 마이크론은 실적 발표 후 6% 넘게 내렸습니다.",
  "us": [
   {
    "name": "S&P 500",
-   "value": "7,196.60",
-   "chg": "+3.19%"
+   "value": "7,301.33",
+   "chg": "+1.46%"
   },
   {
    "name": "나스닥",
-   "value": "24,420.18",
-   "chg": "+4.14%"
+   "value": "24,888.18",
+   "chg": "+1.92%"
   },
   {
    "name": "다우",
-   "value": "48,973.79",
-   "chg": "+2.21%"
+   "value": "49,574.63",
+   "chg": "+1.23%"
   },
   {
    "name": "필라델피아 반도체",
-   "value": "10,180.03",
-   "chg": "+8.65%"
+   "value": "10,194.41",
+   "chg": "+0.14%"
   }
  ],
  "macro": [
   {
    "name": "원/달러",
-   "value": "1,341.80원",
-   "chg": "-1.08%"
+   "value": "1,345.00원",
+   "chg": "+0.24%"
   },
   {
    "name": "미 10년물",
    "value": "4.99%",
-   "chg": "+9.4bp"
+   "chg": "+1.4bp"
   },
   {
    "name": "WTI",
-   "value": "$81.17",
+   "value": "$81.60",
    "chg": ""
   },
   {
    "name": "금",
-   "value": "$3,714.20",
+   "value": "$3,675.10",
    "chg": ""
   },
   {
    "name": "비트코인",
-   "value": "$45,800",
-   "chg": "+4.13%"
+   "value": "$45,737",
+   "chg": "+2.36%"
   }
  ],
  "news": [
   {
-   "title": "반도체주 급반등… 엔비디아 11.75%·AMD 11.6% 상승",
-   "summary": "필라델피아 반도체지수가 8.65% 오르며 장을 이끌었습니다. 엔비디아는 137.77달러, AMD는 507.18달러로 마감했고 브로드컴도 7.87% 올랐습니다. 러트닉 상무장관의 대중 반도체 수출통제 관련 상원 증언이 상승 배경으로 거론됐습니다.",
-   "source": "컴퍼니 크로니클",
-   "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-3-2-percent-nasdaq-4-1-percent-chips-december-17-2026"
+   "title": "뉴욕증시 3거래일 연속 상승… S&P 500 주간 3.3% 올라",
+   "summary": "18일(현지시간) S&P 500은 1.46%, 나스닥은 1.92%, 다우는 1.23% 올라 사흘째 상승했습니다. S&P 500은 이번 주 3.33% 올라 12월 하락 폭을 1% 미만으로 줄였습니다.",
+   "source": "야후 파이낸스",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html"
   },
   {
-   "title": "마이크론 1분기 매출 636억 달러로 366% 증가… 시간외 하락",
-   "summary": "마이크론은 장 마감 후 회계 1분기 매출 636억 1천만 달러, 조정 주당순이익 39.93달러를 발표해 시장 예상을 웃돌았고, 다음 분기 매출 가이던스로 680억 달러(±15억 달러)를 제시했습니다. 정규장에서 7%대 올랐던 주가는 시간외 거래에서 4% 안팎 내렸습니다.",
-   "source": "스톡애널리시스",
-   "url": "https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/"
+   "title": "마이크론, 사상 최대 분기 매출에도 6.2% 하락",
+   "summary": "마이크론은 분기 매출 636억 1천만 달러로 사상 최대 실적을 냈지만, 다음 분기 매출 전망(680억 달러 안팎)의 성장 둔화가 부각되며 주가가 6.2% 내렸습니다. 필라델피아 반도체지수는 강보합에 그쳤습니다.",
+   "source": "더컴퍼니크로니클",
+   "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
   },
   {
-   "title": "앤트로픽 관련 소식에 Arm 12.77% 상승, 카맥스는 실적에 13.9%↑",
-   "summary": "Arm은 AI 에이전트와 실물 기기를 연결하는 앤트로픽과의 협력 소식에 12.77% 올랐습니다. 앤트로픽이 엔비디아 칩 구매를 위해 약 170억 달러 규모의 자금 조달을 검토 중이라는 보도도 AI 관련주에 영향을 줬습니다. 카맥스는 예상보다 좋은 분기 실적으로 13.90% 올랐습니다.",
-   "source": "모틀리 풀",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-stocks-surge-as-nvidia-jumps-nearly-12-is-wall-street-s-ai-sell-off-over/"
+   "title": "애플, 마이크론과 85억 달러 메모리 공급 계약… 주가 2.75% 상승",
+   "summary": "애플은 마이크론과 85억 달러 규모의 메모리 공급 계약을 맺어 자체 5G 모뎀에 마이크론 메모리를 쓰기로 했습니다. 마이크론은 버지니아주 매너서스 공장에 10억 달러를 투자합니다. 애플 주가는 2.75% 올랐습니다.",
+   "source": "모틀리풀",
+   "url": "https://fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-apple-rises-on-micron-memory-chip-supply-agreement"
   },
   {
-   "title": "신규 실업수당 청구 18만1천 건… 10년물 금리 4.9%대 후반",
-   "summary": "미국 주간 신규 실업수당 청구건수는 18만 1천 건으로 집계됐습니다. 10년물 국채금리는 전날 4.89%에서 4.9%대 후반으로 올랐고, VIX 지수는 14% 넘게 내린 20선 초반을 기록했습니다.",
-   "source": "컴퍼니 크로니클",
-   "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-3-2-percent-nasdaq-4-1-percent-chips-december-17-2026"
+   "title": "다든 레스토랑 6% 상승… 우버이츠와 독점 배달 제휴",
+   "summary": "올리브가든 운영사 다든은 분기 매출이 6.0% 늘어난 32억 9천만 달러를 기록하고 주당순이익 전망 하단을 올렸습니다. 우버이츠를 독점 배달 파트너로 정한 장기 계약도 발표해 주가가 6.0% 올랐습니다.",
+   "source": "더컴퍼니크로니클",
+   "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
   },
   {
-   "title": "바브엘만데브 인근 유조선 피해에 WTI 2.94% 상승",
-   "summary": "바브엘만데브 해협 인근에서 유조선 피해 소식이 또 전해지며 WTI 선물이 배럴당 80.64달러 안팎으로 2.94% 올랐습니다. 금 선물은 2.22% 오른 온스당 3,719.50달러, 달러지수는 0.53% 내린 106.06을 기록했습니다.",
-   "source": "컴퍼니 크로니클",
-   "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-3-2-percent-nasdaq-4-1-percent-chips-december-17-2026"
+   "title": "국제유가 주간 5% 넘게 반등… 중동 유조선 공격 여파",
+   "summary": "WTI는 18일 배럴당 81.25달러로 0.32% 내렸지만 이번 주에는 5.25% 올랐고, 브렌트유는 90.01달러로 주간 6.18% 상승했습니다. 중동에서 유조선 공격이 이어지고 미국 원유 재고가 줄어든 점이 반등 요인으로 꼽혔습니다.",
+   "source": "로이터(에너지나우)",
+   "url": "https://energynow.com/2026/12/oil-prices-rebound-more-than-5-this-week-as-middle-east-tanker-attacks-renew-supply-concerns-wti-closes-at-81-25-brent-at-90-01/"
   }
  ],
  "schedule": [
   {
-   "time": "낮",
-   "text": "일본은행(BOJ) 통화정책 결정 (발표 시각 미정)"
+   "time": "종일",
+   "text": "국내 증시 주말 휴장"
   },
   {
-   "time": "23:30",
-   "text": "미국 정규장 개장 · 분기 옵션 만기일"
-  },
-  {
-   "time": "밤",
-   "text": "미국 12월 미시간대 소비자심리지수 확정치 발표"
+   "time": "종일",
+   "text": "미국 증시 주말 휴장 (다음 정규장은 12월 21일(월) 23:30 개장)"
   }
  ],
  "kind": "morning"
