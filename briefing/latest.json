@@ -1,8 +1,8 @@
 {
- "date": "2026-12-19",
- "weekday": "토",
- "generatedAt": "2026-12-19T08:15+09:00",
- "headline": "뉴욕증시가 3거래일 연속 올라 나스닥은 1.92%, S&P 500은 1.46% 상승 마감했고, 마이크론은 실적 발표 후 6% 넘게 내렸습니다.",
+ "date": "2026-12-21",
+ "weekday": "월",
+ "generatedAt": "2026-12-21T08:15+09:00",
+ "headline": "뉴욕증시가 지난 금요일 나스닥 1.92%, S&P 500 1.46% 올라 마감했고, 이번 주에는 23일 미국 PCE 물가 발표와 25일 크리스마스 휴장이 있습니다.",
  "us": [
   {
    "name": "S&P 500",
@@ -38,60 +38,68 @@
   },
   {
    "name": "WTI",
-   "value": "$81.60",
+   "value": "$81.25",
    "chg": ""
   },
   {
    "name": "금",
-   "value": "$3,675.10",
+   "value": "$3,677.90",
    "chg": ""
   },
   {
    "name": "비트코인",
-   "value": "$45,737",
-   "chg": "+2.36%"
+   "value": "$45,860",
+   "chg": "-2.71%"
   }
  ],
  "news": [
   {
-   "title": "뉴욕증시 3거래일 연속 상승… S&P 500 주간 3.3% 올라",
-   "summary": "18일(현지시간) S&P 500은 1.46%, 나스닥은 1.92%, 다우는 1.23% 올라 사흘째 상승했습니다. S&P 500은 이번 주 3.33% 올라 12월 하락 폭을 1% 미만으로 줄였습니다.",
-   "source": "야후 파이낸스",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html"
+   "title": "이번 주 미국 증시, PCE 물가 발표 뒤 크리스마스 휴장",
+   "summary": "미국 11월 개인소비지출(PCE) 물가지수가 수요일(23일)에 나오며, 로이터 조사에서는 근원 PCE가 1년 전보다 3.3% 오른 것으로 예상됐습니다. 연준은 이달 0.25%포인트 금리를 올려 올해 두 번째 인상을 했고, 미국 증시는 25일 성탄절에 휴장합니다.",
+   "source": "로이터(키트코)",
+   "url": "https://www.kitco.com/news/off-the-wire/2026-12-18/wall-st-week-ahead-inflation-data-headlines-holiday-shortened-week"
   },
   {
-   "title": "마이크론, 사상 최대 분기 매출에도 6.2% 하락",
-   "summary": "마이크론은 분기 매출 636억 1천만 달러로 사상 최대 실적을 냈지만, 다음 분기 매출 전망(680억 달러 안팎)의 성장 둔화가 부각되며 주가가 6.2% 내렸습니다. 필라델피아 반도체지수는 강보합에 그쳤습니다.",
-   "source": "더컴퍼니크로니클",
-   "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
+   "title": "앤트로픽, 오늘부터 나스닥100 지수 편입",
+   "summary": "앤트로픽은 18일 주가가 12.78% 올라 시가총액 2조 달러를 넘었고, 21일부터 나스닥100 지수에 편입됩니다. JP모건은 패시브 자금 유입 규모를 약 127억 달러로 추산했습니다.",
+   "source": "한국금융신문",
+   "url": "https://www.fntimes.com/html/view.php?ud=202612210708326006141825007d_18"
   },
   {
-   "title": "애플, 마이크론과 85억 달러 메모리 공급 계약… 주가 2.75% 상승",
-   "summary": "애플은 마이크론과 85억 달러 규모의 메모리 공급 계약을 맺어 자체 5G 모뎀에 마이크론 메모리를 쓰기로 했습니다. 마이크론은 버지니아주 매너서스 공장에 10억 달러를 투자합니다. 애플 주가는 2.75% 올랐습니다.",
-   "source": "모틀리풀",
-   "url": "https://fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-apple-rises-on-micron-memory-chip-supply-agreement"
+   "title": "일본은행, 기준금리 1.5%로 인상… 1995년 이후 최고",
+   "summary": "일본은행은 18일 정책금리를 0.25%포인트 올려 1.5%로 정했습니다. 1995년 이후 가장 높은 수준이며, 위원 2명은 동결 의견을 냈습니다. 새 금리는 21일부터 적용됩니다.",
+   "source": "한국금융신문",
+   "url": "https://www.fntimes.com/html/view.php?ud=202612210708326006141825007d_18"
   },
   {
-   "title": "다든 레스토랑 6% 상승… 우버이츠와 독점 배달 제휴",
-   "summary": "올리브가든 운영사 다든은 분기 매출이 6.0% 늘어난 32억 9천만 달러를 기록하고 주당순이익 전망 하단을 올렸습니다. 우버이츠를 독점 배달 파트너로 정한 장기 계약도 발표해 주가가 6.0% 올랐습니다.",
-   "source": "더컴퍼니크로니클",
-   "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
+   "title": "한미 정상, 마러라고에서 약 2시간 회담",
+   "summary": "이재명 대통령과 트럼프 대통령이 18일(현지시간) 마러라고에서 약 2시간 동안 회담했고, 핵추진 잠수함 협의를 재개하기로 했습니다. 구체적인 수치는 발표되지 않았습니다.",
+   "source": "한국금융신문",
+   "url": "https://www.fntimes.com/html/view.php?ud=202612210708326006141825007d_18"
   },
   {
-   "title": "국제유가 주간 5% 넘게 반등… 중동 유조선 공격 여파",
-   "summary": "WTI는 18일 배럴당 81.25달러로 0.32% 내렸지만 이번 주에는 5.25% 올랐고, 브렌트유는 90.01달러로 주간 6.18% 상승했습니다. 중동에서 유조선 공격이 이어지고 미국 원유 재고가 줄어든 점이 반등 요인으로 꼽혔습니다.",
-   "source": "로이터(에너지나우)",
-   "url": "https://energynow.com/2026/12/oil-prices-rebound-more-than-5-this-week-as-middle-east-tanker-attacks-renew-supply-concerns-wti-closes-at-81-25-brent-at-90-01/"
+   "title": "이란 유조선 공격 보도에 브렌트유 90달러대",
+   "summary": "이란이 24시간 동안 유조선을 최소 8척 공격했다는 로이터 보도가 나온 가운데, 18일 브렌트유는 배럴당 90.02달러로 0.40% 올랐고 WTI는 81.25달러로 0.32% 내렸습니다.",
+   "source": "한국금융신문",
+   "url": "https://www.fntimes.com/html/view.php?ud=202612210708326006141825007d_18"
   }
  ],
  "schedule": [
   {
-   "time": "종일",
-   "text": "국내 증시 주말 휴장"
+   "time": "오늘",
+   "text": "한국 12월 1~20일 수출입 실적 발표"
   },
   {
-   "time": "종일",
-   "text": "미국 증시 주말 휴장 (다음 정규장은 12월 21일(월) 23:30 개장)"
+   "time": "오늘",
+   "text": "중국 12월 대출우대금리(LPR) 발표"
+  },
+  {
+   "time": "22:30",
+   "text": "미국 11월 시카고 연은 국가활동지수 발표"
+  },
+  {
+   "time": "23:30",
+   "text": "미국 정규장 개장 (나스닥100 연례 종목 변경 적용, 앤트로픽 편입)"
   }
  ],
  "kind": "morning"
