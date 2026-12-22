@@ -1,105 +1,109 @@
 {
- "date": "2026-12-21",
- "weekday": "월",
- "generatedAt": "2026-12-21T21:35+09:00",
- "headline": "반도체·대형 기술주 강세로 지수 선물이 오르는 가운데 크리스마스 단축 거래 주간이 시작됩니다",
+ "date": "2026-12-22",
+ "weekday": "화",
+ "generatedAt": "2026-12-22T21:30+09:00",
+ "headline": "하원의 반도체 수출통제 법안 통과로 반도체주가 약세를 보이며 나스닥100 선물이 하락하고 있습니다",
  "us": [
   {
    "name": "S&P 500 선물",
-   "value": "7,414.00",
+   "value": "7,389.00",
    "chg": ""
   },
   {
    "name": "나스닥100 선물",
-   "value": "28,295.00",
+   "value": "27,836.25",
    "chg": ""
   },
   {
    "name": "다우 선물",
-   "value": "50,199.00",
+   "value": "50,279.00",
    "chg": ""
   },
   {
    "name": "VIX(전일)",
-   "value": "17.48",
-   "chg": "+0.52%"
+   "value": "17.72",
+   "chg": "+4.24%"
   }
  ],
  "macro": [
   {
    "name": "원/달러",
-   "value": "1,333.90원",
-   "chg": "-0.83%"
+   "value": "1,339.00원",
+   "chg": "+0.26%"
   },
   {
    "name": "미 10년물",
-   "value": "5.00%",
-   "chg": "+2bp"
+   "value": "5.02%",
+   "chg": "+1.3bp"
   },
   {
    "name": "WTI",
-   "value": "$81.02",
+   "value": "$82.78",
    "chg": ""
   },
   {
    "name": "금",
-   "value": "$3,656.70",
+   "value": "$3,608.80",
    "chg": ""
   },
   {
    "name": "비트코인",
-   "value": "$45,048",
-   "chg": "-2.76%"
+   "value": "$45,417",
+   "chg": "+0.84%"
   }
  ],
  "news": [
   {
-   "title": "반도체·대형 기술주 강세에 미국 지수 선물 상승",
-   "summary": "지난주 금요일 3대 지수가 3거래일 연속 상승한 데 이어, 미국 동부시간 오전 5시 20분 기준 나스닥100 선물은 0.65%, S&P 500 선물은 0.41%, 다우 선물은 0.12% 올랐습니다. 프리마켓에서 엔비디아는 3.1%, 알파벳은 3.6% 상승했습니다.",
-   "source": "로이터(WNCY)",
-   "url": "https://wncy.com/2026/12/21/wall-st-futures-edge-up-as-chips-megacaps-fuel-year-end-rally-hopes/"
+   "title": "반도체 수출통제 법안 여파에 S&P 500·나스닥 선물 하락",
+   "summary": "미국 동부시간 오전 4시 43분 기준 나스닥100 선물은 1%, S&P 500 선물은 0.28% 내렸고 다우 선물은 0.17% 올랐습니다. 하원이 중국의 미국 반도체 기술 접근을 제한하는 수출통제 법안을 통과시키면서 AI 관련 우려가 다시 커졌습니다.",
+   "source": "로이터(야후 파이낸스)",
+   "url": "https://finance.yahoo.com/technology/ai/articles/p-500-nasdaq-futures-slip-101249536.html"
   },
   {
-   "title": "앤트로픽, 나스닥100 편입 앞두고 프리마켓 약세",
-   "summary": "앤트로픽 주가는 나스닥100 지수 편입을 앞두고 프리마켓에서 1.8% 내렸습니다. 같은 시각 테슬라는 2.1%, 메타는 1.9%, 마이크론은 1.4% 올랐습니다.",
-   "source": "로이터(WNCY)",
-   "url": "https://wncy.com/2026/12/21/wall-st-futures-edge-up-as-chips-megacaps-fuel-year-end-rally-hopes/"
+   "title": "엔비디아·AMD 등 반도체주 프리마켓 약세, 대형 기술주는 소폭 상승",
+   "summary": "프리마켓에서 엔비디아는 4.3%, AMD는 4.7%, 브로드컴과 마이크론은 각각 3.5% 하락했습니다. 반면 마이크로소프트와 애플은 0.7%씩 올랐습니다.",
+   "source": "로이터(야후 파이낸스)",
+   "url": "https://finance.yahoo.com/technology/ai/articles/p-500-nasdaq-futures-slip-101249536.html"
   },
   {
-   "title": "미 상원, 대중국 반도체 수출 통제 강화안 통과",
-   "summary": "미국 상원이 일요일 중국을 겨냥한 반도체 수출 통제 강화 법안을 가결했고, 법안은 하원으로 넘어가 신속 처리될 것으로 예상됩니다. 지금까지 시장은 이 소식에 크게 반응하지 않았다고 야후 파이낸스는 전했습니다.",
-   "source": "야후 파이낸스",
-   "url": "https://finance.yahoo.com/markets/article/stock-market-today-dow-sp-500-nasdaq-edge-higher-to-kick-off-shortened-christmas-trading-week-090000428.html"
+   "title": "상원, AI 반도체 대중 수출통제 묶음 법안 만장일치 통과",
+   "summary": "상원은 20일 AI 칩 수출 시 우려국 관련 기업에 대한 허가를 의무화하고 첨단 칩의 원격 클라우드 접근을 제한하는 수출통제 현대화법을 만장일치로 처리했습니다. 수출통제 위반 시 민사 벌금 상한도 30만 달러에서 120만 달러로 높아집니다.",
+   "source": "뉴스위크",
+   "url": "https://newsweek.com/senate-ai-chip-export-controls-china-house-vote-12844240"
   },
   {
-   "title": "중동 긴장에 유가 상승세 이어져",
-   "summary": "이란의 중동 공격 확대와 후티 반군의 사우디아라비아 항구 공격 소식에 유가가 지난주 6% 상승에 이어 오름세를 보이고 있습니다. 브렌트유는 지난 금요일 배럴당 90.01달러에 마감했습니다.",
-   "source": "야후 파이낸스",
-   "url": "https://finance.yahoo.com/markets/article/stock-market-today-dow-sp-500-nasdaq-edge-higher-to-kick-off-shortened-christmas-trading-week-090000428.html"
+   "title": "엘리엇 지분 공개에 암라이즈 프리마켓 상승",
+   "summary": "행동주의 펀드 엘리엇이 시멘트 기업 암라이즈 지분 3.26%를 보유하고 있다고 밝히면서 암라이즈 주가가 프리마켓에서 4.9% 올랐습니다.",
+   "source": "로이터(야후 파이낸스)",
+   "url": "https://finance.yahoo.com/technology/ai/articles/p-500-nasdaq-futures-slip-101249536.html"
   },
   {
-   "title": "1월 연준 금리 인상 확률 80%대, 이번 주 PCE 발표",
-   "summary": "CME 페드워치 기준 1월 회의에서 0.25%포인트 금리 인상 가능성은 약 83%로 반영돼 있습니다. 연준이 중시하는 11월 PCE 물가와 3분기 GDP 확정치는 수요일(23일)에 발표됩니다.",
-   "source": "로이터(WNCY)",
-   "url": "https://wncy.com/2026/12/21/wall-st-futures-edge-up-as-chips-megacaps-fuel-year-end-rally-hopes/"
+   "title": "미 FTC, 아동 개인정보 수집 혐의로 로블록스 제소",
+   "summary": "연방거래위원회(FTC)가 펜실베이니아·유타주와 함께 부모 동의 없이 아동 데이터를 수집했다며 로블록스와 데이비드 바수츠키 CEO를 유타 연방법원에 제소했습니다. 로블록스는 주장에 동의하지 않는다는 입장을 냈고, 주가는 프리마켓에서 0.67% 내렸습니다.",
+   "source": "벤징가",
+   "url": "https://benzinga.com/trading-ideas/movers/26/12/64367921/ftc-accuses-roblox-of-collecting-childrens-data-without-parental-consent"
   }
  ],
  "schedule": [
   {
    "time": "23:30",
-   "text": "미국 정규장 개장 (크리스마스 주간, 24일 조기 폐장·25일 휴장)"
-  },
-  {
-   "time": "06:00",
-   "text": "미국 정규장 마감 (22일 화요일 새벽)"
+   "text": "미국 정규장 개장 (24일 조기 폐장·25일 크리스마스 휴장)"
   },
   {
    "time": "24:00",
-   "text": "22일(화) 밤 미국 12월 소비자신뢰지수 발표"
+   "text": "미국 12월 컨퍼런스보드 소비자신뢰지수 발표 (전월 103.3)"
+  },
+  {
+   "time": "24:00",
+   "text": "미국 12월 리치먼드 연은 제조업지수 발표"
+  },
+  {
+   "time": "06:00",
+   "text": "미국 정규장 마감, 장 마감 후 KB홈 실적 발표"
   },
   {
    "time": "22:30",
-   "text": "23일(수) 밤 미국 11월 PCE·3분기 GDP 확정치·내구재 주문 발표"
+   "text": "23일(수) 밤 미국 3분기 GDP·11월 PCE 물가 발표"
   }
  ],
  "kind": "us"
