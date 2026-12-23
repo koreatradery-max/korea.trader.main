@@ -1,0 +1,106 @@
+{
+ "date": "2026-12-23",
+ "weekday": "수",
+ "generatedAt": "2026-12-23T21:35+09:00",
+ "headline": "11월 PCE 물가와 3분기 GDP 확정치 발표를 앞두고 미국 지수 선물이 보합권에서 혼조세를 보이고 있습니다",
+ "us": [
+  {
+   "name": "S&P 500 선물",
+   "value": "7,394.75",
+   "chg": ""
+  },
+  {
+   "name": "나스닥100 선물",
+   "value": "27,810.00",
+   "chg": ""
+  },
+  {
+   "name": "다우 선물",
+   "value": "50,365.00",
+   "chg": ""
+  },
+  {
+   "name": "VIX(전일)",
+   "value": "17.18",
+   "chg": "-0.98%"
+  }
+ ],
+ "macro": [
+  {
+   "name": "원/달러",
+   "value": "1,339.10원",
+   "chg": "+0.04%"
+  },
+  {
+   "name": "미 10년물",
+   "value": "5.03%",
+   "chg": "+1.7bp"
+  },
+  {
+   "name": "WTI",
+   "value": "$81.83",
+   "chg": ""
+  },
+  {
+   "name": "금",
+   "value": "$3,618.00",
+   "chg": ""
+  },
+  {
+   "name": "비트코인",
+   "value": "$47,276",
+   "chg": "-1.39%"
+  }
+ ],
+ "news": [
+  {
+   "title": "PCE 발표 앞두고 미국 지수 선물 보합권 혼조",
+   "summary": "야후 파이낸스에 따르면 23일 새벽 다우 선물은 0.2% 올랐고 S&P 500 선물은 보합, 나스닥100 선물은 소폭 내렸습니다. 투자자들은 PCE 물가와 반도체 수출통제 법안의 향방을 지켜보고 있으며, CME 페드워치 기준 1월 금리 인상 확률은 82.7%로 집계됐습니다.",
+   "source": "야후 파이낸스",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+  },
+  {
+   "title": "오늘 밤 11월 PCE·3분기 GDP 확정치 등 지표 집중 발표",
+   "summary": "크리스마스 연휴로 짧아진 이번 주에는 수요일에 3분기 GDP 확정치와 연준이 중시하는 PCE 물가 지표가 함께 발표됩니다. 미국 증시는 24일 오후 1시(현지시간) 조기 폐장하고 25일은 휴장합니다.",
+   "source": "AP(보스턴글로브)",
+   "url": "https://www.bostonglobe.com/2026/12/19/business/inflation-economy-focus-this-week/"
+  },
+  {
+   "title": "반도체 수출통제 둘러싼 백악관과 의회의 엇갈린 행보",
+   "summary": "트럼프 대통령이 시진핑 주석에게 대중 반도체 수출 확대 의향을 밝혔다는 중국 측 보도가 나온 가운데, 미 의회 양당 의원들은 AI 반도체 수출 규제 강화를 추진하고 있습니다. 의회를 통과한 수출통제 법안에 대해 트럼프 대통령이 서명에 다소 부정적인 신호를 보낸 것으로 전해졌습니다.",
+   "source": "뉴스위크",
+   "url": "https://newsweek.com/trumps-chip-offer-to-xi-sets-up-new-clash-with-congress-12830546"
+  },
+  {
+   "title": "호르무즈 해협 선박 공격 이어지며 원유 수송 차질",
+   "summary": "영국 해사무역기구(UKMTO)는 21일 호르무즈 해협에서 상선 두 척이 발사체에 맞아 화재가 났다고 밝혔습니다. 12월 들어 해협에서 피격된 선박은 12척으로 집계됐으며, 브렌트유는 지난주 7.2% 올라 배럴당 90.59달러에 마감했습니다.",
+   "source": "IBTimes",
+   "url": "https://www.ibtimes.com.au/two-vessels-hit-strait-hormuz-attacks-1881327"
+  },
+  {
+   "title": "이번 주 주요 지표 일정과 시장 예상치",
+   "summary": "오늘 미국에서는 3분기 GDP 확정치, 11월 개인소득·지출, PCE 물가, 내구재 주문, 신규주택판매가 잇따라 발표됩니다. 24일에는 주간 신규 실업수당 청구건수가 나온 뒤 증시가 조기 폐장합니다.",
+   "source": "파인비즈(Schaeffer's)",
+   "url": "https://finviz.com/news/434897/the-week-ahead-inflation-gdp-data-close-out-christmas-week"
+  }
+ ],
+ "schedule": [
+  {
+   "time": "22:30",
+   "text": "미국 3분기 GDP 확정치·11월 PCE 물가·개인소득/지출·내구재 주문 발표"
+  },
+  {
+   "time": "23:30",
+   "text": "미국 정규장 개장"
+  },
+  {
+   "time": "00:00",
+   "text": "미국 11월 신규주택판매 발표"
+  },
+  {
+   "time": "00:30",
+   "text": "미국 EIA 주간 원유재고 발표"
+  }
+ ],
+ "kind": "us"
+}
