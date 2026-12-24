@@ -1,0 +1,106 @@
+{
+ "date": "2026-12-24",
+ "weekday": "목",
+ "generatedAt": "2026-12-24T21:35+09:00",
+ "headline": "크리스마스이브 단축장을 앞두고 반도체주 강세 속에 미국 지수 선물이 소폭 상승하고 있습니다",
+ "us": [
+  {
+   "name": "S&P 500 선물",
+   "value": "7,458.00",
+   "chg": ""
+  },
+  {
+   "name": "나스닥100 선물",
+   "value": "28,216.00",
+   "chg": ""
+  },
+  {
+   "name": "다우 선물",
+   "value": "50,609.00",
+   "chg": ""
+  },
+  {
+   "name": "VIX(전일)",
+   "value": "15.61",
+   "chg": "-0.45%"
+  }
+ ],
+ "macro": [
+  {
+   "name": "원/달러",
+   "value": "1,335.40원",
+   "chg": "-0.23%"
+  },
+  {
+   "name": "미 10년물",
+   "value": "5.03%",
+   "chg": "보합"
+  },
+  {
+   "name": "WTI",
+   "value": "$81.13",
+   "chg": ""
+  },
+  {
+   "name": "금",
+   "value": "$3,658.20",
+   "chg": ""
+  },
+  {
+   "name": "비트코인",
+   "value": "$48,264",
+   "chg": "+2.54%"
+  }
+ ],
+ "news": [
+  {
+   "title": "반도체주 강세에 미국 지수 선물 소폭 상승",
+   "summary": "FXStreet에 따르면 24일 유럽 시간대에 다우 선물은 0.26%, S&P 500 선물은 0.17%, 나스닥100 선물은 0.10% 올랐습니다. 엔비디아(+4.4%)와 브로드컴(+2.8%) 등 반도체주가 전날 강세를 보인 영향이 이어지고 있다고 전했습니다.",
+   "source": "FXStreet",
+   "url": "https://www.fxstreet.com/news/dow-jones-futures-advance-as-chipmakers-rally-despite-fed-rate-hike-odds-202612240900"
+  },
+  {
+   "title": "뉴욕증시, 기술주 반등에 3대 지수 일제히 상승 마감",
+   "summary": "23일 다우지수는 0.65% 오른 50,106.46에, S&P 500은 0.8%, 나스닥종합지수는 1.1% 상승 마감했습니다. 엔비디아가 4.36% 올랐고, 앤트로픽(ANT)은 이틀간 11% 내린 뒤 10.92% 반등해 나스닥100 상승률 1위를 기록했습니다.",
+   "source": "야후 파이낸스",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+  },
+  {
+   "title": "근원 PCE 3.4%로 예상 웃돌아…1월 금리 인상 확률 85% 안팎",
+   "summary": "11월 근원 PCE 물가는 전년 대비 3.4%로 시장 예상(3.3%)을 웃돌았고, 헤드라인 PCE는 3.8%를 기록했습니다. CME 페드워치 기준 1월 0.25%포인트 금리 인상 확률은 85% 안팎으로 높아졌고, 미 10년물 금리는 5%를 웃돌고 있습니다.",
+   "source": "FXStreet",
+   "url": "https://www.fxstreet.com/news/dow-jones-futures-advance-as-chipmakers-rally-despite-fed-rate-hike-odds-202612240900"
+  },
+  {
+   "title": "트럼프 이란 발언에 국제유가 이틀째 하락",
+   "summary": "23일 WTI는 3.6% 내린 배럴당 81.29달러로 마감해 5거래일 연속 상승을 멈췄고, 24일 아침에도 81달러 선에서 약세를 보였습니다. 트럼프 대통령이 이란에 대한 추가 군사행동 계획이 당장은 없다고 밝힌 데다, 미국 원유 재고가 예상과 달리 82만8천 배럴 늘어난 영향입니다.",
+   "source": "UkrMedia News",
+   "url": "https://ukrmedia.news/en/economics/global-oil-prices-december-24-2026/"
+  },
+  {
+   "title": "오늘 미국 증시 오후 1시 조기 폐장, 25일 성탄절 휴장",
+   "summary": "뉴욕증권거래소와 나스닥은 24일 미 동부시간 오후 1시에 조기 폐장하고, 25일 성탄절에는 휴장한 뒤 28일 월요일에 정규 거래를 재개합니다. 채권시장은 오후 2시 조기 마감이 권고됐습니다.",
+   "source": "FinanceFeeds",
+   "url": "https://financefeeds.com/stock-market-hours-christmas-eve-2026/"
+  }
+ ],
+ "schedule": [
+  {
+   "time": "23:30",
+   "text": "미국 정규장 개장 (크리스마스이브 단축장)"
+  },
+  {
+   "time": "03:00",
+   "text": "미국 정규장 조기 폐장 (미 동부 오후 1시)"
+  },
+  {
+   "time": "03:15",
+   "text": "CME S&P 500 지수 선물 거래 조기 마감"
+  },
+  {
+   "time": "25일",
+   "text": "성탄절로 미국 증시 휴장, 28일(월) 거래 재개"
+  }
+ ],
+ "kind": "us"
+}

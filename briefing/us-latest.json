@@ -1,105 +1,105 @@
 {
- "date": "2026-12-23",
- "weekday": "수",
- "generatedAt": "2026-12-23T21:35+09:00",
- "headline": "11월 PCE 물가와 3분기 GDP 확정치 발표를 앞두고 미국 지수 선물이 보합권에서 혼조세를 보이고 있습니다",
+ "date": "2026-12-24",
+ "weekday": "목",
+ "generatedAt": "2026-12-24T21:35+09:00",
+ "headline": "크리스마스이브 단축장을 앞두고 반도체주 강세 속에 미국 지수 선물이 소폭 상승하고 있습니다",
  "us": [
   {
    "name": "S&P 500 선물",
-   "value": "7,394.75",
+   "value": "7,458.00",
    "chg": ""
   },
   {
    "name": "나스닥100 선물",
-   "value": "27,810.00",
+   "value": "28,216.00",
    "chg": ""
   },
   {
    "name": "다우 선물",
-   "value": "50,365.00",
+   "value": "50,609.00",
    "chg": ""
   },
   {
    "name": "VIX(전일)",
-   "value": "17.18",
-   "chg": "-0.98%"
+   "value": "15.61",
+   "chg": "-0.45%"
   }
  ],
  "macro": [
   {
    "name": "원/달러",
-   "value": "1,339.10원",
-   "chg": "+0.04%"
+   "value": "1,335.40원",
+   "chg": "-0.23%"
   },
   {
    "name": "미 10년물",
    "value": "5.03%",
-   "chg": "+1.7bp"
+   "chg": "보합"
   },
   {
    "name": "WTI",
-   "value": "$81.83",
+   "value": "$81.13",
    "chg": ""
   },
   {
    "name": "금",
-   "value": "$3,618.00",
+   "value": "$3,658.20",
    "chg": ""
   },
   {
    "name": "비트코인",
-   "value": "$47,276",
-   "chg": "-1.39%"
+   "value": "$48,264",
+   "chg": "+2.54%"
   }
  ],
  "news": [
   {
-   "title": "PCE 발표 앞두고 미국 지수 선물 보합권 혼조",
-   "summary": "야후 파이낸스에 따르면 23일 새벽 다우 선물은 0.2% 올랐고 S&P 500 선물은 보합, 나스닥100 선물은 소폭 내렸습니다. 투자자들은 PCE 물가와 반도체 수출통제 법안의 향방을 지켜보고 있으며, CME 페드워치 기준 1월 금리 인상 확률은 82.7%로 집계됐습니다.",
+   "title": "반도체주 강세에 미국 지수 선물 소폭 상승",
+   "summary": "FXStreet에 따르면 24일 유럽 시간대에 다우 선물은 0.26%, S&P 500 선물은 0.17%, 나스닥100 선물은 0.10% 올랐습니다. 엔비디아(+4.4%)와 브로드컴(+2.8%) 등 반도체주가 전날 강세를 보인 영향이 이어지고 있다고 전했습니다.",
+   "source": "FXStreet",
+   "url": "https://www.fxstreet.com/news/dow-jones-futures-advance-as-chipmakers-rally-despite-fed-rate-hike-odds-202612240900"
+  },
+  {
+   "title": "뉴욕증시, 기술주 반등에 3대 지수 일제히 상승 마감",
+   "summary": "23일 다우지수는 0.65% 오른 50,106.46에, S&P 500은 0.8%, 나스닥종합지수는 1.1% 상승 마감했습니다. 엔비디아가 4.36% 올랐고, 앤트로픽(ANT)은 이틀간 11% 내린 뒤 10.92% 반등해 나스닥100 상승률 1위를 기록했습니다.",
    "source": "야후 파이낸스",
    "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
   },
   {
-   "title": "오늘 밤 11월 PCE·3분기 GDP 확정치 등 지표 집중 발표",
-   "summary": "크리스마스 연휴로 짧아진 이번 주에는 수요일에 3분기 GDP 확정치와 연준이 중시하는 PCE 물가 지표가 함께 발표됩니다. 미국 증시는 24일 오후 1시(현지시간) 조기 폐장하고 25일은 휴장합니다.",
-   "source": "AP(보스턴글로브)",
-   "url": "https://www.bostonglobe.com/2026/12/19/business/inflation-economy-focus-this-week/"
+   "title": "근원 PCE 3.4%로 예상 웃돌아…1월 금리 인상 확률 85% 안팎",
+   "summary": "11월 근원 PCE 물가는 전년 대비 3.4%로 시장 예상(3.3%)을 웃돌았고, 헤드라인 PCE는 3.8%를 기록했습니다. CME 페드워치 기준 1월 0.25%포인트 금리 인상 확률은 85% 안팎으로 높아졌고, 미 10년물 금리는 5%를 웃돌고 있습니다.",
+   "source": "FXStreet",
+   "url": "https://www.fxstreet.com/news/dow-jones-futures-advance-as-chipmakers-rally-despite-fed-rate-hike-odds-202612240900"
   },
   {
-   "title": "반도체 수출통제 둘러싼 백악관과 의회의 엇갈린 행보",
-   "summary": "트럼프 대통령이 시진핑 주석에게 대중 반도체 수출 확대 의향을 밝혔다는 중국 측 보도가 나온 가운데, 미 의회 양당 의원들은 AI 반도체 수출 규제 강화를 추진하고 있습니다. 의회를 통과한 수출통제 법안에 대해 트럼프 대통령이 서명에 다소 부정적인 신호를 보낸 것으로 전해졌습니다.",
-   "source": "뉴스위크",
-   "url": "https://newsweek.com/trumps-chip-offer-to-xi-sets-up-new-clash-with-congress-12830546"
+   "title": "트럼프 이란 발언에 국제유가 이틀째 하락",
+   "summary": "23일 WTI는 3.6% 내린 배럴당 81.29달러로 마감해 5거래일 연속 상승을 멈췄고, 24일 아침에도 81달러 선에서 약세를 보였습니다. 트럼프 대통령이 이란에 대한 추가 군사행동 계획이 당장은 없다고 밝힌 데다, 미국 원유 재고가 예상과 달리 82만8천 배럴 늘어난 영향입니다.",
+   "source": "UkrMedia News",
+   "url": "https://ukrmedia.news/en/economics/global-oil-prices-december-24-2026/"
   },
   {
-   "title": "호르무즈 해협 선박 공격 이어지며 원유 수송 차질",
-   "summary": "영국 해사무역기구(UKMTO)는 21일 호르무즈 해협에서 상선 두 척이 발사체에 맞아 화재가 났다고 밝혔습니다. 12월 들어 해협에서 피격된 선박은 12척으로 집계됐으며, 브렌트유는 지난주 7.2% 올라 배럴당 90.59달러에 마감했습니다.",
-   "source": "IBTimes",
-   "url": "https://www.ibtimes.com.au/two-vessels-hit-strait-hormuz-attacks-1881327"
-  },
-  {
-   "title": "이번 주 주요 지표 일정과 시장 예상치",
-   "summary": "오늘 미국에서는 3분기 GDP 확정치, 11월 개인소득·지출, PCE 물가, 내구재 주문, 신규주택판매가 잇따라 발표됩니다. 24일에는 주간 신규 실업수당 청구건수가 나온 뒤 증시가 조기 폐장합니다.",
-   "source": "파인비즈(Schaeffer's)",
-   "url": "https://finviz.com/news/434897/the-week-ahead-inflation-gdp-data-close-out-christmas-week"
+   "title": "오늘 미국 증시 오후 1시 조기 폐장, 25일 성탄절 휴장",
+   "summary": "뉴욕증권거래소와 나스닥은 24일 미 동부시간 오후 1시에 조기 폐장하고, 25일 성탄절에는 휴장한 뒤 28일 월요일에 정규 거래를 재개합니다. 채권시장은 오후 2시 조기 마감이 권고됐습니다.",
+   "source": "FinanceFeeds",
+   "url": "https://financefeeds.com/stock-market-hours-christmas-eve-2026/"
   }
  ],
  "schedule": [
   {
-   "time": "22:30",
-   "text": "미국 3분기 GDP 확정치·11월 PCE 물가·개인소득/지출·내구재 주문 발표"
-  },
-  {
    "time": "23:30",
-   "text": "미국 정규장 개장"
+   "text": "미국 정규장 개장 (크리스마스이브 단축장)"
   },
   {
-   "time": "00:00",
-   "text": "미국 11월 신규주택판매 발표"
+   "time": "03:00",
+   "text": "미국 정규장 조기 폐장 (미 동부 오후 1시)"
   },
   {
-   "time": "00:30",
-   "text": "미국 EIA 주간 원유재고 발표"
+   "time": "03:15",
+   "text": "CME S&P 500 지수 선물 거래 조기 마감"
+  },
+  {
+   "time": "25일",
+   "text": "성탄절로 미국 증시 휴장, 28일(월) 거래 재개"
   }
  ],
  "kind": "us"
