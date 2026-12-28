@@ -1,0 +1,102 @@
+{
+ "date": "2026-12-28",
+ "weekday": "월",
+ "generatedAt": "2026-12-28T21:30+09:00",
+ "headline": "미국의 대중국 반도체 규제 법안 우려로 AI 관련주가 약세를 보이며 미국 지수 선물이 소폭 하락하고 있습니다",
+ "us": [
+  {
+   "name": "S&P 500 선물",
+   "value": "7,450.75",
+   "chg": ""
+  },
+  {
+   "name": "나스닥100 선물",
+   "value": "27,965.50",
+   "chg": ""
+  },
+  {
+   "name": "다우 선물",
+   "value": "50,692.00",
+   "chg": ""
+  },
+  {
+   "name": "VIX(전일)",
+   "value": "17.21",
+   "chg": "+16.13%"
+  }
+ ],
+ "macro": [
+  {
+   "name": "원/달러",
+   "value": "1,340.20원",
+   "chg": "+0.01%"
+  },
+  {
+   "name": "미 10년물",
+   "value": "5.03%",
+   "chg": "-0.4bp"
+  },
+  {
+   "name": "WTI",
+   "value": "$81.02",
+   "chg": ""
+  },
+  {
+   "name": "금",
+   "value": "$3,612.80",
+   "chg": ""
+  },
+  {
+   "name": "비트코인",
+   "value": "$48,183",
+   "chg": "-2.10%"
+  }
+ ],
+ "news": [
+  {
+   "title": "AI 관련주 약세에 미국 지수 선물 소폭 하락",
+   "summary": "AP통신에 따르면 28일 아시아 시간대에 S&P 500 선물은 0.4%, 다우 선물은 0.1% 내렸습니다. 중국의 첨단 반도체 접근을 더 강하게 막는 미국 법안이 상·하원을 모두 통과해 곧 시행될 것이라는 전망에 AI 관련주가 하락했습니다.",
+   "source": "AP통신",
+   "url": "https://www.click2houston.com/business/2026/12/28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down/"
+  },
+  {
+   "title": "트럼프 대통령, 대중국 반도체 수출 규제 법안 서명 예고",
+   "summary": "트럼프 대통령은 의회를 통과한 대중국 반도체 수출 규제 법안에 서명하겠다고 밝혔습니다. 26일까지 실제 서명은 확인되지 않았으며, 중국 정부는 이 법안에 항의하고 있습니다.",
+   "source": "PreMarket Daily",
+   "url": "https://premarketdaily.com/2026/12/27/week-ahead-fed-minutes-test-sp-500-at-7430-as-chip-bill-awaits-trump/"
+  },
+  {
+   "title": "이번 주 최대 관심사는 30일 공개되는 연준 의사록",
+   "summary": "연준은 12월 회의에서 기준금리를 0.25%포인트 올려 4.00~4.25%로 정했습니다. 이 회의의 의사록은 미국 동부 시간 30일 오후 2시(한국 시간 31일 새벽 4시)에 공개됩니다.",
+   "source": "FXEmpire",
+   "url": "https://www.fxempire.com/forecasts/article/the-week-ahead-fed-minutes-test-stock-market-recovery-in-holiday-shortened-week-1655502"
+  },
+  {
+   "title": "국제유가 소폭 상승, 아시아 증시는 코스피 중심으로 하락",
+   "summary": "WTI와 브렌트유는 각각 0.3% 올라 배럴당 81.18달러, 88.49달러를 기록했습니다. 아시아 증시에서는 코스피가 2.1%, 홍콩 항셍지수가 1.3%, 닛케이225가 0.5% 내렸습니다.",
+   "source": "AP통신",
+   "url": "https://www.click2houston.com/business/2026/12/28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down/"
+  },
+  {
+   "title": "오늘 밤 11월 상품수지·도매재고 발표",
+   "summary": "오늘 밤에는 11월 상품무역수지와 도매재고 예비치, 12월 댈러스 연은 제조업지수가 발표됩니다. 상품무역수지 직전치는 1,497억 달러 적자였습니다.",
+   "source": "TalkMarkets",
+   "url": "https://talkmarkets.com/article/economic-data-forecast-for-the-week-of-dec-28-2026"
+  }
+ ],
+ "schedule": [
+  {
+   "time": "22:30",
+   "text": "미국 11월 상품무역수지·도매재고(예비) 발표"
+  },
+  {
+   "time": "23:30",
+   "text": "미국 정규장 개장"
+  },
+  {
+   "time": "00:30",
+   "text": "미국 12월 댈러스 연은 제조업지수 발표"
+  }
+ ],
+ "kind": "us"
+}

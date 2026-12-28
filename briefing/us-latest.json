@@ -1,105 +1,101 @@
 {
- "date": "2026-12-24",
- "weekday": "목",
- "generatedAt": "2026-12-24T21:35+09:00",
- "headline": "크리스마스이브 단축장을 앞두고 반도체주 강세 속에 미국 지수 선물이 소폭 상승하고 있습니다",
+ "date": "2026-12-28",
+ "weekday": "월",
+ "generatedAt": "2026-12-28T21:30+09:00",
+ "headline": "미국의 대중국 반도체 규제 법안 우려로 AI 관련주가 약세를 보이며 미국 지수 선물이 소폭 하락하고 있습니다",
  "us": [
   {
    "name": "S&P 500 선물",
-   "value": "7,458.00",
+   "value": "7,450.75",
    "chg": ""
   },
   {
    "name": "나스닥100 선물",
-   "value": "28,216.00",
+   "value": "27,965.50",
    "chg": ""
   },
   {
    "name": "다우 선물",
-   "value": "50,609.00",
+   "value": "50,692.00",
    "chg": ""
   },
   {
    "name": "VIX(전일)",
-   "value": "15.61",
-   "chg": "-0.45%"
+   "value": "17.21",
+   "chg": "+16.13%"
   }
  ],
  "macro": [
   {
    "name": "원/달러",
-   "value": "1,335.40원",
-   "chg": "-0.23%"
+   "value": "1,340.20원",
+   "chg": "+0.01%"
   },
   {
    "name": "미 10년물",
    "value": "5.03%",
-   "chg": "보합"
+   "chg": "-0.4bp"
   },
   {
    "name": "WTI",
-   "value": "$81.13",
+   "value": "$81.02",
    "chg": ""
   },
   {
    "name": "금",
-   "value": "$3,658.20",
+   "value": "$3,612.80",
    "chg": ""
   },
   {
    "name": "비트코인",
-   "value": "$48,264",
-   "chg": "+2.54%"
+   "value": "$48,183",
+   "chg": "-2.10%"
   }
  ],
  "news": [
   {
-   "title": "반도체주 강세에 미국 지수 선물 소폭 상승",
-   "summary": "FXStreet에 따르면 24일 유럽 시간대에 다우 선물은 0.26%, S&P 500 선물은 0.17%, 나스닥100 선물은 0.10% 올랐습니다. 엔비디아(+4.4%)와 브로드컴(+2.8%) 등 반도체주가 전날 강세를 보인 영향이 이어지고 있다고 전했습니다.",
-   "source": "FXStreet",
-   "url": "https://www.fxstreet.com/news/dow-jones-futures-advance-as-chipmakers-rally-despite-fed-rate-hike-odds-202612240900"
+   "title": "AI 관련주 약세에 미국 지수 선물 소폭 하락",
+   "summary": "AP통신에 따르면 28일 아시아 시간대에 S&P 500 선물은 0.4%, 다우 선물은 0.1% 내렸습니다. 중국의 첨단 반도체 접근을 더 강하게 막는 미국 법안이 상·하원을 모두 통과해 곧 시행될 것이라는 전망에 AI 관련주가 하락했습니다.",
+   "source": "AP통신",
+   "url": "https://www.click2houston.com/business/2026/12/28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down/"
   },
   {
-   "title": "뉴욕증시, 기술주 반등에 3대 지수 일제히 상승 마감",
-   "summary": "23일 다우지수는 0.65% 오른 50,106.46에, S&P 500은 0.8%, 나스닥종합지수는 1.1% 상승 마감했습니다. 엔비디아가 4.36% 올랐고, 앤트로픽(ANT)은 이틀간 11% 내린 뒤 10.92% 반등해 나스닥100 상승률 1위를 기록했습니다.",
-   "source": "야후 파이낸스",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+   "title": "트럼프 대통령, 대중국 반도체 수출 규제 법안 서명 예고",
+   "summary": "트럼프 대통령은 의회를 통과한 대중국 반도체 수출 규제 법안에 서명하겠다고 밝혔습니다. 26일까지 실제 서명은 확인되지 않았으며, 중국 정부는 이 법안에 항의하고 있습니다.",
+   "source": "PreMarket Daily",
+   "url": "https://premarketdaily.com/2026/12/27/week-ahead-fed-minutes-test-sp-500-at-7430-as-chip-bill-awaits-trump/"
   },
   {
-   "title": "근원 PCE 3.4%로 예상 웃돌아…1월 금리 인상 확률 85% 안팎",
-   "summary": "11월 근원 PCE 물가는 전년 대비 3.4%로 시장 예상(3.3%)을 웃돌았고, 헤드라인 PCE는 3.8%를 기록했습니다. CME 페드워치 기준 1월 0.25%포인트 금리 인상 확률은 85% 안팎으로 높아졌고, 미 10년물 금리는 5%를 웃돌고 있습니다.",
-   "source": "FXStreet",
-   "url": "https://www.fxstreet.com/news/dow-jones-futures-advance-as-chipmakers-rally-despite-fed-rate-hike-odds-202612240900"
+   "title": "이번 주 최대 관심사는 30일 공개되는 연준 의사록",
+   "summary": "연준은 12월 회의에서 기준금리를 0.25%포인트 올려 4.00~4.25%로 정했습니다. 이 회의의 의사록은 미국 동부 시간 30일 오후 2시(한국 시간 31일 새벽 4시)에 공개됩니다.",
+   "source": "FXEmpire",
+   "url": "https://www.fxempire.com/forecasts/article/the-week-ahead-fed-minutes-test-stock-market-recovery-in-holiday-shortened-week-1655502"
   },
   {
-   "title": "트럼프 이란 발언에 국제유가 이틀째 하락",
-   "summary": "23일 WTI는 3.6% 내린 배럴당 81.29달러로 마감해 5거래일 연속 상승을 멈췄고, 24일 아침에도 81달러 선에서 약세를 보였습니다. 트럼프 대통령이 이란에 대한 추가 군사행동 계획이 당장은 없다고 밝힌 데다, 미국 원유 재고가 예상과 달리 82만8천 배럴 늘어난 영향입니다.",
-   "source": "UkrMedia News",
-   "url": "https://ukrmedia.news/en/economics/global-oil-prices-december-24-2026/"
+   "title": "국제유가 소폭 상승, 아시아 증시는 코스피 중심으로 하락",
+   "summary": "WTI와 브렌트유는 각각 0.3% 올라 배럴당 81.18달러, 88.49달러를 기록했습니다. 아시아 증시에서는 코스피가 2.1%, 홍콩 항셍지수가 1.3%, 닛케이225가 0.5% 내렸습니다.",
+   "source": "AP통신",
+   "url": "https://www.click2houston.com/business/2026/12/28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down/"
   },
   {
-   "title": "오늘 미국 증시 오후 1시 조기 폐장, 25일 성탄절 휴장",
-   "summary": "뉴욕증권거래소와 나스닥은 24일 미 동부시간 오후 1시에 조기 폐장하고, 25일 성탄절에는 휴장한 뒤 28일 월요일에 정규 거래를 재개합니다. 채권시장은 오후 2시 조기 마감이 권고됐습니다.",
-   "source": "FinanceFeeds",
-   "url": "https://financefeeds.com/stock-market-hours-christmas-eve-2026/"
+   "title": "오늘 밤 11월 상품수지·도매재고 발표",
+   "summary": "오늘 밤에는 11월 상품무역수지와 도매재고 예비치, 12월 댈러스 연은 제조업지수가 발표됩니다. 상품무역수지 직전치는 1,497억 달러 적자였습니다.",
+   "source": "TalkMarkets",
+   "url": "https://talkmarkets.com/article/economic-data-forecast-for-the-week-of-dec-28-2026"
   }
  ],
  "schedule": [
   {
+   "time": "22:30",
+   "text": "미국 11월 상품무역수지·도매재고(예비) 발표"
+  },
+  {
    "time": "23:30",
-   "text": "미국 정규장 개장 (크리스마스이브 단축장)"
+   "text": "미국 정규장 개장"
   },
   {
-   "time": "03:00",
-   "text": "미국 정규장 조기 폐장 (미 동부 오후 1시)"
-  },
-  {
-   "time": "03:15",
-   "text": "CME S&P 500 지수 선물 거래 조기 마감"
-  },
-  {
-   "time": "25일",
-   "text": "성탄절로 미국 증시 휴장, 28일(월) 거래 재개"
+   "time": "00:30",
+   "text": "미국 12월 댈러스 연은 제조업지수 발표"
   }
  ],
  "kind": "us"
