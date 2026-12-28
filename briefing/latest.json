@@ -1,97 +1,97 @@
 {
- "date": "2026-12-28",
- "weekday": "월",
- "generatedAt": "2026-12-28T08:12+09:00",
- "headline": "주말 사이 비트코인은 5만 달러 부근에서 움직였고, 국내 증시는 배당락과 반도체 규제 속에 올해 마지막 3거래일을 맞습니다.",
+ "date": "2026-12-29",
+ "weekday": "화",
+ "generatedAt": "2026-12-29T08:12+09:00",
+ "headline": "미국의 쿠바 공습과 대중 AI 칩 수출통제 법안 소식에 뉴욕증시는 소폭 내렸고, 반도체 지수는 0.84% 올랐습니다.",
  "us": [
   {
    "name": "S&P 500",
-   "value": "7,430.93",
-   "chg": "+0.71%"
+   "value": "7,418.97",
+   "chg": "-0.16%"
   },
   {
    "name": "나스닥",
-   "value": "25,187.15",
-   "chg": "+0.63%"
+   "value": "25,090.63",
+   "chg": "-0.38%"
   },
   {
    "name": "다우",
-   "value": "50,539.15",
-   "chg": "+0.86%"
+   "value": "50,481.92",
+   "chg": "-0.11%"
   },
   {
    "name": "필라델피아 반도체",
-   "value": "9,743.25",
-   "chg": "-0.90%"
+   "value": "9,825.07",
+   "chg": "+0.84%"
   }
  ],
  "macro": [
   {
    "name": "원/달러",
    "value": "1,340.00원",
-   "chg": "+0.11%"
+   "chg": "0.00%"
   },
   {
    "name": "미 10년물",
    "value": "5.03%",
-   "chg": "보합"
+   "chg": "-0.6bp"
   },
   {
    "name": "WTI",
-   "value": "$80.93",
+   "value": "$80.12",
    "chg": ""
   },
   {
    "name": "금",
-   "value": "$3,646.70",
+   "value": "$3,607.00",
    "chg": ""
   },
   {
    "name": "비트코인",
-   "value": "$49,585",
-   "chg": "+0.59%"
+   "value": "$48,594",
+   "chg": "-1.27%"
   }
  ],
  "news": [
   {
-   "title": "미 반도체 수출통제 법안, 1월 1일까지 대통령 서명 남아",
-   "summary": "중국으로의 첨단 칩 수출을 막는 법안은 상원에 이어 하원에서 331대 0으로 통과됐고, 대통령의 처리 시한은 2027년 1월 1일입니다. 트럼프 대통령은 24일 서명하겠다고 밝혔지만 25일 기준으로 아직 서명하지 않았습니다.",
-   "source": "애드미럴마켓",
-   "url": "https://admiralmarkets.com/analytics/traders-blog/sp500-us500-outlook-28-31-december-2026"
+   "title": "미국 쿠바 공습 여파…뉴욕증시 3대 지수 소폭 하락",
+   "summary": "28일 S&P 500은 0.16%, 나스닥은 0.38%, 다우는 0.11% 내렸습니다. 일부 빅테크와 여행 관련주가 약세를 보였으며, 미국이 쿠바의 드론·미사일 시설을 공습한 소식이 투자심리에 부담이 됐습니다.",
+   "source": "AP(야후 파이낸스)",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214251417.html"
   },
   {
-   "title": "비트코인 5만 달러 근접…현물 ETF로 자금 다시 유입",
-   "summary": "비트코인은 27일 1.02% 오른 4만 9,799달러 선에서 거래됐습니다. 미국 비트코인 현물 ETF에는 크리스마스이브에 약 2억 8,170만 달러가 순유입돼 몇 주간 이어진 유출 흐름이 멈췄습니다.",
+   "title": "트럼프, 대중 AI 칩 수출통제 법안 서명 없이 발효 허용",
+   "summary": "트럼프 대통령은 의회를 통과한 수출통제현대화법을 막지 않겠다고 밝혔습니다. 법안은 중국 등 우려 국가의 첨단 AI 반도체 접근을 더 엄격히 제한하며, 중국의 희토류 보복 가능성에 희토류 관련주가 올랐습니다.",
    "source": "모틀리풀",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/27/crypto-market-today-dec-27-bitcoin-holds-near-usd50-000-as-crypto-markets-search-for-direction-ahead-of-2027/"
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-stocks-slip-as-tensions-with-cuba-and-new-ai-chip-export-curbs-weigh-on-tech/"
   },
   {
-   "title": "국내 증시 올해 3거래일 남아…29일 배당락, 30일 폐장",
-   "summary": "올해 국내 증시는 28~30일 사흘만 열리며 29일 배당락, 30일 폐장을 맞습니다. 삼성전자·SK하이닉스 중국 공장의 미국 장비 반입 허가가 31일 만료되는 점도 변수로 꼽혔습니다.",
-   "source": "EBN",
-   "url": "https://ebn.co.kr/news/articleView.html?idxno=1735263"
+   "title": "반도체 지수 0.84% 상승…ASML 4%대 강세",
+   "summary": "필라델피아 반도체 지수는 9,825.07로 0.84% 올랐습니다. ASML ADR이 4.28%, 브로드컴이 1.44% 오른 반면 SK하이닉스 ADR은 2.37%, 마이크론은 1.81% 내렸습니다.",
+   "source": "서울신문",
+   "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/29/20261229500007"
   },
   {
-   "title": "연말 거래 한산…코스피 지난주 1.86% 상승",
-   "summary": "코스피는 지난주 1.86% 올라 5,246.43에 마감했고 코스닥은 1.30% 내렸습니다. 24일 코스피 거래대금은 10조 4천억 원으로 올해 가장 적었으며, 삼성전자는 배당 기준일을 28일로 유지했습니다.",
-   "source": "아시아경제",
-   "url": "https://view.asiae.co.kr/article/2026122716262428093"
+   "title": "쿠바, 미국과 외교 단절…유가는 급등 후 되돌림",
+   "summary": "공습은 아바나항의 군사시설과 해군 조선소를 겨냥했고, 쿠바는 이를 침략으로 규탄하며 미국과의 외교 관계를 끊었습니다. WTI는 공습 직후 2% 가까이 뛰었다가 상승분을 반납했습니다.",
+   "source": "베이비핍스",
+   "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-28"
   },
   {
-   "title": "12월 FOMC 의사록 31일 새벽 공개…1월 인상 확률 85%",
-   "summary": "연준은 12월 회의에서 기준금리를 0.25%포인트 올려 4.00~4.25%로 정했고, 회의 의사록은 한국 시간 31일 오전 4시에 공개됩니다. 24일 기준 CME 페드워치는 1월 추가 인상 가능성을 85.0%로 반영했습니다.",
-   "source": "더페어",
-   "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98963"
+   "title": "비트코인 약 2% 하락…스트래티지 매수 중단 소식",
+   "summary": "비트코인은 약 2% 내린 4만 8천 달러대에서 거래됐습니다. 마이크로스트래티지가 비트코인 매입 프로그램을 일시 중단했다는 소식에 주가가 3.49% 내렸고, 금값도 약 1% 하락했습니다.",
+   "source": "모틀리풀",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-stocks-slip-as-tensions-with-cuba-and-new-ai-chip-export-curbs-weigh-on-tech/"
   }
  ],
  "schedule": [
   {
    "time": "09:00",
-   "text": "국내 증시 개장 (29일 배당락 전 마지막 거래일)"
+   "text": "국내 증시 개장"
   },
   {
-   "time": "22:30",
-   "text": "미국 11월 상품수지 예비치 발표"
+   "time": "23:00",
+   "text": "미국 10월 S&P/케이스-실러 주택가격지수 발표"
   },
   {
    "time": "23:30",
