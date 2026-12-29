@@ -1,101 +1,101 @@
 {
- "date": "2026-12-29",
- "weekday": "화",
- "generatedAt": "2026-12-29T08:12+09:00",
- "headline": "미국의 쿠바 공습과 대중 AI 칩 수출통제 법안 소식에 뉴욕증시는 소폭 내렸고, 반도체 지수는 0.84% 올랐습니다.",
+ "date": "2026-12-30",
+ "weekday": "수",
+ "generatedAt": "2026-12-30T08:20+09:00",
+ "headline": "마이크론 주도로 반도체주가 약세를 보이고 미 10년물 금리가 5%를 웃돌면서 뉴욕증시 3대 지수가 모두 하락했습니다.",
  "us": [
   {
    "name": "S&P 500",
-   "value": "7,418.97",
-   "chg": "-0.16%"
+   "value": "7,393.40",
+   "chg": "-0.34%"
   },
   {
    "name": "나스닥",
-   "value": "25,090.63",
-   "chg": "-0.38%"
+   "value": "24,936.33",
+   "chg": "-0.62%"
   },
   {
    "name": "다우",
-   "value": "50,481.92",
-   "chg": "-0.11%"
+   "value": "50,455.94",
+   "chg": "-0.05%"
   },
   {
    "name": "필라델피아 반도체",
-   "value": "9,825.07",
-   "chg": "+0.84%"
+   "value": "9,634.80",
+   "chg": "-1.94%"
   }
  ],
  "macro": [
   {
    "name": "원/달러",
-   "value": "1,340.00원",
-   "chg": "0.00%"
+   "value": "1,333.00원",
+   "chg": "-0.52%"
   },
   {
    "name": "미 10년물",
-   "value": "5.03%",
-   "chg": "-0.6bp"
+   "value": "5.06%",
+   "chg": "+2.8bp"
   },
   {
    "name": "WTI",
-   "value": "$80.12",
+   "value": "$78.75",
    "chg": ""
   },
   {
    "name": "금",
-   "value": "$3,607.00",
+   "value": "$3,556.20",
    "chg": ""
   },
   {
    "name": "비트코인",
-   "value": "$48,594",
-   "chg": "-1.27%"
+   "value": "$48,163",
+   "chg": "-1.76%"
   }
  ],
  "news": [
   {
-   "title": "미국 쿠바 공습 여파…뉴욕증시 3대 지수 소폭 하락",
-   "summary": "28일 S&P 500은 0.16%, 나스닥은 0.38%, 다우는 0.11% 내렸습니다. 일부 빅테크와 여행 관련주가 약세를 보였으며, 미국이 쿠바의 드론·미사일 시설을 공습한 소식이 투자심리에 부담이 됐습니다.",
-   "source": "AP(야후 파이낸스)",
-   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214251417.html"
+   "title": "마이크론 4%대 하락…반도체주 약세에 뉴욕증시 하락 마감",
+   "summary": "대중국 AI 칩 수출통제 법안 시행 우려와 중국 메모리 업체 CXMT와의 경쟁 부담이 겹치며 마이크론이 4%대, 엔비디아가 1%대 하락했습니다. S&P 500은 0.34%, 나스닥은 0.61% 내렸습니다.",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
   },
   {
-   "title": "트럼프, 대중 AI 칩 수출통제 법안 서명 없이 발효 허용",
-   "summary": "트럼프 대통령은 의회를 통과한 수출통제현대화법을 막지 않겠다고 밝혔습니다. 법안은 중국 등 우려 국가의 첨단 AI 반도체 접근을 더 엄격히 제한하며, 중국의 희토류 보복 가능성에 희토류 관련주가 올랐습니다.",
-   "source": "모틀리풀",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-stocks-slip-as-tensions-with-cuba-and-new-ai-chip-export-curbs-weigh-on-tech/"
+   "title": "미 10년물 금리 5.06%…12월 초 이후 최고 수준",
+   "summary": "미 국채 10년물 금리가 5.06%로 올라 12월 초 이후 가장 높은 수준을 기록했습니다. CME 페드워치 기준 1월 0.25%포인트 금리 인상 확률은 80%대로 반영되고 있습니다.",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
   },
   {
-   "title": "반도체 지수 0.84% 상승…ASML 4%대 강세",
-   "summary": "필라델피아 반도체 지수는 9,825.07로 0.84% 올랐습니다. ASML ADR이 4.28%, 브로드컴이 1.44% 오른 반면 SK하이닉스 ADR은 2.37%, 마이크론은 1.81% 내렸습니다.",
-   "source": "서울신문",
-   "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/29/20261229500007"
+   "title": "알파벳, 제미나이 모델 코드 유출 공개 후 1.6% 하락",
+   "summary": "알파벳은 해커가 제미나이 AI 모델 두 종의 코드를 복사했다고 공개한 뒤 주가가 1.6% 내렸습니다. 같은 날 7년물 국채 입찰은 응찰률이 2021년 12월 이후 가장 낮게 나오는 등 부진했습니다.",
+   "source": "TheStreet",
+   "url": "https://pro.thestreet.com/stock-market-today/2026-12-29"
   },
   {
-   "title": "쿠바, 미국과 외교 단절…유가는 급등 후 되돌림",
-   "summary": "공습은 아바나항의 군사시설과 해군 조선소를 겨냥했고, 쿠바는 이를 침략으로 규탄하며 미국과의 외교 관계를 끊었습니다. WTI는 공습 직후 2% 가까이 뛰었다가 상승분을 반납했습니다.",
-   "source": "베이비핍스",
-   "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-28"
+   "title": "아이온큐, S&P 미드캡 400 편입 소식에 8% 넘게 상승",
+   "summary": "S&P 다우존스 지수가 아이온큐를 1월 4일 개장 전부터 S&P 미드캡 400에 편입한다고 밝히면서 주가가 8.39% 올랐습니다. 리게티와 디웨이브 등 다른 양자컴퓨팅주도 3%대 올랐습니다.",
+   "source": "The Motley Fool",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/29/stock-market-today-dec-29-ionq-jumps-on-s-and-p-midcap-400-inclusion"
   },
   {
-   "title": "비트코인 약 2% 하락…스트래티지 매수 중단 소식",
-   "summary": "비트코인은 약 2% 내린 4만 8천 달러대에서 거래됐습니다. 마이크로스트래티지가 비트코인 매입 프로그램을 일시 중단했다는 소식에 주가가 3.49% 내렸고, 금값도 약 1% 하락했습니다.",
-   "source": "모틀리풀",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-stocks-slip-as-tensions-with-cuba-and-new-ai-chip-export-curbs-weigh-on-tech/"
+   "title": "국제유가·금값 1%대 하락…모더나는 6.9% 상승",
+   "summary": "WTI는 1.4% 내린 배럴당 78달러대, 금은 1.4% 내린 온스당 3,554달러 안팎에서 거래됐습니다. 종목별로는 모더나가 6.9% 올라 S&P 500 상승률 1위를 기록했습니다.",
+   "source": "TheStreet",
+   "url": "https://pro.thestreet.com/stock-market-today/2026-12-29"
   }
  ],
  "schedule": [
   {
-   "time": "09:00",
-   "text": "국내 증시 개장"
-  },
-  {
-   "time": "23:00",
-   "text": "미국 10월 S&P/케이스-실러 주택가격지수 발표"
+   "time": "15:30",
+   "text": "국내 증시 올해 마지막 거래일 마감 (31일 휴장, 새해 1월 4일 오전 10시 개장)"
   },
   {
    "time": "23:30",
-   "text": "미국 증시 정규장 개장"
+   "text": "미국 뉴욕증시 정규장 개장"
+  },
+  {
+   "time": "04:00",
+   "text": "(31일 새벽) 미국 연준 12월 FOMC 회의 의사록 공개"
   }
  ],
  "kind": "morning"
