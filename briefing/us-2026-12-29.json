@@ -1,0 +1,98 @@
+{
+ "date": "2026-12-29",
+ "weekday": "화",
+ "generatedAt": "2026-12-29T21:32+09:00",
+ "headline": "미국의 쿠바 공습 여파와 금리 부담 속에 미국 지수 선물이 소폭 하락하고 있습니다",
+ "us": [
+  {
+   "name": "S&P 500 선물",
+   "value": "7,470.75",
+   "chg": ""
+  },
+  {
+   "name": "나스닥100 선물",
+   "value": "28,087.50",
+   "chg": ""
+  },
+  {
+   "name": "다우 선물",
+   "value": "50,771.00",
+   "chg": ""
+  },
+  {
+   "name": "VIX(전일)",
+   "value": "15.98",
+   "chg": "+3.56%"
+  }
+ ],
+ "macro": [
+  {
+   "name": "원/달러",
+   "value": "1,331.90원",
+   "chg": "-0.60%"
+  },
+  {
+   "name": "미 10년물",
+   "value": "5.09%",
+   "chg": "+5.7bp"
+  },
+  {
+   "name": "WTI",
+   "value": "$80.02",
+   "chg": ""
+  },
+  {
+   "name": "금",
+   "value": "$3,603.00",
+   "chg": ""
+  },
+  {
+   "name": "비트코인",
+   "value": "$48,337",
+   "chg": "-1.40%"
+  }
+ ],
+ "news": [
+  {
+   "title": "미국 지수 선물, 연말 거래 주간에 소폭 하락",
+   "summary": "포춘에 따르면 29일 개장 전 다우 선물은 0.23%, 나스닥 선물은 0.24%, S&P 500 선물은 0.14% 내렸습니다. 다우지수는 전날에도 0.16% 하락했습니다.",
+   "source": "포춘",
+   "url": "https://fortune.com/2026/12/29/stock-futures-cuba-airline-shares-trump-macron/"
+  },
+  {
+   "title": "쿠바 공습 여파에 항공주 약세",
+   "summary": "아메리칸항공은 아바나 노선 운항을 새해까지 중단한다고 밝혔고, 시간 외 거래에서 0.9% 내렸습니다. 델타항공도 장 마감 후 거래에서 0.16% 하락했습니다.",
+   "source": "포춘",
+   "url": "https://fortune.com/2026/12/29/stock-futures-cuba-airline-shares-trump-macron/"
+  },
+  {
+   "title": "트럼프, 쿠바 공습에 대한 국제사회 지지 부족 비판",
+   "summary": "트럼프 대통령은 트루스소셜에서 마크롱 프랑스 대통령을 공개 비판했고, 마크롱 대통령은 미국의 이번 조치를 유감이라고 밝혔습니다. 포춘은 백악관이 구체적인 요구 조건이나 시한을 내놓지 않은 점도 시장의 불확실성으로 짚었습니다.",
+   "source": "포춘",
+   "url": "https://fortune.com/2026/12/29/stock-futures-cuba-airline-shares-trump-macron/"
+  },
+  {
+   "title": "S&P 500, 올해 상승률 유럽·영국 증시에 뒤처져",
+   "summary": "포춘에 따르면 S&P 500의 연초 대비 상승률은 8.38%로, 영국 FTSE 100(10%)과 유럽 스톡스600(11%)보다 낮습니다. 이날 아시아에서는 코스피가 1.93%, 닛케이225가 1.35% 올랐습니다.",
+   "source": "포춘",
+   "url": "https://fortune.com/2026/12/29/stock-futures-cuba-airline-shares-trump-macron/"
+  },
+  {
+   "title": "이번 주 30일 FOMC 의사록 공개, 1월 1일은 휴장",
+   "summary": "AP통신에 따르면 연준은 금리를 인상한 12월 회의의 의사록을 30일(현지시간) 공개합니다. 월가에서는 1월 추가 인상을 예상하고 있으며, 미국 증시는 1월 1일 새해 첫날 휴장합니다.",
+   "source": "AP통신",
+   "url": "https://abcnews.com/Business/wireStory/federal-reserve-minutes-dominate-holiday-shortened-week-providing-139184244"
+  }
+ ],
+ "schedule": [
+  {
+   "time": "23:30",
+   "text": "미국 정규장 개장"
+  },
+  {
+   "time": "06:00",
+   "text": "미국 정규장 마감 (30일 새벽)"
+  }
+ ],
+ "kind": "us"
+}
