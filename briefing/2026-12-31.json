@@ -1,0 +1,102 @@
+{
+ "date": "2026-12-31",
+ "weekday": "목",
+ "generatedAt": "2026-12-31T08:15+09:00",
+ "headline": "연준 의사록에서 추가 금리 인상 의견이 확인되고 기술주가 약세를 보이면서 뉴욕증시 3대 지수가 사흘 연속 하락했습니다.",
+ "us": [
+  {
+   "name": "S&P 500",
+   "value": "7,331.44",
+   "chg": "-0.84%"
+  },
+  {
+   "name": "나스닥",
+   "value": "24,729.82",
+   "chg": "-0.83%"
+  },
+  {
+   "name": "다우",
+   "value": "49,962.51",
+   "chg": "-0.98%"
+  },
+  {
+   "name": "필라델피아 반도체",
+   "value": "9,491.35",
+   "chg": "-1.49%"
+  }
+ ],
+ "macro": [
+  {
+   "name": "원/달러",
+   "value": "1,336.50원",
+   "chg": "+0.26%"
+  },
+  {
+   "name": "미 10년물",
+   "value": "5.08%",
+   "chg": "+1.2bp"
+  },
+  {
+   "name": "WTI",
+   "value": "$77.45",
+   "chg": ""
+  },
+  {
+   "name": "금",
+   "value": "$3,536.80",
+   "chg": ""
+  },
+  {
+   "name": "비트코인",
+   "value": "$49,454",
+   "chg": "+2.68%"
+  }
+ ],
+ "news": [
+  {
+   "title": "뉴욕증시 사흘 연속 하락…S&P 500 0.8%·다우 1% 내려",
+   "summary": "기술주 주도로 매도세가 폭넓게 나타나며 S&P 500은 0.8%, 다우는 1%, 나스닥은 0.8% 하락했습니다. 소형주 중심의 러셀 2000은 1.5% 내렸고, 연휴 주간이라 거래량은 비교적 적었습니다.",
+   "source": "AP",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214225572.html"
+  },
+  {
+   "title": "연준 12월 의사록 \"거의 모든 위원, 추가 금리 인상 적절\"",
+   "summary": "연준이 공개한 12월 회의 의사록에 따르면 거의 모든 참석자가 추가 금리 인상이 적절할 것으로 판단했고, 인플레이션 위험이 높고 상방으로 기울어 있다고 봤습니다. 연준은 당시 기준금리를 0.25%포인트 올려 4.00~4.25%로 결정했습니다.",
+   "source": "미국 연방준비제도",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm"
+  },
+  {
+   "title": "엔비디아 2.5%·알파벳 1.2% 하락…대형 기술주 약세",
+   "summary": "AI 붐에 대한 우려와 금리 부담이 겹치며 엔비디아가 2.5%, 알파벳이 1.2% 내렸습니다. 장중 메타도 2% 안팎, 마이크론도 1% 넘게 하락했습니다.",
+   "source": "AP·Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214225572.html"
+  },
+  {
+   "title": "AI 해킹 우려에 사이버보안주 강세",
+   "summary": "AI를 이용한 해킹에 대한 우려가 커지면서 팔로알토네트웍스가 개장 직후 3%, 크라우드스트라이크가 4% 올랐습니다. 옥타, 지스케일러, 포티넷 등도 장중 상승했습니다.",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+  },
+  {
+   "title": "스냅, 아동 안전 소송 최대 5억 달러 합의에 2% 상승",
+   "summary": "스냅이 아동 안전 관련 소송을 최대 5억 달러에 합의하기로 하면서 주가가 장중 2% 안팎 올랐습니다.",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+  }
+ ],
+ "schedule": [
+  {
+   "time": "종일",
+   "text": "국내 증시 연말 휴장 (새해 1월 4일 개장)"
+  },
+  {
+   "time": "23:30",
+   "text": "미국 뉴욕증시 정규장 개장 (올해 마지막 거래일)"
+  },
+  {
+   "time": "1월 1일",
+   "text": "미국 증시 새해 첫날 휴장"
+  }
+ ],
+ "kind": "morning"
+}
