@@ -1,0 +1,102 @@
+{
+ "date": "2027-01-01",
+ "weekday": "금",
+ "generatedAt": "2027-01-01T08:15+09:00",
+ "headline": "미국의 이란 추가 공습 검토 보도로 유가와 국채금리가 오르면서 뉴욕증시 3대 지수가 한 해 마지막 거래일에 1% 안팎 하락했습니다.",
+ "us": [
+  {
+   "name": "S&P 500",
+   "value": "7,265.61",
+   "chg": "-0.90%"
+  },
+  {
+   "name": "나스닥",
+   "value": "24,493.17",
+   "chg": "-0.96%"
+  },
+  {
+   "name": "다우",
+   "value": "49,520.78",
+   "chg": "-0.88%"
+  },
+  {
+   "name": "필라델피아 반도체",
+   "value": "9,339.92",
+   "chg": "-1.60%"
+  }
+ ],
+ "macro": [
+  {
+   "name": "원/달러",
+   "value": "1,333.00원",
+   "chg": "-0.26%"
+  },
+  {
+   "name": "미 10년물",
+   "value": "5.20%",
+   "chg": "+14.4bp"
+  },
+  {
+   "name": "WTI",
+   "value": "$80.64",
+   "chg": ""
+  },
+  {
+   "name": "금",
+   "value": "$3,588.90",
+   "chg": ""
+  },
+  {
+   "name": "비트코인",
+   "value": "$49,660",
+   "chg": "-0.68%"
+  }
+ ],
+ "news": [
+  {
+   "title": "뉴욕증시 2026년 마지막 거래일 하락…S&P 500 연간 6.1% 상승",
+   "summary": "12월 31일 S&P 500과 다우는 0.9%, 나스닥은 1% 내렸고 주간으로는 S&P 500이 2.2% 하락했습니다. 2026년 한 해 동안 S&P 500은 6.1%, 나스닥은 5.4%, 다우는 3% 올라 2022년 이후 가장 낮은 연간 상승률을 기록했습니다.",
+   "source": "AP",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html"
+  },
+  {
+   "title": "\"트럼프, 이란 추가 공습 검토\" 보도에 유가·미 국채금리 급등",
+   "summary": "뉴욕타임스가 트럼프 대통령이 이란에 대한 공습 재개를 검토하고 있다고 보도하면서 미 동부시간 새벽 WTI가 4.5%, 브렌트유가 4.2% 올랐습니다. 다만 최종 결정은 내려지지 않았다고 전해졌으며, 미 10년물 국채금리는 장중 5.1%를 넘어섰습니다.",
+   "source": "쿼츠",
+   "url": "https://qz.com/treasury-yield-oil-jumps-trump-iran-strikes-123126"
+  },
+  {
+   "title": "트럼프, 1월 1일부터 정제 구리 수입에 15% 관세…프리포트 12% 급등",
+   "summary": "트럼프 대통령이 2027년 1월 1일부터 정제 구리 수입품에 15% 관세를 부과한다고 발표했습니다. 이 소식에 프리포트맥모란 주가는 12.5%, 서던코퍼는 4.5% 올랐습니다.",
+   "source": "모틀리풀",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day/"
+  },
+  {
+   "title": "유가 급등에 항공주 약세…제트블루 13%·프런티어 10% 하락",
+   "summary": "유가가 6% 안팎 오르자 연료비 부담 우려로 항공주가 크게 밀렸습니다. 제트블루는 13.1%, 프런티어항공은 10.3% 하락했습니다.",
+   "source": "모틀리풀",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day/"
+  },
+  {
+   "title": "달러, 금리 인상 기대에 2025년 4월 이후 최고…금값은 연간 17% 가까이 하락",
+   "summary": "연준의 추가 금리 인상 기대가 이어지며 달러는 2025년 4월 이후 가장 높은 수준까지 올랐고, 달러인덱스는 주간 1.13% 상승한 107.3을 기록했습니다. 금 현물은 온스당 3,577달러 부근에서 움직였으며 올해 들어 17% 가까이 하락했습니다.",
+   "source": "스톡트윗츠",
+   "url": "https://stocktwits.com/news-articles/markets/equity/us-weekly-treasury-wrap-iran-strike-jitters-lift-yields-to-six-week-high-with-dollar-at-multi-year-peak/cN3bgBWRagL"
+  }
+ ],
+ "schedule": [
+  {
+   "time": "종일",
+   "text": "국내 증시 신정 휴장 (1월 4일 개장)"
+  },
+  {
+   "time": "11:00",
+   "text": "산업통상자원부 2026년 12월 및 연간 수출입동향 발표"
+  },
+  {
+   "time": "종일",
+   "text": "미국 증시 신정 휴장"
+  }
+ ],
+ "kind": "morning"
+}
