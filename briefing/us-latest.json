@@ -1,101 +1,101 @@
 {
- "date": "2026-12-30",
- "weekday": "수",
- "generatedAt": "2026-12-30T21:27+09:00",
- "headline": "연준 의사록 공개를 앞두고 미국 지수 선물이 기술주 반등 속에 보합권에서 움직이고 있습니다",
+ "date": "2026-12-31",
+ "weekday": "목",
+ "generatedAt": "2026-12-31T21:30+09:00",
+ "headline": "트럼프 대통령의 이란 추가 공습 검토 보도로 유가와 금리가 오르며 연말 마지막 거래일 미국 지수 선물이 약세입니다",
  "us": [
   {
    "name": "S&P 500 선물",
-   "value": "7,463.25",
+   "value": "7,357.50",
    "chg": ""
   },
   {
    "name": "나스닥100 선물",
-   "value": "28,148.25",
+   "value": "27,662.50",
    "chg": ""
   },
   {
    "name": "다우 선물",
-   "value": "50,850.00",
+   "value": "50,057.00",
    "chg": ""
   },
   {
    "name": "VIX(전일)",
-   "value": "15.58",
-   "chg": "+0.19%"
+   "value": "17.83",
+   "chg": "+6.00%"
   }
  ],
  "macro": [
   {
    "name": "원/달러",
-   "value": "1,332.80원",
-   "chg": "-0.02%"
+   "value": "1,330.50원",
+   "chg": "-0.45%"
   },
   {
    "name": "미 10년물",
-   "value": "5.07%",
-   "chg": "+0.8bp"
+   "value": "5.13%",
+   "chg": "+7.4bp"
   },
   {
    "name": "WTI",
-   "value": "$76.71",
+   "value": "$80.69",
    "chg": ""
   },
   {
    "name": "금",
-   "value": "$3,547.90",
+   "value": "$3,566.90",
    "chg": ""
   },
   {
    "name": "비트코인",
-   "value": "$48,800",
-   "chg": "+1.32%"
+   "value": "$50,809",
+   "chg": "+1.62%"
   }
  ],
  "news": [
   {
-   "title": "미국 지수 선물, 2거래일 하락 뒤 보합권",
-   "summary": "로이터에 따르면 미 동부시간 오전 5시 46분 기준 다우 선물은 0.07% 내리고 S&P 500 선물은 0.01%, 나스닥100 선물은 0.3% 올랐습니다. 최근 두 거래일 하락으로 연말 '산타 랠리' 기대가 약해진 상황입니다.",
-   "source": "로이터(야후 파이낸스)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-subdued-ai-111502396.html"
+   "title": "미국 지수 선물, 2026년 마지막 거래일 앞두고 하락",
+   "summary": "미 동부시간 오전 5시 35분 기준 나스닥100 선물은 0.48%, S&P 500 선물은 0.42%, 다우 선물은 0.49% 내렸습니다. 올해 들어 S&P 500은 7.1%, 나스닥은 6.4% 오른 상태입니다.",
+   "source": "팁랭크스",
+   "url": "https://www.tipranks.com/news/wall-street-braces-for-final-trading-day-of-2026-as-oil-prices-jump-5"
   },
   {
-   "title": "연준 12월 회의 의사록 오늘 공개",
-   "summary": "연준은 올해 기준금리를 0.25%포인트씩 두 차례 인상했으며, 오늘 최근 회의 의사록을 공개합니다. CME 페드워치 기준 1월 0.25%포인트 인상 가능성은 85%로 반영되어 있습니다.",
-   "source": "로이터(야후 파이낸스)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-subdued-ai-111502396.html"
+   "title": "트럼프 대통령 이란 추가 공습 검토 보도에 유가 5%대 급등",
+   "summary": "뉴욕타임스가 트럼프 대통령이 이란에 대한 추가 공습을 검토 중이라고 보도한 뒤 브렌트유는 5.32% 오른 89달러, WTI는 5.53% 오른 80.58달러를 기록했습니다. 후티 반군의 사우디아라비아 에너지 시설 공격 주장도 이어졌습니다.",
+   "source": "팁랭크스",
+   "url": "https://www.tipranks.com/news/wall-street-braces-for-final-trading-day-of-2026-as-oil-prices-jump-5"
   },
   {
-   "title": "사이버보안주, 대중 반도체 제한 법안 소식에 프리마켓 강세",
-   "summary": "트럼프 대통령이 중국의 첨단 반도체 접근을 제한하는 법안을 서명 없이 법률로 확정되게 하겠다고 밝힌 뒤 크라우드스트라이크·팰로앨토네트웍스가 각각 3.7%, 포티넷이 3.8% 올랐습니다. 브로드컴·AMD·인텔 등 반도체주도 소폭 상승했습니다.",
-   "source": "로이터(야후 파이낸스)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-subdued-ai-111502396.html"
+   "title": "미 10년물 국채금리 5.13%로 상승",
+   "summary": "유가 급등으로 인플레이션 우려가 커지면서 유럽 거래 시간대에 미 10년물 금리는 5bp 오른 5.13%, 2년물은 3bp 오른 4.88%를 기록했습니다. 10년물 금리는 올해 들어 88bp 올랐습니다.",
+   "source": "롱브리지(즈퉁재경)",
+   "url": "https://longbridge.com/en/news/310163126"
   },
   {
-   "title": "알파벳, 제미나이 모델 코드 도난 소식에 약세",
-   "summary": "해커가 구글의 제미나이 AI 모델 두 개의 코드를 훔친 것으로 알려지면서 알파벳 주가가 프리마켓에서 0.5% 내렸습니다.",
-   "source": "로이터(야후 파이낸스)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-subdued-ai-111502396.html"
+   "title": "뉴욕증시, 전날 3거래일 연속 하락 마감",
+   "summary": "전날 S&P 500과 나스닥 지수는 각각 0.8%, 다우 지수는 1% 내리며 3거래일 연속 하락했습니다. 엔비디아와 알파벳 등 대형 기술주가 약세를 보였고, S&P 500은 4개월 연속 월간 하락을 앞두고 있습니다.",
+   "source": "AP(KSTP)",
+   "url": "https://kstp.com/kstp-news/business-news/wall-streets-losses-mount-in-final-stretch-of-2026-as-u-s-stocks-fall-for-third-straight-day/"
   },
   {
-   "title": "로이반트 사이언시스, 법원 판결 뒤 프리마켓 상승",
-   "summary": "항소와 연계된 최대 13억 달러 규모의 조건부 지급 가능성을 남긴 법원 판결이 나온 뒤 로이반트 사이언시스(ROIV) 주가가 프리마켓에서 약 3% 올랐습니다. 시장은 의사록을 앞두고 미 국채금리 상승도 주시하고 있습니다.",
-   "source": "시킹알파",
-   "url": "https://seekingalpha.com/news/4687389-biggest-stock-movers-wednesday-roiv-crml"
+   "title": "연준 의사록 \"인플레이션 여전히 높다\"…1월 금리 인상 확률 85%",
+   "summary": "전날 공개된 연준 12월 회의 의사록에서 위원들은 인플레이션이 여전히 높다고 평가했습니다. CME그룹 집계로 1월 0.25%포인트 인상 확률은 한 달 전 63%에서 85%로 높아졌습니다.",
+   "source": "AP(코리아타임스)",
+   "url": "https://www.koreatimes.co.kr/world/20261231/us-stocks-slide-for-third-straight-day-in-final-days-of-2026"
   }
  ],
  "schedule": [
   {
-   "time": "23:30",
-   "text": "미국 정규장 개장"
+   "time": "22:30",
+   "text": "미국 주간 신규 실업수당 청구건수 발표"
   },
   {
-   "time": "04:00",
-   "text": "연준 FOMC 의사록 공개 (31일 새벽)"
+   "time": "23:30",
+   "text": "미국 정규장 개장 (2026년 마지막 거래일)"
   },
   {
    "time": "06:00",
-   "text": "미국 정규장 마감 (31일 새벽)"
+   "text": "미국 정규장 마감 (1월 1일 새해 첫날은 휴장)"
   }
  ],
  "kind": "us"
